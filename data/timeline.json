@@ -1,0 +1,45 @@
+{
+  "_readme": "Events go in the events array. Each one needs id, year, layer, and title. Optional: endYear, summary, href. Layer ids are listed below. Do not add events until the history is ready. Eras paint the road; their ids match classes in css/site.css.",
+  "start": 1890,
+  "end": 2026,
+  "eras": [
+    { "id": "dirt", "name": "Dirt roads", "start": 1890, "end": 1910 },
+    { "id": "gravel", "name": "Gravel", "start": 1910, "end": 1930 },
+    { "id": "blacktop", "name": "Painted centerlines", "start": 1930, "end": 1956 },
+    { "id": "interstate", "name": "The Interstates", "start": 1956, "end": 1990 },
+    { "id": "modern", "name": "The modern freeway", "start": 1990, "end": 2026 }
+  ],
+  "layers": [
+    {
+      "id": "vehicles",
+      "name": "Notable Vehicles",
+      "exhibit": "exhibits/cars.html",
+      "blurb": "The cars themselves."
+    },
+    {
+      "id": "advertisements",
+      "name": "Notable Advertisements",
+      "exhibit": "exhibits/advertisements.html",
+      "blurb": "How they were sold."
+    },
+    {
+      "id": "media",
+      "name": "SUVs in Media",
+      "exhibit": "exhibits/movies.html",
+      "blurb": "How they appeared on screen."
+    },
+    {
+      "id": "regulation",
+      "name": "Regulatory History",
+      "exhibit": null,
+      "blurb": "Rules that shaped the vehicle."
+    },
+    {
+      "id": "industry",
+      "name": "Industry, economics, and politics",
+      "exhibit": null,
+      "blurb": "The business and the politics around it."
+    }
+  ],
+  "events": []
+}

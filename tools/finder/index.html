@@ -1,0 +1,984 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f2eee6">
+<title>Car matching · The SUV in America</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="stylesheet" href="../../css/site.css">
+</head>
+<body class="tool-page" data-root="../../" data-theme="light">
+<a class="skip" href="#content">Skip to content</a>
+<header class="mast">
+  <a class="brand" href="../../">
+    <span class="shield" aria-hidden="true">US</span>
+    <span>
+      <span class="brand-name">The SUV in America</span>
+      <span class="brand-sub">A road through the history</span>
+    </span>
+  </a>
+  <nav class="nav" aria-label="Site">
+    <a href="../../">Home</a>
+    <a href="../../exhibits/advertisements.html">Advertisements</a>
+    <a href="../../exhibits/cars.html">Vehicles</a>
+    <a href="../../exhibits/movies.html">On screen</a>
+    <a href="../../resources.html" aria-current="page">Resources</a>
+  </nav>
+</header>
+<main id="content">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600&display=swap">
+<style>
+/* Layout: questions on the left, a ranked stack of window-sticker cards on the right; one column when narrow or embedded small.
+   Colors match The SUV in America: warm atlas paper, guide-sign green, cream legend. */
+:root {
+  --paper: #f2eee6;
+  --card: #fbf8f3;
+  --ink: #1a1714;
+  --muted: #5c564c;
+  --rule: #d4cdc0;
+  --sign: #1b4332;        /* US highway guide-sign green */
+  --sign-ink: #f4f0e6;
+  --sign-soft: #e5efe8;
+  --warn: #8a5a12;
+  --star: #a67c2d;
+  --font-display: "Barlow Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Source Serif 4", "Palatino Linotype", Palatino, Georgia, serif;
+  --radius: 6px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --paper: #0f1512; --card: #161e1a; --ink: #e6ece8; --muted: #9eaca4; --rule: #2c3832;
+    --sign: #2a8a5b; --sign-ink: #ffffff; --sign-soft: #183326; --warn: #e3a64f; --star: #e5b842;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --paper: #0f1512; --card: #161e1a; --ink: #e6ece8; --muted: #9eaca4; --rule: #2c3832;
+  --sign: #2a8a5b; --sign-ink: #ffffff; --sign-soft: #183326; --warn: #e3a64f; --star: #e5b842;
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 15px/1.5 var(--font-body);
+}
+.app { max-width: 1120px; margin: 0 auto; padding-inline: 16px; padding-block: 16px 24px; display: grid; gap: 20px; }
+
+/* Header ------------------------------------------------------------- */
+.bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.brand { display: flex; align-items: center; gap: 14px; min-width: 0; }
+@media (max-width: 560px) { .brand { flex-direction: column; align-items: flex-start; } }
+.sign {
+  font-family: var(--font-display); font-weight: 700; font-size: 1.35rem; letter-spacing: 0.04em;
+  color: var(--sign-ink); background: var(--sign); border-radius: 8px;
+  box-shadow: inset 0 0 0 2px var(--sign), inset 0 0 0 4px var(--sign-ink);
+  padding: 7px 14px; white-space: nowrap;
+}
+.brand p { margin: 0; color: var(--muted); font-size: 0.92rem; max-width: 52ch; }
+.pop { color: var(--sign); font-weight: 600; font-size: 0.9rem; text-decoration: none; }
+.pop:hover { text-decoration: underline; }
+
+/* Two panes ---------------------------------------------------------- */
+.layout { display: grid; gap: 20px; align-items: start; }
+@media (min-width: 820px) { .layout { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); } }
+.pane-title {
+  font-family: var(--font-display); font-weight: 600; font-size: 0.95rem; text-transform: uppercase;
+  letter-spacing: 0.08em; color: var(--muted); margin: 0;
+}
+
+/* Question pane ------------------------------------------------------ */
+.ask { display: grid; gap: 14px; min-width: 0; }
+.skip-note { margin: -6px 0 0; color: var(--muted); font-size: 0.82rem; }
+@media (min-width: 820px) {
+  .ask {
+    position: sticky; top: calc(env(safe-area-inset-top, 0px) + 12px);
+    max-height: calc(100vh - 24px); overflow: auto; padding-right: 4px;
+  }
+}
+.trail { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.trail button {
+  font: 600 0.8rem/1.2 var(--font-display); letter-spacing: 0.03em; color: var(--sign-ink);
+  background: var(--sign); border: 0; border-radius: 4px; padding: 5px 10px; cursor: pointer;
+  box-shadow: inset 0 0 0 1px var(--sign), inset 0 0 0 3px var(--sign-ink);
+}
+.trail button:hover { filter: brightness(1.08); }
+.trail button span { color: var(--sign-ink); }
+/* A question is a guide sign: green field, white legend, white inner border. */
+.question[hidden], .versus[hidden] { display: none; }
+.question {
+  display: grid; gap: 12px; min-width: 0; color: var(--sign-ink); background: var(--sign);
+  border-radius: 10px; padding: 18px 16px 16px;
+  box-shadow: inset 0 0 0 3px var(--sign), inset 0 0 0 6px var(--sign-ink);
+}
+.step { margin: 0; color: var(--sign-ink); font-family: var(--font-display); font-size: 0.85rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.question h2 {
+  margin: 0; min-width: 0; color: var(--sign-ink); font-family: var(--font-display); font-weight: 700;
+  font-size: clamp(1.45rem, 5vw, 1.9rem); line-height: 1.05; letter-spacing: 0.01em;
+  text-wrap: wrap; overflow-wrap: break-word;
+}
+.why { margin: 0; }
+.why summary {
+  cursor: pointer; color: var(--sign); font-size: 0.82rem; font-weight: 600; width: fit-content;
+}
+.question .why summary,
+.question .why summary::marker { color: var(--sign-ink); }
+.why p { margin: 6px 0 0; color: var(--muted); font-size: 0.88rem; max-width: 62ch; }
+.question .why p { color: #f4fbf7; }
+.choice { display: grid; gap: 4px; }
+.choice .why { padding: 0 4px 2px; }
+.options { display: grid; gap: 8px; }
+.opt {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px; width: 100%;
+  text-align: left; font: 500 0.98rem/1.3 var(--font-body); color: var(--ink);
+  background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius);
+  padding: 12px 14px; cursor: pointer; transition: border-color 0.12s, background 0.12s;
+}
+.question .opt {
+  color: var(--sign-ink); background: transparent; border-color: rgba(255, 255, 255, 0.55); border-radius: 4px;
+}
+.opt:hover { border-color: var(--sign); background: var(--sign-soft); }
+.question .opt:hover { border-color: #fff; background: rgba(255, 255, 255, 0.14); }
+.opt .n { flex: none; color: var(--muted); font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+.question .opt .n { color: var(--sign-ink); font-family: var(--font-display); font-weight: 700; letter-spacing: 0.02em; }
+.question .opt::after {
+  content: ""; flex: none; width: 8px; height: 8px; margin-right: 2px;
+  border-right: 2px solid currentColor; border-top: 2px solid currentColor; transform: rotate(45deg);
+}
+.brand-row { display: flex; gap: 8px; }
+.brand-row input {
+  flex: 1; min-width: 0; font: 500 0.98rem/1.3 var(--font-body); color: var(--ink);
+  background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius); padding: 12px 14px;
+}
+.brand-row button { flex: none; width: auto; }
+.hint { margin: 0; color: var(--warn); font-size: 0.88rem; }
+.question .hint { color: #ffe08a; }
+.done {
+  color: var(--sign-ink); background: var(--sign); border-radius: 10px; padding: 16px;
+  box-shadow: inset 0 0 0 3px var(--sign), inset 0 0 0 6px var(--sign-ink);
+}
+.done h2 { margin: 0 0 4px; color: var(--sign-ink); font-family: var(--font-display); font-size: 1.5rem; }
+.done p { margin: 0; color: #f4fbf7; }
+.question button:focus-visible, .question summary:focus-visible, .done :focus-visible {
+  outline: 3px solid #ffe14a; outline-offset: 2px;
+}
+.controls { display: flex; gap: 8px; flex-wrap: wrap; }
+.ghost {
+  font: 600 0.88rem/1 var(--font-body); color: var(--ink); background: transparent;
+  border: 1px solid var(--rule); border-radius: var(--radius); padding: 9px 14px; cursor: pointer;
+}
+.ghost:hover:not(:disabled) { border-color: var(--ink); }
+.ghost:disabled { opacity: 0.45; cursor: default; }
+button:focus-visible, a:focus-visible { outline: 3px solid var(--sign); outline-offset: 2px; }
+
+/* Results pane ------------------------------------------------------- */
+.results { display: grid; gap: 12px; min-width: 0; }
+.results-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.results-head p { margin: 0; color: var(--muted); font-size: 0.88rem; font-variant-numeric: tabular-nums; }
+.list { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+
+/* Name bar is a small guide sign. The figures stay on white, like the sheet under the sign. */
+.card { background: var(--card); border: 1px solid var(--rule); border-radius: 8px; overflow: hidden; }
+.card-top {
+  display: flex; align-items: baseline; gap: 10px; margin: 8px 8px 0; padding: 8px 12px;
+  color: var(--sign-ink); background: var(--sign); border-radius: 6px;
+  box-shadow: inset 0 0 0 2px var(--sign), inset 0 0 0 4px var(--sign-ink);
+}
+.rank { font-family: var(--font-display); font-weight: 700; color: var(--sign-ink); font-variant-numeric: tabular-nums; }
+.card h3 {
+  margin: 0; color: var(--sign-ink); font-family: var(--font-display); font-weight: 700; font-size: 1.35rem; line-height: 1.1;
+  letter-spacing: 0.03em; min-width: 0; overflow-wrap: anywhere;
+}
+.meta { margin: 0; padding: 8px 14px 0; color: var(--muted); font-size: 0.86rem; }
+.figures { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); padding: 10px 14px; gap: 10px; }
+@media (max-width: 420px) { .figures { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.fig { display: grid; gap: 2px; min-width: 0; }
+.num {
+  font-family: var(--font-display); font-weight: 700; font-size: 1.45rem; line-height: 1.05;
+  font-variant-numeric: tabular-nums; overflow-wrap: anywhere;
+}
+.figures.more { padding-top: 0; }
+.figures.more .num { font-size: 1.15rem; }
+.num.none { color: var(--muted); font-size: 1.1rem; line-height: 1.45; }
+.stars { color: var(--star); font-size: 1.15rem; letter-spacing: 0.06em; line-height: 1.4; white-space: nowrap; }
+.stars .off { color: var(--rule); }
+.label { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+.flags { list-style: none; margin: 0; padding: 0 14px 10px; display: flex; flex-wrap: wrap; gap: 6px; }
+.flags li { font-size: 0.78rem; border-radius: 999px; padding: 3px 9px; background: var(--paper); color: var(--muted); }
+.flags li.good { background: var(--sign-soft); color: var(--sign); }
+.flags li.warn { color: var(--warn); }
+.links { display: flex; flex-wrap: wrap; gap: 14px; padding: 9px 14px; border-top: 1px solid var(--rule); font-size: 0.82rem; }
+.links a { color: var(--sign); font-weight: 600; text-decoration: none; }
+.links a:hover { text-decoration: underline; }
+.more { justify-self: start; }
+.empty, .error { color: var(--muted); background: var(--card); border: 1px dashed var(--rule); border-radius: var(--radius); padding: 16px; margin: 0; }
+
+/* Versus screen: a game status panel beside the guide signs. */
+.versus {
+  display: grid; gap: 12px; color: #f4fff8; background: #102018; border-radius: 12px; padding: 16px;
+  box-shadow: inset 0 0 0 2px #102018, inset 0 0 0 5px #e2b15a;
+}
+.versus-kicker {
+  margin: 0; font: 700 0.8rem/1 var(--font-display); letter-spacing: 0.16em; color: #e2b15a;
+}
+.versus h2 {
+  margin: 0; color: #f4fff8; font-family: var(--font-display); font-weight: 700;
+  font-size: clamp(1.35rem, 4vw, 1.7rem); line-height: 1.05; letter-spacing: 0.03em;
+}
+.versus-lead, .versus-note { margin: 0; color: #d5e4db; font-size: 0.88rem; }
+.splash { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); gap: 8px; align-items: center; }
+.side-label { margin: 0; font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: #b7c9be; }
+.fighter {
+  margin: 0; min-width: 0; color: #7dffb3; font: 700 clamp(1.25rem, 4vw, 1.75rem)/1.05 var(--font-display);
+  letter-spacing: 0.02em; overflow-wrap: anywhere;
+}
+.fighter.suv { color: #e2b15a; }
+.vs { margin: 0; font: 700 1.35rem/1 var(--font-display); letter-spacing: 0.14em; color: #e2b15a; }
+.versus-picks { display: grid; gap: 8px; }
+@media (min-width: 640px) { .versus-picks { grid-template-columns: 1fr 1fr; } }
+.pick-label { margin: 0 0 4px; font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: #b7c9be; }
+.picks { display: flex; flex-wrap: wrap; gap: 6px; }
+.pick {
+  font: 700 0.95rem/1.1 var(--font-display); letter-spacing: 0.03em; color: #f4fff8;
+  background: transparent; border: 1px solid rgba(255, 255, 255, 0.35); border-radius: 4px;
+  padding: 7px 10px; cursor: pointer; text-align: left;
+}
+.pick small { display: block; font: 600 0.68rem/1.2 var(--font-body); letter-spacing: 0.08em; text-transform: uppercase; color: #b7c9be; }
+.pick[aria-pressed="true"] { border-color: #7dffb3; box-shadow: inset 0 0 0 1px #7dffb3; }
+.pick.suv[aria-pressed="true"] { border-color: #e2b15a; box-shadow: inset 0 0 0 1px #e2b15a; }
+.bars { display: grid; gap: 10px; }
+.stat { display: grid; gap: 4px; }
+.stat-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; }
+.stat-head span:first-child { font: 700 0.95rem/1 var(--font-display); letter-spacing: 0.06em; text-transform: uppercase; }
+.sense { color: #b7c9be; font-size: 0.72rem; letter-spacing: 0.04em; text-transform: uppercase; }
+.edge {
+  color: #102018; background: #e2b15a; font: 700 0.72rem/1 var(--font-display);
+  letter-spacing: 0.08em; padding: 3px 6px; border-radius: 2px;
+}
+.lane { display: grid; grid-template-columns: minmax(0, 6.5rem) minmax(0, 1fr) auto; gap: 8px; align-items: center; }
+.who { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 0.82rem; }
+.track { height: 12px; background: rgba(255, 255, 255, 0.12); border-radius: 2px; overflow: hidden; }
+.fill { display: block; height: 100%; width: 0; }
+.fill.car { background: #7dffb3; }
+.fill.suv { background: #e2b15a; }
+.lane .val { font: 700 0.95rem/1 var(--font-display); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.buffs { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; }
+.buffs li {
+  font: 700 0.85rem/1.2 var(--font-display); letter-spacing: 0.03em; color: #102018;
+  background: #7dffb3; border-radius: 2px; padding: 4px 8px;
+}
+.versus :focus-visible { outline: 3px solid #ffe14a; outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) { .fill { transition: width 0.35s ease; } }
+
+/* Footer ------------------------------------------------------------- */
+.sources { border-top: 1px solid var(--rule); padding-top: 12px; color: var(--muted); font-size: 0.8rem; display: grid; gap: 4px; }
+.sources p { margin: 0; max-width: 90ch; }
+.sources a { color: var(--sign); }
+@media (prefers-reduced-motion: reduce) { .opt { transition: none; } }
+</style>
+
+<div class="app">
+  <header class="bar">
+    <div class="brand">
+      <span class="sign">NOT AN SUV</span>
+      <p>Answer a few questions about how you use a vehicle. The matches are cars, minivans, and pickups, including older model years. SUVs and crossovers are left out.</p>
+    </div>
+    <a class="pop" id="pop" href="#" target="_blank" rel="noopener" hidden>Open full screen ↗</a>
+  </header>
+
+  <div class="layout">
+    <section class="ask" aria-labelledby="ask-title">
+      <h2 class="pane-title" id="ask-title">Your needs</h2>
+      <p class="skip-note">A question is skipped when every answer would leave the same vehicles.</p>
+      <ol class="trail" id="trail" aria-label="Your answers so far"></ol>
+      <div class="question" id="question">
+        <p class="step" id="step"></p>
+        <h2 id="prompt">Loading vehicle data…</h2>
+        <div id="q-about"></div>
+        <div id="free-text"></div>
+        <div class="options" id="options"></div>
+      </div>
+      <div class="done" id="done" hidden>
+        <h2>That's everything</h2>
+        <p id="done-text"></p>
+      </div>
+      <div class="controls">
+        <button class="ghost" id="back" type="button" disabled>Back</button>
+        <button class="ghost" id="reset" type="button" disabled>Start over</button>
+      </div>
+    </section>
+
+    <section class="results" aria-labelledby="results-title" aria-live="polite">
+      <div class="results-head">
+        <h2 class="pane-title" id="results-title">Top matches</h2>
+        <p id="count"></p>
+      </div>
+      <section class="versus" id="versus" hidden aria-labelledby="versus-title">
+        <p class="versus-kicker">Versus</p>
+        <h2 id="versus-title">Your match, compared with a common SUV</h2>
+        <p class="versus-lead" id="versus-lead"></p>
+        <div class="splash">
+          <div>
+            <p class="side-label">Your match</p>
+            <p class="fighter" id="fighter-car"></p>
+          </div>
+          <p class="vs" aria-hidden="true">VS</p>
+          <div>
+            <p class="side-label">Common SUV</p>
+            <p class="fighter suv" id="fighter-suv"></p>
+          </div>
+        </div>
+        <div class="versus-picks" id="versus-picks"></div>
+        <div class="bars" id="versus-bars"></div>
+        <ul class="buffs" id="versus-buffs"></ul>
+        <p class="versus-note" id="versus-note"></p>
+      </section>
+      <ol class="list" id="list"></ol>
+      <button class="ghost more" id="more" type="button" hidden>Show more</button>
+    </section>
+  </div>
+
+  <footer class="sources">
+    <p id="source-line">Data: NHTSA crash-test ratings and vehicle records, and EPA fueleconomy.gov.</p>
+    <p id="price-note" hidden></p>
+    <p>Ranked by NHTSA overall stars, then standard driver-assist, then fewest recalls, then best MPG. The star rating is the lowest tested version of that model year. A vehicle is listed only when its powertrain is stated. Values a source doesn't provide are shown as not listed, never estimated.</p>
+  </footer>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  const PAGE = 8;
+  const BODY_NAMES = {
+    sedan: "Sedan", hatchback: "Hatchback", wagon: "Wagon", coupe: "Coupe",
+    convertible: "Convertible", minivan: "Minivan", pickup: "Pickup", van: "Van",
+    unknown: "Body style not listed"
+  };
+  const POWER_NAMES = {
+    gas: "Gas", diesel: "Diesel", hybrid: "Hybrid", "plug-in hybrid": "Plug-in hybrid",
+    electric: "Electric", "fuel cell": "Fuel cell"
+  };
+  const TRANS_NAMES = { automatic: "Automatic", manual: "Manual" };
+  // Keep in sync with vehicle_finder/catalog.py MAKE_ALIASES.
+  const MAKE_ALIASES = { CHEVY: "CHEVROLET", VW: "VOLKSWAGEN", BENZ: "MERCEDESBENZ", MERCEDES: "MERCEDESBENZ" };
+  const $ = (id) => document.getElementById(id);
+  let tree = null, vehicles = [], rivals = [], answers = [], shown = PAGE;
+  let versusCarKey = "", versusSuvKey = "";
+  const ROLE_NAMES = {
+    compact: "Compact", "three-row": "Three rows", "off-road": "Off-road",
+    midsize: "Midsize", electric: "Electric"
+  };
+
+  function money(n) {
+    return "$" + n.toLocaleString("en-US");
+  }
+
+  function median(values) {
+    if (!values.length) return null;
+    const ordered = values.slice().sort((a, b) => a - b);
+    const mid = Math.floor(ordered.length / 2);
+    if (ordered.length % 2) return ordered[mid];
+    return Math.round((ordered[mid - 1] + ordered[mid]) / 2);
+  }
+
+  // ---- Same rules as vehicle_finder/decision_tree.py ------------------
+  function matches(cond, v) {
+    if (!cond || Object.keys(cond).length === 0) return true;
+    if (cond.all) return cond.all.every((c) => matches(c, v));
+    if (cond.any) return cond.any.some((c) => matches(c, v));
+    const value = v[cond.field];
+    if (value === null || value === undefined) return false;
+    if ("in" in cond) return cond.in.includes(value);
+    if ("eq" in cond) return value === cond.eq;
+    if ("ne" in cond) return value !== cond.ne;
+    if ("gte" in cond) return value >= cond.gte;
+    if ("lte" in cond) return value <= cond.lte;
+    if ("any_of" in cond) return value.some((x) => cond.any_of.includes(x));
+    return false;
+  }
+
+  function norm(text) {
+    return (text || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+  }
+
+  function textMatches(vehicle, field, query) {
+    if (field !== "make") return false;
+    const wanted = MAKE_ALIASES[norm(query)] || norm(query);
+    if (wanted.length < 2) return false;
+    const name = norm(vehicle.make);
+    return name.length > 0 && (name.startsWith(wanted) || wanted.startsWith(name));
+  }
+
+  // Replays the answers through the tree: hides options with no matches and
+  // skips questions whose answers wouldn't narrow anything.
+  function walk() {
+    let remaining = vehicles, nodeId = tree.start, i = 0;
+    const trail = [];
+    while (nodeId) {
+      const q = tree.questions[nodeId];
+      const viable = q.options
+        .map((o) => ({ o, sub: remaining.filter((v) => matches(o.where, v)) }))
+        .filter((x) => x.sub.length > 0);
+      if (viable.length === 0) break;
+      if (viable.every((x) => x.sub.length === remaining.length)) { nodeId = viable[0].o.next; continue; }
+      if (i < answers.length) {
+        const pick = viable.find((x) => x.o.label === answers[i]);
+        if (pick) {
+          trail.push({ prompt: q.prompt, label: pick.o.label });
+          remaining = pick.sub; nodeId = pick.o.next; i++;
+          continue;
+        }
+        if (q.free_text) {
+          const sub = remaining.filter((v) => textMatches(v, q.free_text.field, answers[i]));
+          if (sub.length) {
+            trail.push({ prompt: q.prompt, label: answers[i] });
+            remaining = sub; nodeId = q.free_text.next; i++;
+            continue;
+          }
+        }
+        answers = answers.slice(0, i);
+        return { remaining, q, viable, trail };
+      }
+      return { remaining, q, viable, trail };
+    }
+    return { remaining, q: null, viable: [], trail };
+  }
+
+  // ---- Ranking: one entry per make/model -------------------------------
+  function summarize(trims) {
+    const nums = (arr) => arr.filter((x) => typeof x === "number");
+    const ratings = nums(trims.map((t) => t.overall_rating));
+    const lo = nums(trims.map((t) => t.mpg_combined_min));
+    const hi = nums(trims.map((t) => t.mpg_combined_max));
+    const ranges = nums(trims.map((t) => t.ev_range));
+    const costs = nums(trims.map((t) => t.annual_fuel_cost));
+    const seatLo = nums(trims.map((t) => t.seats_min));
+    const seatHi = nums(trims.map((t) => t.seats_max));
+    const priceLo = nums(trims.map((t) => t.price_low));
+    const priceHi = nums(trims.map((t) => t.price_high));
+    const typicals = nums(trims.map((t) => t.price_typical)).sort((a, b) => a - b);
+    const mileages = nums(trims.map((t) => t.mileage_typical)).sort((a, b) => a - b);
+    const cargoHi = nums(trims.map((t) => t.cargo_cuft));
+    const cargoLo = nums(trims.map((t) => t.cargo_cuft_min));
+    const passengers = nums(trims.map((t) => t.passenger_cuft));
+    const weights = nums(trims.map((t) => t.curb_weight_lb));
+    const listings = trims.reduce((sum, t) => sum + (t.n_listings || 0), 0);
+    const seatTrim = trims.find((t) => t.sources && t.sources.seats);
+    const bestEpa = trims.reduce((a, b) => ((b.mpg_combined_max || 0) > (a.mpg_combined_max || 0) ? b : a));
+    return {
+      year: trims[0].year, make: trims[0].make, model: trims[0].model,
+      bodies: [...new Set(trims.map((t) => t.body))],
+      powertrains: [...new Set(trims.flatMap((t) => t.powertrains))].sort(),
+      drivetrains: [...new Set(trims.map((t) => t.drivetrain).filter(Boolean))].sort(),
+      transmissions: [...new Set(trims.map((t) => t.transmission).filter(Boolean))].sort(),
+      rating: ratings.length ? Math.max(...ratings) : null,
+      adas: trims.some((t) => t.forward_collision_warning === "Standard" && t.lane_departure_warning === "Standard"),
+      recalls: trims.some((t) => typeof t.recalls === "number")
+        ? Math.max(...trims.map((t) => t.recalls).filter((n) => typeof n === "number"))
+        : null,
+      complaints: Math.max(...trims.map((t) => t.complaints || 0)),
+      mpgLo: lo.length ? Math.min(...lo) : null,
+      mpgHi: hi.length ? Math.max(...hi) : null,
+      range: ranges.length ? Math.max(...ranges) : null,
+      cost: costs.length ? Math.min(...costs) : null,
+      seatsLo: seatLo.length ? Math.min(...seatLo) : null,
+      seatsHi: seatHi.length ? Math.max(...seatHi) : null,
+      priceLo: priceLo.length ? Math.min(...priceLo) : null,
+      priceHi: priceHi.length ? Math.max(...priceHi) : null,
+      priceTypical: typicals.length ? typicals[Math.floor(typicals.length / 2)] : null,
+      mileageTypical: mileages.length ? mileages[Math.floor(mileages.length / 2)] : null,
+      cargoLo: cargoLo.length ? Math.min(...cargoLo) : null,
+      cargoHi: cargoHi.length ? Math.max(...cargoHi) : null,
+      passenger: passengers.length ? Math.max(...passengers) : null,
+      curb: median(weights),
+      role: trims[0].role || null,
+      nListings: listings,
+      seatsUrl: seatTrim ? seatTrim.sources.seats : null,
+      epaUrl: bestEpa.sources.epa,
+      nhtsaUrl: trims[0].sources.nhtsa,
+      trims: trims.length
+    };
+  }
+
+  function recommend(list) {
+    const groups = new Map();
+    for (const v of list) {
+      const key = v.year + "|" + v.make + "|" + v.model;
+      if (!groups.has(key)) groups.set(key, []);
+      groups.get(key).push(v);
+    }
+    const recs = [...groups.values()].map(summarize);
+    const score = (r) => [r.rating || 0, r.adas ? 1 : 0, -r.recalls, r.mpgHi || 0, -r.complaints];
+    recs.sort((a, b) => {
+      const sa = score(a), sb = score(b);
+      for (let k = 0; k < sa.length; k++) if (sa[k] !== sb[k]) return sb[k] - sa[k];
+      const ka = a.make + a.model, kb = b.make + b.model;
+      return ka < kb ? -1 : ka > kb ? 1 : 0;
+    });
+    return recs;
+  }
+
+  // ---- Rendering --------------------------------------------------------
+  function el(tag, cls, text) {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text !== undefined) e.textContent = text;
+    return e;
+  }
+
+  function figure(value, label, isStars) {
+    const f = el("div", "fig");
+    if (isStars) {
+      const s = el("span", "stars");
+      if (value) {
+        s.setAttribute("aria-label", value + " of 5 stars");
+        s.append("★".repeat(value));
+        s.append(el("span", "off", "★".repeat(5 - value)));
+      } else {
+        s.className = "num none"; s.textContent = "Not rated";
+      }
+      f.append(s);
+    } else {
+      f.append(el("span", value === null ? "num none" : "num", value === null ? "Not listed" : value));
+    }
+    f.append(el("span", "label", label));
+    return f;
+  }
+
+  function card(r, rank) {
+    const li = el("li", "card");
+    const top = el("div", "card-top");
+    top.append(el("span", "rank", String(rank)), el("h3", null, r.year + " " + r.make + " " + r.model));
+    li.append(top);
+
+    const seats = r.seatsLo === null ? "Seats not listed"
+      : (r.seatsLo === r.seatsHi ? r.seatsLo : r.seatsLo + "–" + r.seatsHi) + " seats";
+    const metaParts = [
+      r.bodies.map((b) => BODY_NAMES[b] || b).join(" / "),
+      r.drivetrains.join(" / "),
+      r.transmissions.map((t) => TRANS_NAMES[t] || t).join(" / "),
+      r.powertrains.map((p) => POWER_NAMES[p] || p).join(" / "),
+      seats
+    ];
+    if (r.priceLo !== null && r.priceHi !== null && r.priceLo !== r.priceHi) {
+      metaParts.push(money(r.priceLo) + "–" + money(r.priceHi) + " asking");
+    }
+    if (r.nListings) metaParts.push("from " + r.nListings.toLocaleString("en-US") + " California listings");
+    li.append(el("p", "meta", metaParts.filter(Boolean).join(" · ")));
+
+    const figs = el("div", "figures");
+    const ev = r.powertrains.length === 1 && r.powertrains[0] === "electric";
+    const mpg = r.mpgHi === null ? null : (r.mpgLo !== null && r.mpgLo !== r.mpgHi ? r.mpgLo + "–" + r.mpgHi : String(r.mpgHi));
+    if (r.priceTypical !== null) figs.append(figure(money(r.priceTypical), "Typical CA price"));
+    figs.append(figure(mpg, ev ? "MPGe combined" : "MPG combined"));
+    figs.append(figure(r.rating, "NHTSA overall", true));
+    li.append(figs);
+    const extra = el("div", "figures more");
+    if (r.range !== null) extra.append(figure(r.range + " mi", ev ? "EPA range" : "Electric range"));
+    if (r.cost !== null) extra.append(figure(money(r.cost), "Fuel / year, from"));
+    if (r.mileageTypical !== null) extra.append(figure(r.mileageTypical.toLocaleString("en-US") + " mi", "Typical mileage"));
+    if (r.cargoHi !== null) {
+      const cargo = r.cargoLo !== null && r.cargoLo !== r.cargoHi ? r.cargoLo + "–" + r.cargoHi : String(r.cargoHi);
+      extra.append(figure(cargo + " cu ft", "Cargo volume"));
+    }
+    if (extra.childElementCount) li.append(extra);
+
+    const flags = el("ul", "flags");
+    flags.append(el("li", r.adas ? "good" : "", r.adas ? "Collision + lane warning standard" : "Driver-assist not both standard"));
+    if (r.recalls === null || r.recalls === undefined) {
+      flags.append(el("li", "", "Recalls not listed"));
+    } else {
+      flags.append(el("li", r.recalls ? "warn" : "good", r.recalls === 0 ? "No recalls" : r.recalls + (r.recalls === 1 ? " recall" : " recalls")));
+    }
+    if (r.complaints) flags.append(el("li", "", r.complaints + " owner complaints"));
+    li.append(flags);
+
+    const links = el("p", "links");
+    if (r.epaUrl) {
+      const a = el("a", null, "EPA fuel economy record ↗");
+      a.href = r.epaUrl; a.target = "_blank"; a.rel = "noopener";
+      links.append(a);
+    }
+    if (r.seatsUrl) {
+      const st = el("a", null, "NHTSA seat record ↗");
+      st.href = r.seatsUrl; st.target = "_blank"; st.rel = "noopener";
+      links.append(st);
+    }
+    const n = el("a", null, "NHTSA safety record ↗");
+    n.href = r.nhtsaUrl; n.target = "_blank"; n.rel = "noopener";
+    links.append(n);
+    li.append(links);
+    return li;
+  }
+
+  function brandEntry(spec, remaining) {
+    const row = el("form", "brand-row");
+    const input = document.createElement("input");
+    input.type = "text";
+    input.placeholder = spec.placeholder || "Type a brand";
+    input.setAttribute("aria-label", "Brand");
+    input.autocomplete = "off";
+    const go = el("button", "opt", "Use this brand");
+    go.type = "submit";
+    const hint = el("p", "hint", "");
+    hint.hidden = true;
+    const matched = () => {
+      const wanted = (input.value || "").trim();
+      if (norm(wanted).length < 2) return 0;
+      return new Set(remaining.filter((v) => textMatches(v, spec.field, wanted))
+        .map((v) => v.year + "|" + v.make + "|" + v.model)).size;
+    };
+    const refresh = () => {
+      const n = matched();
+      go.textContent = norm(input.value).length < 2
+        ? "Use this brand"
+        : "Use this brand · " + n + (n === 1 ? " model year" : " model years");
+      return n;
+    };
+    input.addEventListener("input", () => { hint.hidden = true; refresh(); });
+    row.addEventListener("submit", (event) => {
+      event.preventDefault();
+      const typed = input.value.trim();
+      if (norm(typed).length < 2) {
+        hint.hidden = false;
+        hint.textContent = "Type at least two letters of the brand.";
+        return;
+      }
+      if (!refresh()) {
+        hint.hidden = false;
+        hint.textContent = "No brand matches that. Try the full name, such as Chevrolet.";
+        return;
+      }
+      answers = answers.concat(typed);
+      shown = PAGE;
+      render();
+    });
+    row.append(input, go);
+    refresh();
+    const wrap = el("div", "choice");
+    wrap.append(row, hint);
+    if (spec.about) wrap.append(disclosure("What typing does", spec.about));
+    return wrap;
+  }
+
+  function electricOnly(rec) {
+    return rec.powertrains.length === 1 && rec.powertrains[0] === "electric";
+  }
+
+  function rivalFamilies() {
+    const byModel = new Map();
+    for (const row of rivals) {
+      const key = norm(row.make) + "|" + norm(row.model);
+      if (!byModel.has(key)) byModel.set(key, []);
+      byModel.get(key).push(row);
+    }
+    return [...byModel.values()].map((rows) => {
+      return {
+        key: norm(rows[0].make) + "|" + norm(rows[0].model),
+        role: rows[0].role,
+        make: rows[0].make,
+        model: rows[0].model,
+        listings: rows.reduce((sum, row) => sum + (row.n_listings || 0), 0),
+        rows
+      };
+    }).sort((a, b) => b.listings - a.listings);
+  }
+
+  function rivalFor(family, car) {
+    // Same model year when we have it, and the same powertrain when the SUV
+    // was sold that way. A gas Civic is not compared with a hybrid RAV4's MPG.
+    const years = [...new Set(family.rows.map((row) => row.year))];
+    const year = years.sort((a, b) => {
+      const gap = Math.abs(a - car.year) - Math.abs(b - car.year);
+      if (gap) return gap;
+      const count = (y) => family.rows.filter((row) => row.year === y)
+        .reduce((sum, row) => sum + (row.n_listings || 0), 0);
+      return count(b) - count(a);
+    })[0];
+    let rows = family.rows.filter((row) => row.year === year);
+    const wanted = new Set(car.powertrains);
+    const same = rows.filter((row) => (row.powertrains || []).some((kind) => wanted.has(kind)));
+    if (same.length) rows = same;
+    return summarize(rows);
+  }
+
+  function chooseSuvs(answerText, car) {
+    const families = rivalFamilies();
+    const picked = families.slice(0, 4);
+    let slot = picked.length - 1;
+    const ensure = (role) => {
+      const found = families.find((family) => family.role === role);
+      if (!found || picked.some((family) => family.key === found.key) || slot < 0) return;
+      picked[slot] = found;
+      slot -= 1;
+    };
+    if (answerText.indexOf("electric") !== -1 || electricOnly(car)) ensure("electric");
+    if (answerText.indexOf("6 or more") !== -1) ensure("three-row");
+    return picked;
+  }
+
+  function comparisonStats(car, suv) {
+    const rows = [];
+    const add = (row) => {
+      if (row.car === null || row.suv === null || row.car <= 0 || row.suv <= 0) return;
+      rows.push(row);
+    };
+    const mixedEnergy = electricOnly(car) !== electricOnly(suv);
+    if (!mixedEnergy) {
+      add({
+        label: "Fuel economy", higher: true, car: car.mpgHi, suv: suv.mpgHi,
+        text: (n) => n + (electricOnly(car) ? " MPGe" : " mpg"),
+        buff: (edge) => "+" + edge + (electricOnly(car) ? " MPGe" : " mpg")
+      });
+    }
+    add({
+      label: electricOnly(car) || electricOnly(suv) ? "Energy per year" : "Fuel per year",
+      higher: false, car: car.cost, suv: suv.cost,
+      text: (n) => money(n) + "/yr",
+      buff: (edge) => "−" + money(edge) + "/yr"
+    });
+    add({
+      label: "Asking price", higher: false, car: car.priceTypical, suv: suv.priceTypical,
+      text: money,
+      buff: (edge) => "−" + money(edge) + " to buy"
+    });
+    add({
+      label: "Curb weight", higher: false, car: car.curb, suv: suv.curb,
+      text: (n) => n.toLocaleString("en-US") + " lb",
+      buff: (edge) => "−" + edge.toLocaleString("en-US") + " lb"
+    });
+    add({
+      label: "Cabin size", higher: false, car: car.passenger, suv: suv.passenger,
+      text: (n) => n + " cu ft",
+      buff: (edge) => "−" + edge + " cu ft of cabin"
+    });
+    add({
+      label: "Cargo", higher: true, car: car.cargoHi, suv: suv.cargoHi,
+      text: (n) => n + " cu ft",
+      buff: (edge) => "+" + edge + " cu ft cargo"
+    });
+    return rows;
+  }
+
+  function renderVersus(recs) {
+    const panel = $("versus");
+    const cars = recs.slice(0, 3);
+    if (!cars.length || !rivals.length) {
+      panel.hidden = true;
+      return;
+    }
+    const families = chooseSuvs(answers.join(" | ").toLowerCase(), cars[0]);
+    if (!families.length) {
+      panel.hidden = true;
+      return;
+    }
+    panel.hidden = false;
+    if (!cars.some((rec) => rec.year + "|" + rec.make + "|" + rec.model === versusCarKey)) {
+      versusCarKey = cars[0].year + "|" + cars[0].make + "|" + cars[0].model;
+    }
+    if (!families.some((family) => family.key === versusSuvKey)) versusSuvKey = families[0].key;
+    const car = cars.find((rec) => rec.year + "|" + rec.make + "|" + rec.model === versusCarKey);
+    const family = families.find((item) => item.key === versusSuvKey);
+    const suv = rivalFor(family, car);
+
+    $("versus-lead").textContent = "People often buy the " + family.model + " instead of the "
+      + car.year + " " + car.make + " " + car.model
+      + ". These bars use the same California asking prices, EPA fuel figures, and NHTSA curb weight. A bar is drawn only when both have that figure.";
+    $("fighter-car").textContent = car.year + " " + car.make + " " + car.model;
+    $("fighter-suv").textContent = suv.year + " " + suv.make + " " + suv.model;
+
+    const carPicks = el("div");
+    carPicks.append(el("p", "pick-label", "Your match"));
+    const carRow = el("div", "picks");
+    for (const rec of cars) {
+      const key = rec.year + "|" + rec.make + "|" + rec.model;
+      const button = el("button", "pick", rec.model);
+      button.type = "button";
+      button.append(el("small", null, String(rec.year)));
+      button.setAttribute("aria-pressed", key === versusCarKey ? "true" : "false");
+      button.addEventListener("click", () => { versusCarKey = key; render(); });
+      carRow.append(button);
+    }
+    carPicks.append(carRow);
+    const suvPicks = el("div");
+    suvPicks.append(el("p", "pick-label", "SUV you might have bought"));
+    const suvRow = el("div", "picks");
+    for (const item of families) {
+      const button = el("button", "pick suv");
+      button.type = "button";
+      button.append(item.model, el("small", null, ROLE_NAMES[item.role] || "SUV"));
+      button.setAttribute("aria-pressed", item.key === versusSuvKey ? "true" : "false");
+      button.addEventListener("click", () => { versusSuvKey = item.key; render(); });
+      suvRow.append(button);
+    }
+    suvPicks.append(suvRow);
+    $("versus-picks").replaceChildren(carPicks, suvPicks);
+
+    const motion = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const bars = [];
+    const buffs = [];
+    const tradeoffs = [];
+    for (const stat of comparisonStats(car, suv)) {
+      const block = el("div", "stat");
+      const head = el("div", "stat-head");
+      head.append(el("span", null, stat.label));
+      const carWins = stat.higher ? stat.car > stat.suv : stat.car < stat.suv;
+      const suvWins = stat.higher ? stat.suv > stat.car : stat.suv < stat.car;
+      if (!stat.higher) head.append(el("span", "sense", "lower is better"));
+      if (carWins) head.append(el("span", "edge", "Your edge"));
+      else if (suvWins) head.append(el("span", "edge", "SUV edge"));
+      block.append(head);
+      const scale = Math.max(stat.car, stat.suv);
+      for (const side of [["car", car.model, stat.car], ["suv", suv.model, stat.suv]]) {
+        const lane = el("div", "lane");
+        const track = el("span", "track");
+        const fill = el("span", "fill " + side[0]);
+        const width = Math.round(side[2] / scale * 100) + "%";
+        if (motion) requestAnimationFrame(() => { fill.style.width = width; });
+        else fill.style.width = width;
+        track.append(fill);
+        lane.append(el("span", "who", side[1]), track, el("span", "val", stat.text(side[2])));
+        block.append(lane);
+      }
+      bars.push(block);
+      const edge = Math.abs(stat.car - stat.suv);
+      if (carWins) buffs.push(stat.buff(edge));
+      else if (suvWins) tradeoffs.push(stat.label.toLowerCase() + " (" + stat.text(stat.suv) + " vs " + stat.text(stat.car) + ")");
+    }
+    $("versus-bars").replaceChildren(...bars);
+    $("versus-buffs").replaceChildren(...buffs.map((text) => el("li", null, text)));
+    const note = [];
+    if (buffs.length) note.push("Choosing the " + car.make + " " + car.model + " wins the green tags above.");
+    if (tradeoffs.length) note.push("The " + suv.model + " leads on " + tradeoffs.join(", ") + ".");
+    if (!bars.length) note.push("These two don't share a figure we can put on a bar. Nothing is estimated.");
+    else note.push("Nothing on this panel is estimated.");
+    $("versus-note").textContent = note.join(" ");
+  }
+
+  function disclosure(summary, text) {
+    const details = document.createElement("details");
+    details.className = "why";
+    const label = document.createElement("summary");
+    label.textContent = summary;
+    details.append(label, el("p", null, text));
+    return details;
+  }
+
+  function render() {
+    const state = walk();
+    const qBox = $("question"), done = $("done"), opts = $("options");
+
+    // Trail of answers; clicking one goes back to that question.
+    const trail = $("trail");
+    trail.replaceChildren(...state.trail.map((t, k) => {
+      const li = el("li");
+      const b = el("button");
+      b.type = "button";
+      b.title = "Change: " + t.prompt;
+      b.append(t.label + " ", el("span", null, "✕"));
+      b.addEventListener("click", () => { answers = answers.slice(0, k); shown = PAGE; render(); });
+      li.append(b);
+      return li;
+    }));
+
+    const free = $("free-text");
+    const about = $("q-about");
+    free.replaceChildren();
+    about.replaceChildren();
+    if (state.q) {
+      qBox.hidden = false; done.hidden = true;
+      $("step").textContent = "Question " + (state.trail.length + 1);
+      $("prompt").textContent = state.q.prompt;
+      if (state.q.about) about.append(disclosure("Why we ask", state.q.about));
+      if (state.q.free_text) free.append(brandEntry(state.q.free_text, state.remaining));
+      opts.replaceChildren(...state.viable.map(({ o, sub }) => {
+        const choice = el("div", "choice");
+        const b = el("button", "opt");
+        b.type = "button";
+        const models = new Set(sub.map((v) => v.year + "|" + v.make + "|" + v.model)).size;
+        b.append(el("span", null, o.label), el("span", "n", models + (models === 1 ? " model year" : " model years")));
+        b.addEventListener("click", () => { answers = answers.concat(o.label); shown = PAGE; render(); });
+        choice.append(b);
+        if (o.about) choice.append(disclosure("What this means", o.about));
+        return choice;
+      }));
+    } else {
+      qBox.hidden = true; done.hidden = false;
+      $("step").textContent = "";
+    }
+
+    const recs = recommend(state.remaining);
+    const noun = recs.length === 1 ? "model year" : "model years";
+    $("count").textContent = recs.length + " non-SUV " + noun + " fit";
+    $("results-title").textContent = state.q ? "Top matches so far" : "Your matches";
+    $("done-text").textContent = "These " + recs.length + " model years meet what you asked for, and none of them are SUVs. "
+      + (rivals.length
+        ? "Compare the top match with a common SUV in the panel with your matches. Change an answer above to see different options."
+        : "Change an answer above to see different options.");
+    if (state.q) $("versus").hidden = true;
+    else renderVersus(recs);
+    const list = $("list");
+    if (recs.length === 0) {
+      list.replaceChildren(el("li", "empty", "Nothing matches every answer. Remove one of your answers above."));
+    } else {
+      list.replaceChildren(...recs.slice(0, shown).map((r, i) => card(r, i + 1)));
+    }
+    $("more").hidden = recs.length <= shown;
+    $("more").textContent = "Show " + Math.min(PAGE, recs.length - shown) + " more";
+    $("back").disabled = answers.length === 0;
+    $("reset").disabled = answers.length === 0;
+  }
+
+  $("back").addEventListener("click", () => { answers = answers.slice(0, -1); shown = PAGE; render(); });
+  $("reset").addEventListener("click", () => { answers = []; shown = PAGE; render(); });
+  $("more").addEventListener("click", () => { shown += PAGE; render(); });
+
+  // When embedded (e.g. in Google Sites), offer the page in its own tab.
+  try {
+    if (window.self !== window.top && /^https?:/.test(location.href)) {
+      const pop = $("pop");
+      pop.href = location.href.split("#")[0];
+      pop.hidden = false;
+    }
+  } catch (e) { /* cross-origin frame checks can throw; the link is optional */ }
+
+  Promise.all([fetch("vehicles.json"), fetch("tree.json")])
+    .then(([a, b]) => {
+      if (!a.ok || !b.ok) throw new Error("missing data files");
+      return Promise.all([a.json(), b.json()]);
+    })
+    .then(([data, t]) => {
+      tree = t;
+      vehicles = data.vehicles;
+      rivals = data.rivals || [];
+      const multi = String(data.model_year).indexOf("-") !== -1;
+      $("source-line").textContent =
+        (multi ? "Model years " : "Model year ") + data.model_year +
+        ". Data: NHTSA crash-test ratings, EPA fueleconomy.gov" +
+        (data.price_basis ? ", and California used-listing summaries for price, mileage and transmission" : "") +
+        ", collected " + data.generated + ".";
+      const note = $("price-note");
+      if (data.price_basis) { note.hidden = false; note.textContent = data.price_basis; }
+      render();
+    })
+    .catch(() => {
+      $("prompt").textContent = "The vehicle data didn't load.";
+      $("options").replaceChildren(el("p", "error",
+        "This page needs vehicles.json and tree.json next to it. Run python3 main.py --export-site docs, then serve that folder."));
+    });
+})();
+</script>
+
+</main>
+<footer class="colophon">
+  <p>The SUV in America · 1890–2026</p>
+</footer>
+</body>
+</html>

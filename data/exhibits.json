@@ -1,0 +1,35 @@
+{
+  "_readme": "Fill slides, essay, and video as each exhibit is written. Slide paths are relative to the docs folder, for example images/wagoneer.jpg. A video src may be a file under docs or a YouTube link. Leave slides empty to keep the placeholder frame.",
+  "exhibits": {
+    "advertisements": {
+      "essay": [
+        "The longer account of this exhibit will go here: how the SUV was sold in the United States, advertisement by advertisement."
+      ],
+      "video": {
+        "src": "",
+        "caption": "A short video for this exhibit will go here."
+      },
+      "slides": []
+    },
+    "cars": {
+      "essay": [
+        "The longer account of this exhibit will go here: the history of the SUV in the United States, told through the vehicles themselves."
+      ],
+      "video": {
+        "src": "",
+        "caption": "A short video for this exhibit will go here."
+      },
+      "slides": []
+    },
+    "movies": {
+      "essay": [
+        "The longer account of this exhibit will go here: the history of the SUV in the United States, told through the movies."
+      ],
+      "video": {
+        "src": "",
+        "caption": "A short video for this exhibit will go here."
+      },
+      "slides": []
+    }
+  }
+}

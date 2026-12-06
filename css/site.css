@@ -641,6 +641,11 @@ a.guide-sign:hover { color: white; }
 
 .page-intro h1 { font-size: clamp(2.2rem, 5vw, 3.6rem); }
 
+.about-page { padding-bottom: 3rem; }
+.about-page p { max-width: 42rem; }
+.about-page .lede + p,
+.about-page p + p { margin: 1.1rem 0 0; }
+
 .lane-link { margin: 1rem 0 0; font-size: 1rem; }
 
 .exhibit {

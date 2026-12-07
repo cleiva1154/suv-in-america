@@ -64,22 +64,52 @@
         for (const slide of entry.slides) {
           const figure = document.createElement("figure");
           figure.className = "slide";
+          if (slide.id) figure.id = slide.id;
           const frame = document.createElement("div");
-          frame.className = "frame";
-          const image = document.createElement("img");
-          image.src = sitePath(slide.src);
-          image.alt = slide.alt || "";
-          frame.append(image);
+          if (slide.src) {
+            frame.className = "frame";
+            const image = document.createElement("img");
+            image.src = sitePath(slide.src);
+            image.alt = slide.alt || "";
+            image.addEventListener("error", () => {
+              frame.className = "frame is-empty";
+              frame.replaceChildren();
+              const missing = document.createElement("span");
+              missing.textContent = "Photograph";
+              frame.append(missing);
+            });
+            frame.append(image);
+          } else {
+            frame.className = "frame is-empty";
+            const missing = document.createElement("span");
+            missing.textContent = "Photograph";
+            frame.append(missing);
+          }
           const caption = document.createElement("figcaption");
           const title = document.createElement("h3");
           title.textContent = slide.title || "";
           const text = document.createElement("p");
           text.textContent = slide.caption || "";
           caption.append(title, text);
+          if (slide.citation) {
+            const cite = document.createElement("p");
+            cite.className = "citation";
+            cite.textContent = slide.citation;
+            caption.append(cite);
+          }
+          if (slide.credit) {
+            const credit = document.createElement("p");
+            credit.className = "citation";
+            credit.textContent = slide.credit;
+            caption.append(credit);
+          }
           figure.append(frame, caption);
           track.append(figure);
         }
-        show(0);
+        const slides = [...track.querySelectorAll(".slide")];
+        const hash = decodeURIComponent(location.hash.replace(/^#/, ""));
+        const found = slides.findIndex((slide) => slide.id === hash);
+        show(found >= 0 ? found : 0);
       }
 
       if (entry.essay && entry.essay.length) {
@@ -87,8 +117,21 @@
         body.replaceChildren();
         for (const paragraph of entry.essay) {
           const p = document.createElement("p");
-          p.textContent = paragraph;
+          if (paragraph.includes("<")) p.innerHTML = paragraph;
+          else p.textContent = paragraph;
           body.append(p);
+        }
+        if (entry.notes && entry.notes.length) {
+          const list = document.createElement("ol");
+          list.className = "notes";
+          entry.notes.forEach((note, index) => {
+            const item = document.createElement("li");
+            item.id = "note-" + (index + 1);
+            if (note.includes("<")) item.innerHTML = note;
+            else item.textContent = note;
+            list.append(item);
+          });
+          body.append(list);
         }
       }
 
@@ -98,6 +141,7 @@
       if (!video.src) return;
 
       const frame = exhibit.querySelector(".film-frame");
+      if (!frame) return;
       frame.classList.remove("is-empty");
       frame.replaceChildren();
       const youtube = String(video.src).match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{6,})/);
@@ -112,7 +156,9 @@
       const player = document.createElement("video");
       player.controls = true;
       player.preload = "metadata";
+      player.playsInline = true;
       player.src = sitePath(video.src);
+      if (video.title) player.setAttribute("aria-label", video.title);
       frame.append(player);
     })
     .catch(() => { /* The placeholder copy in the page stays. */ });

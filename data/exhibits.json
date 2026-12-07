@@ -3,33 +3,559 @@
   "exhibits": {
     "advertisements": {
       "essay": [
-        "The longer account of this exhibit will go here: how the SUV was sold in the United States, advertisement by advertisement."
+        "If you'd like a more detailed exploration of the History of the SUV in America as seen in a series of advertisements, watch the video below."
       ],
       "video": {
-        "src": "",
-        "caption": "A short video for this exhibit will go here."
+        "src": "videos/suv-advertisements.mp4",
+        "title": "The History of the SUV in a series of Advertisements"
       },
-      "slides": []
+      "slides": [
+        {
+          "id": "benz",
+          "src": "images/advertisements/benz.jpg",
+          "alt": "Mercedes Benz Patent-Motorwagen, 1888",
+          "title": "1888 · Mercedes Benz Patent-Motorwagen",
+          "caption": "This early ad for the Mercedes Benz Patent-Motorwagen advertises its versatility and usefulness in a world not yet accustomed to the automobile. There is text reading \"Always ready for immediate use! — Convenient and absolutely safe!\"",
+          "citation": "Benz & Co. “Patent-Motorwagen mit Gasbetrieb.” Advertisement. Mannheim: Rheinische Gasmotoren-Fabrik, 1888."
+        },
+        {
+          "id": "spyker",
+          "src": "images/advertisements/spyker.jpg",
+          "alt": "Spyker 60HP, 1903",
+          "title": "1903 · Spyker 60HP",
+          "caption": "While not exactly a traditional advertisement, the Spyker's use in racing serves as a form of advertisement for the technology it brought to the road before any other vehicle, 4WD.",
+          "citation": "Spyker. 60 HP four-wheel-drive racing car. First public exhibition, Salon de l’Automobile, Paris, December 1903. Louwman Museum, The Hague."
+        },
+        {
+          "id": "jefferey-quad",
+          "src": "images/advertisements/jefferey-quad.jpg",
+          "alt": "Jefferey Quad Truck, 1913",
+          "title": "1913 · Jefferey Quad Truck",
+          "caption": "The Jeffrey Quad Truck puts the technology of 4WD to use for military applications, as shown in this advertisement.",
+          "citation": "Thomas B. Jeffery Company. “The Jeffery Quad: The Strong-Arm Dentist.” Advertisement. Kenosha, WI, 1913–1916."
+        },
+        {
+          "id": "ford-model-t",
+          "src": "images/advertisements/ford-model-t.jpg",
+          "alt": "Ford Model T, 1921",
+          "title": "1921 · Ford Model T",
+          "caption": "This Model T is being advertised as a \"universal car.\"",
+          "citation": "Ford Motor Company. “Coupe, $695 f.o.b. Detroit.” Advertisement. Sterling Daily Gazette (Sterling, IL), August 11, 1921, 6."
+        },
+        {
+          "id": "chevrolet-suburban",
+          "src": "images/advertisements/chevrolet-suburban.jpg",
+          "alt": "Chevrolet Suburban, 1935",
+          "title": "1935 · Chevrolet Suburban",
+          "caption": "This Chevrolet Suburban Carry-all Ad expands on the idea of a \"universal car\" with an innovation in automotive platforms, putting a car chassis on a truck body.",
+          "citation": "“Chevrolet Announces New Carry-All Model.” Brookville Democrat(Brookville, IN), May 2, 1935. Chevrolet Motor Company. “The New Chevrolet Carryall Suburban.” Advertisement, 1935."
+        },
+        {
+          "id": "jeep-cj2a",
+          "src": "images/advertisements/jeep-cj2a.jpg",
+          "alt": "Jeep CJ2a, 1945",
+          "title": "1945 · Jeep CJ2a",
+          "caption": "Early Jeep CJ2a Ads focused on the machines it could replace, to emphasize its many uses.",
+          "citation": "Willys-Overland Motors. “The Jeep Is Here! First of the Great New Willys Line for 1946.” Advertisement. Turner Motors, Allentown, PA, 1945. Willys-Overland Motors. “Born for War — Ready for Peace.” Advertisement. Saturday Evening Post, July 21, 1945."
+        },
+        {
+          "id": "jeep-1946",
+          "src": "images/advertisements/jeep-1946.jpg",
+          "alt": "Jeep Ad - 1946, 1946",
+          "title": "1946 · Jeep Ad - 1946",
+          "caption": "Jeep marketing eventually switched from machines their vehicles could replace, to the many ways their vehicle could be used, further drawing in the idea of an \"all-purpose\" or \"universal\" vehicle.",
+          "citation": "Willys-Overland Motors. “Across America, around the World, the ‘Jeep’ Does More Jobs for More People.” Advertisement. Saturday Evening Post, February 16, 1946."
+        },
+        {
+          "id": "ford-bronco-brochure",
+          "src": "images/advertisements/ford-bronco-brochure.jpg",
+          "alt": "Ford Bronco Brochure, 1966",
+          "title": "1966 · Ford Bronco Brochure",
+          "caption": "Possibly the first use of the term \"Sport Utility\" though it has not yet been paired with \"vehicle,\" and instead uses this only as a trim level for the '66 Bronco.",
+          "citation": "Ford Motor Company. “Three Broncos to Choose From.” In 1966 Ford Bronco, sales brochure, 4. Dearborn, MI: Ford Division, 1966."
+        },
+        {
+          "id": "monte-carlo",
+          "src": "images/advertisements/monte-carlo.jpg",
+          "alt": "Chevrolet Monte Carlo, 1970",
+          "title": "1970 · Chevrolet Monte Carlo",
+          "caption": "In the early 70s, fuel is cheap and cars use a lot of it. Manufacturers such as Chevrolet appeal to the excess characterizing the period, with great success.",
+          "citation": "Chevrolet Motor Division. “At $3,123, It’s a Lot More Car Than It Has to Be.” Advertisement for the 1970 Monte Carlo. 1970."
+        },
+        {
+          "id": "pinto",
+          "src": "images/advertisements/pinto.jpg",
+          "alt": "Ford Pinto, 1974",
+          "title": "1974 · Ford Pinto",
+          "caption": "After the fuel crisis of 1973, consumers turn to more economical vehicles. Ford leverages here a \"back-to-basics\" approach.",
+          "citation": "Ford Motor Company. “Basic Is When a Car Goes a Long Way on a Little Gas.” Advertisement for the 1974 Pinto. 1974."
+        },
+        {
+          "id": "jeep-cherokee-1975",
+          "src": "images/advertisements/jeep-cherokee-1975.jpg",
+          "alt": "Jeep Cherokee, 1975",
+          "title": "1975 · Jeep Cherokee",
+          "caption": "First official advertisement to use the term \"Sport Utility Vehicle,\" and the likely origin, although its claim to be the best SUV implies the pre-existence of the class as an idea . As regulations crack down on inefficient passenger cars, \"off-road\" capable vehicles like the Jeep Cherokee can keep their big engines, and make full use of them in advertising their raw power.",
+          "citation": "Jeep Corporation. “New Cherokee: It’s a Jeep and-a-Half.” Advertisement for the 1974 Cherokee. 1975."
+        },
+        {
+          "id": "jeep-cherokee-xj",
+          "src": "images/advertisements/jeep-cherokee-xj.jpg",
+          "alt": "Jeep Cherokee XJ, 1984",
+          "title": "1984 · Jeep Cherokee XJ",
+          "caption": "The Jeep Cherokee XJ, using a similar platform technology as the '35 Suburban, wins numerous prestigious awards, advertising them as concrete proof of the technology's feasibility for off-road purposes.",
+          "citation": "American Motors Corporation. \"The New Jeep Cherokee: First in Its Class.\" Advertisement. Popular Science, June 1984."
+        },
+        {
+          "id": "ford-explorer",
+          "src": "images/advertisements/ford-explorer.jpg",
+          "alt": "Ford Explorer, 1990",
+          "title": "1990 · Ford Explorer",
+          "caption": "The Ford Explorer markets itself to families and off-road enthusiasts alike, cementing the idea of the SUV as the essential family vehicle for adventure and road trips.",
+          "citation": "Ford Motor Company. \"Curiosity runs in your family. Your Explorer is ready.\" Advertisement, 1990. Box FM47, J. Walter Thompson Company Domestic Advertisements Collection. John W. Hartman Center for Sales, Advertising & Marketing History, Duke University Libraries. https://idn.duke.edu/ark:/87924/r4833ns2v."
+        },
+        {
+          "id": "toyota-rav4",
+          "src": "images/advertisements/toyota-rav4.jpg",
+          "alt": "Toyota RAV4, 1996",
+          "title": "1996 · Toyota RAV4",
+          "caption": "The Toyota RAV4 and Honda CRV have been trading spots as the bestselling SUVs in America for the past few years. They accomplished this by positioning themselves early in their marketing as \"the perfect companion in any landscape\"",
+          "citation": "Toyota Motor Sales, U.S.A., Inc. “This Is Jeremy Wolff’s RAV4 Dream.” Advertisement. Life, March 1996."
+        },
+        {
+          "id": "honda-crv",
+          "src": "images/advertisements/honda-crv.jpg",
+          "alt": "Honda CRV, 1997",
+          "title": "1997 · Honda CRV",
+          "caption": "Even within the \"universal car\" theme of SUV advertising, manufacturers don't lose sight of the need to emphasize off-road readiness and capability.",
+          "citation": "American Honda Motor Co., Inc. \"Presenting the CR-V from Honda: Surfing Guidelines.\" Advertisement. Time, 1997."
+        },
+        {
+          "id": "lexus",
+          "src": "images/advertisements/lexus.jpg",
+          "alt": "Lexus RX300, 1998",
+          "title": "1998 · Lexus RX300",
+          "caption": "The Lexus RX300, which brought the luxury SUV market to America, still doesn't forget to emphasize off-road features.",
+          "citation": "Lexus (Toyota Motor Sales, U.S.A., Inc.). Advertisement for the 1999 Lexus RX 300 (\"The New RX 300\"). Time, 1998."
+        },
+        {
+          "id": "cadillac-escalade",
+          "src": "images/advertisements/cadillac-escalade.jpg",
+          "alt": "Cadillac Escalade, 1999",
+          "title": "1999 · Cadillac Escalade",
+          "caption": "Cadillac acknowledges the SUV innovation that came before, allowing the SUV to become popular, and in the case of the lexus, opening the Luxury SUV market that Cadillac would enter with the Escalade. Competition is, for the most part, a healthy part of the automotive industry, but in the early 2000s the type of competition would show a marked shift.",
+          "citation": "Cadillac (General Motors Corp.). \"The Cadillac Escalade Has Arrived. (Our Sincere Thanks to the Opening Acts.).\" Advertisement. [Magazine Title], [Month Year, e.g., May 1999]."
+        },
+        {
+          "id": "hummer-h2",
+          "src": "images/advertisements/hummer-h2.jpg",
+          "alt": "Hummer H2, 2003",
+          "title": "2003 · Hummer H2",
+          "caption": "SUVs got bigger, appealing to the desire to keep one's family safe. This resulted in an \"Arms Race,\" continually increasing the size and power of SUVs.",
+          "citation": "General Motors. \"When the asteroid hits and civilization crumbles, you'll be ready.\" Advertisement for Hummer H2. Created by Modernista!. [Magazine Name], [Month/Date, 2002 or 2003], [page numbers]."
+        },
+        {
+          "id": "mercedes-benz-m-class",
+          "src": "images/advertisements/mercedes-benz-m-class.jpg",
+          "alt": "Mercedes Benz M-Class, 2015",
+          "title": "2015 · Mercedes Benz M-Class",
+          "caption": "Moving into the 2010s and 2020s, SUVs are moving more towards efficiency with the advent of the hybrid powertrain, and shifting the safety conversation from size and power to advanced technological features. This ad for the Mercedes Benz ML class claims it as another \"first of its class\" vehicle, appealing to a legacy of innovation going back to the first Benz automobile. Similar to advertising for the 1888 Benz, it emphasizes the versatility and capability that has come to be associated with the SUV.",
+          "citation": "Mercedes-Benz USA, LLC. 2015 M-Class. Montvale, NJ: Mercedes-Benz USA, LLC, 2014. Brochure. [1]"
+        }
+      ]
     },
     "cars": {
       "essay": [
-        "The longer account of this exhibit will go here: the history of the SUV in the United States, told through the vehicles themselves."
+        "The early lineage of the American SUV begins in the early twentieth century, when the automobile began to serve purposes beyond simple passenger transportation. Early developments in the realm of four-wheel-drive technology and the combination of passenger-car bodies with truck platforms. The 1934 Chevrolet Suburban Carryall, for example, combined the passenger capacity of an automobile with the durability and carrying capacity of a commercial vehicle. The Second World War accelerated this development considerably, as the military's demand for vehicles capable of traversing difficult terrain led to the widespread production of four-wheel-drive vehicles, most famously the Willys MB Jeep. Following the war, surplus military vehicles entered civilian use, while manufacturers recognized an opportunity to adapt their designs for ordinary consumers. The introduction of the civilian Jeep CJ in 1945 helped establish the SUV's earliest identity as a versatile vehicle capable of serving both practical and recreational purposes.",
+        "During the decades that followed, vehicles like the Jeep CJ and Ford Bronco were marketed around their ability to do almost anything. They could be used for agricultural work, outdoor recreation, and everyday errands. The first two were evidently the strongest, as these vehicles appealed the most to rural Americans and outdoor enthusiasts. They remained, for the most part, specialized vehicles built on truck platforms with limited passenger accommodations and considerable compromises for on-road comfort and performance. The 1973 Fuel Crisis shook the landscape of the automobile industry, as gasoline shortages and rising fuel prices caused Congress to take action with fuel-economy regulations that were applied differently across what they termed “passenger cars” and “off-road capable vehicles.” This led to a situation in which early SUVs were held to much more lenient fuel standards than other types of cars.",
+        "Jeep introduced the Cherokee in 1974, as a smaller alternative to the Grand Wagoneer, retaining traditional body-on-frame construction while demonstrating that consumers were interested in more compact utility vehicles. The same year also saw Jeep use the term \"sport utility vehicle\" in its advertising, helping establish the terminology that would eventually define the category.",
+        "The most consequential development came in 1984, when Jeep introduced the Cherokee XJ. Rather than simply shrinking an existing truck-based SUV, Jeep engineers developed an entirely new vehicle using unibody construction, integrating the body and chassis into a single structure. This allowed the Cherokee to offer considerably more passenger and cargo space relative to its exterior dimensions than its competitors, with the additional and highly consequential benefit of improving its on-road handling. It was designed primarily as an everyday automobile, with off-road capability retained as an additional feature rather than its central purpose. Automotive journalists increasingly compared it with passenger cars, with <em>Automobile</em> magazine describing it as \"more of an all-wheel drive car than an off-road truck.<a class=\"note-ref\" href=\"#note-1\"><sup>1</sup></a>\" Over its initial seventeen-year production run, the Cherokee XJ sold more than three million units. Its success demonstrated that an SUV could compete directly with conventional passenger vehicles in comfort, practicality, and driving characteristics without abandoning the raised ride height and rugged appearance that distinguished the category. It also established the engineering and marketing foundations of the modern crossover SUV.",
+        "The next major turning point was the introduction of the 1991 Ford Explorer. Designed to take the place of the discontinued Bronco II, the Explorer was poised to appeal to a broader consumer market, particularly American families. Ford recognized that the traditional two-door SUV appealed primarily to younger buyers, while families increasingly wanted additional passenger capacity, interior space, and convenience. By offering both, they could retain the traditional audience while the four-door Explorer addressed the additional demands of family oriented consumers. This strategy proved enormously successful, and by 1994, it had become the ninth best-selling vehicle in the United States, making it the first SUV to come anywhere close to the top ten. More importantly, the Explorer helped transform the SUV from a specialized recreational vehicle into a mainstream family automobile. Its popularity demonstrated that consumers were increasingly willing to purchase an SUV not because they required its off-road capabilities, but because of a new capability it offered, through a combination of space, versatility, comfort, and a commanding driving position.",
+        "As the Explorer established the SUV as a viable alternative to the family sedan and station wagon, manufacturers began experimenting with expanding the category into new markets. The 1992 GMC Typhoon demonstrated that SUVs could offer genuine sports-car performance, using a turbocharged 4.3-liter V6 to achieve acceleration comparable to contemporary performance cars. Meanwhile, the Toyota RAV4, introduced in the American market for the 1996 model year, brought the SUV concept into a smaller and more affordable package. Combining the raised ride height and practicality of an SUV with the dimensions and road manners of a passenger car, the RAV4 helped establish the crossover as a major segment. The Honda CR-V followed in 1997, further expanding the market. These vehicles demonstrated that the SUV did not need to be large, particularly powerful, or especially capable off-road to appeal to ordinary consumers. Instead, its appeal increasingly rested on its versatility and ability to accommodate the everyday needs of American motorists, while keeping them comforted with the fact that if necessary, they could perform well enough off-road.",
+        "The SUV's expansion into the luxury market represented another significant transformation. Lexus introduced the LX 450 and RX 300 in the late 1990s, bringing both traditional and crossover SUVs into the premium segment. Lincoln followed with the Navigator for the 1998 model year, combining the size and capability of a full-size SUV with the interior expected of a luxury automobile. Cadillac responded with the Escalade in 1999, while Mercedes-Benz increasingly repositioned its traditionally utilitarian G-Class as a luxury vehicle, introducing the G500 through its American dealer network in 2002. The SUV was no longer simply a practical alternative to a passenger car; it had become a symbol of wealth and status. Even manufacturers traditionally associated with sports cars began entering the market. BMW introduced the X5 in 1999, combining the elevated seating position and all-wheel-drive capabilities of an SUV with the handling characteristics expected of a BMW. The enthusiast response was mixed, but positive enough to open the gates to a whole category of sporty SUVs. Porsche, for instance, followed with the Cayenne in 2002, a vehicle that approximately doubled the company's American sales. These developments demonstrated that the SUV could be adapted to nearly every automotive market, from affordable transportation to high-performance luxury.",
+        "By the early 2000s, the SUV had become firmly established in American consumer culture, but its growing popularity also brought new concerns. Manufacturers increasingly competed to produce larger and more imposing vehicles, creating what researchers described as an SUV \"arms race.\"<a class=\"note-ref\" href=\"#note-2\"><sup>2</sup></a> The Hummer H1 and H2 became particularly recognizable examples, marketed as civilian interpretations of military vehicles and emphasizing their imposing size and rugged appearance. Even crossover manufacturers began advertising their vehicles in terms of having more interior space than anything else in their respective classes. This competition raised questions about fuel consumption and road safety on two fronts particularly the dangers heavier vehicles posed to occupants of smaller cars, pedestrians, and cyclists, and the rollover risks associated with taller, more top-heavy vehicles. In 2003, Senator John McCain presided over Senate hearings examining SUV safety, including rollover risks and the consequences of vehicle weight disparities. Although the hearings brought these concerns into the national political debate, they produced relatively limited changes to SUV-specific safety policy, possibly because, as they acknowledged in the hearing, policymakers had learned from earlier fuel regulation attempts that regulating the automotive market could have unintended consequences. The market continued to move toward larger vehicles, demonstrating how deeply the SUV had become embedded in American automobile manufacturing and consumer preferences.",
+        "Since the 2010s, the SUV has continued to evolve, increasingly incorporating hybrid and electric powertrains. Tesla's introduction of the Model X in 2015 demonstrated that the SUV could transition into the electric era while retaining its familiar format, and other manufacturers have since introduced electric crossovers and full-size SUVs of their own. Hybrid technology has also proved particularly popular with the SUV consumer. Nevertheless, the fundamental appeal of the vehicle has remained remarkably consistent: the perceived versatility. According to the EPA's 2025 Automotive Trends Report, SUVs accounted for approximately 60 percent of new vehicles produced for the American market in model year 2024.<a class=\"note-ref\" href=\"#note-3\"><sup>3</sup></a> The success of the SUV is largely due to the ability of manufacturers to repeatedly reinvent the category, accommodating new expectations. The Jeep CJ sold versatility, the Cherokee XJ sold practicality, the Explorer sold family transportation, the Escalade sold luxury, and the BMW X5 sold performance. The SUV became a vehicle capable of fulfilling nearly every purpose once served by the traditional American automobile."
       ],
       "video": {
         "src": "",
         "caption": "A short video for this exhibit will go here."
       },
-      "slides": []
+      "slides": [
+        {
+          "id": "benz-patent-motorwagen",
+          "src": "images/cars/benz-patent-motorwagen.jpg",
+          "alt": "The Benz Patent-Motorwagen, a three-wheeled carriage with a small gasoline engine.",
+          "title": "1885 · Benz Patent-Motorwagen",
+          "caption": "In 1885 Carl Benz built the Patent-Motorwagen, the first gasoline-powered vehicle widely agreed to have begun the automotive era. For its first three years it went almost nowhere. Then his wife, Bertha Benz drove it about 120 miles from Mannheim to Pforzheim with her two children, acting as her own mechanic and filling the tank at pharmacies along the way. News of the trip spread, and orders came flooding in.",
+          "citation": "Carl Benz. Patent-Motorwagen. Mannheim, 1885.",
+          "credit": "Photograph by DaimlerChrysler AG. CC BY-SA 3.0, via Wikimedia Commons."
+        },
+        {
+          "id": "spyker-60hp",
+          "src": "images/cars/spyker-60hp.jpg",
+          "alt": "A yellow 1903 Spyker 60 HP, an early racing car with all-wheel drive.",
+          "title": "1903 · Spyker 60 HP",
+          "caption": "In 1903 the Spyker 60 HP, built by brothers Jacobus and Hendrik-Jan Spijker for Grand Prix racing, became the first gasoline vehicle with all-wheel drive. Power being sent to all four wheels would become one of the signature features of the SUV.",
+          "citation": "Spyker. 60 HP. Amsterdam, 1903.",
+          "credit": "Photograph by Calreyn88. CC BY-SA 4.0, via Wikimedia Commons."
+        },
+        {
+          "id": "ford-model-t",
+          "src": "images/cars/ford-model-t.jpg",
+          "alt": "A 1909 Ford Model T touring car, with a high body and narrow tires.",
+          "title": "1908 · Ford Model T",
+          "caption": "In 1908 Henry Ford’s Model T took the automobile from a luxury toy to a practical, mass-manufactured vehicle. To make it fit for rural life, Ford gave it a tougher suspension and a raised ride height.",
+          "citation": "Ford Motor Company. Model T. Detroit, 1908.",
+          "credit": "Photograph by Alexander Migl. CC BY-SA 4.0, via Wikimedia Commons. A 1909 touring car."
+        },
+        {
+          "id": "jeffery-quad",
+          "src": "images/cars/jeffery-quad.jpg",
+          "alt": "A Jeffery Quad truck in U.S. Marine Corps service, with a canvas cargo bed.",
+          "title": "1912 · Jeffery Quad",
+          "caption": "In 1912 the Thomas B. Jeffery Company in Wisconsin joined all-wheel drive to an affordable, mass-market truck, the Jeffery Quad. In 1916 the United States sent these trucks, re-fitted with armor and guns, into Mexico on the Punitive Expedition. The expedition where four-wheel-drive became essential to military operations.",
+          "citation": "Thomas B. Jeffery Company. Jeffery Quad. Kenosha, WI, 1912.",
+          "credit": "Photograph by the United States Marine Corps. Public domain, via Wikimedia Commons."
+        },
+        {
+          "id": "chevrolet-suburban-carryall",
+          "src": "images/cars/chevrolet-suburban.jpg",
+          "alt": "A mid-1930s Chevrolet Suburban Carryall, a passenger body on a truck chassis.",
+          "title": "1934 · Chevrolet Suburban Carryall",
+          "caption": "In 1934 the Chevrolet Suburban Carryall went into production as the first vehicle resembling the modern SUV: a passenger-car body on a truck chassis. It was not yet offered with four-wheel drive, as the parts for that were not in widespread production, and the cost would have been too high.",
+          "citation": "Chevrolet. Suburban Carryall. 1934.",
+          "credit": "Photograph by Mustang Joe. CC0, via Wikimedia Commons. A 1936 Suburban, the early carryall."
+        },
+        {
+          "id": "willys-mb",
+          "src": "images/cars/willys-mb.jpg",
+          "alt": "A wartime Willys MB jeep, open-topped, with a flat fender and a spare tire on the back.",
+          "title": "1941 · Willys Jeep MB",
+          "caption": "The Second World War brought U.S. government contracts for off-road vehicles. A major contract went to Willys-Overland, which built the four-wheel-drive Jeep MB. The capacity to manufacture this kind of vehicle expanded quickly to meet the demands of the war, and as more manufacturers, such as Dodge, Ford, and Chevrolet, received contracts of their own.",
+          "citation": "Willys-Overland Motors. Jeep MB. Toledo, OH, 1941.",
+          "credit": "Photograph by Lothar Spurzem. CC BY-SA 2.0 DE, via Wikimedia Commons. A 1944 MB."
+        },
+        {
+          "id": "jeep-cj2a",
+          "src": "images/cars/jeep-cj2a.jpg",
+          "alt": "A civilian Willys Jeep CJ-2A, with a tailgate and a spare tire mounted on the side.",
+          "title": "1945 · Jeep CJ-2A",
+          "caption": "After the war, surplus military vehicles went to civilians, many of them soldiers returning to rural life. Automakers who now had the capacity to build large amounts of four-wheel-drive passenger vehicles cheaply began doing so. The Jeep CJ, was among the first, adapted directly from the MB.",
+          "citation": "Willys-Overland Motors. Jeep CJ-2A. Toledo, OH, 1945.",
+          "credit": "Photograph by David Berry. CC BY 2.0, via Wikimedia Commons."
+        },
+        {
+          "id": "ford-bronco-1966",
+          "src": "images/cars/ford-bronco-1966.jpg",
+          "alt": "A turquoise 1966 Ford Bronco Sports Utility, with an open cargo bed and a white roof.",
+          "title": "1966 · Ford Bronco",
+          "caption": "Ford released the Bronco as an all-purpose vehicle, in Roadster, Wagon, and Sports Utility forms. It was not yet calling it a sports utility vehicle outside of a trim level. Interestingly, the Sports Utility model looks the least like what is called an SUV today, and the most like a pickup, proving that while this may have been an SUV, it wasn’t the first to actually be called by that name.",
+          "citation": "Ford Motor Company. Bronco. Dearborn, MI, 1966.",
+          "credit": "Photograph by MercurySable99. CC BY-SA 4.0, via Wikimedia Commons. The Sports Utility, the open-bed Bronco."
+        },
+        {
+          "id": "jeep-cherokee-sj",
+          "src": "images/cars/jeep-cherokee-sj.jpg",
+          "alt": "A beige two-door Jeep Cherokee of the mid-1970s, with a long wagon body.",
+          "title": "1974 · Jeep Cherokee",
+          "caption": "Working from market research, Jeep released the Cherokee (internal model designation SJ) in 1974, a station-wagon body on a truck chassis. The Cherokee SJ arrived as a smaller replacement for the Grand Wagoneer. From 1974 to 1983 it sold about 197,833 units, a large number relative to the similar vehicles of the day. This is also the truck whose advertisement is generally taken as the first use of the words “sports utility vehicle,” although the ad already spoke of the class as one that already existed.",
+          "citation": "Jeep Corporation. Cherokee (SJ). Toledo, OH, 1974.",
+          "credit": "Photograph by Mr.choppers. CC BY-SA 3.0, via Wikimedia Commons. A 1975 Cherokee."
+        },
+        {
+          "id": "ford-bronco-ii",
+          "src": "images/cars/ford-bronco-ii.jpg",
+          "alt": "A two-door Ford Bronco II, blue over silver, with a short wagon body.",
+          "title": "1984 · Ford Bronco II",
+          "caption": "Smaller SUVs had found buyers, and most competitors answered by resizing what they already built. The Bronco became the Bronco II, and the full-size Blazer became the S-10 Blazer. This short-lived group of “mini-machines” was criticized for giving up performance and usefulness without gaining much in fuel efficiency. Jeep was working on a different answer.",
+          "citation": "Ford Motor Company. Bronco II. Dearborn, MI, 1984.",
+          "credit": "Photograph by IFCAR. Public domain, via Wikimedia Commons."
+        },
+        {
+          "id": "jeep-cherokee-xj",
+          "src": "images/cars/jeep-cherokee-xj.jpg",
+          "alt": "A white four-door Jeep Cherokee XJ, seen from the rear, with a square tailgate.",
+          "title": "1984 · Jeep Cherokee XJ",
+          "caption": "Jeep’s engineers built a new vehicle instead of shrinking the old one. The chassis code was XJ, for experimental Jeep. It was the first true unibody SUV, what we would now call a crossover. It was an on-road vehicle first, with off-road ability still very much in the picture, just one step down the list of priorities. For instance, losing the front leaf springs hurt the approach angle, but gained passenger space. It was smaller than its rivals and had more cargo room, with less power but a quicker 0–60. Three magazines named it off-roader of the year. Car and Driver called a comparison inside the class meaningless, and later Automobile called it more of an all-wheel-drive car than an off-road truck. Over a 17-year run it sold more than 3 million, nearly as many per year as the SJ Cherokee had sold in its whole life.",
+          "citation": "American Motors Corporation. Jeep Cherokee (XJ). Toledo, OH, 1984.",
+          "credit": "Photograph by Christopher Ziemnowicz. CC0, via Wikimedia Commons."
+        },
+        {
+          "id": "ford-explorer-1991",
+          "src": "images/cars/ford-explorer.jpg",
+          "alt": "A white four-door Ford Explorer of the early 1990s, parked at a curb.",
+          "title": "1991 · Ford Explorer",
+          "caption": "The Explorer replaced the Bronco II for 1991. Before it was on sale, Four Wheeler Magazine named it Four Wheeler of the Year, and Ford said it expected to lead the compact sport-utility market by the fourth quarter of 1990. Incredibly, it did. By the early 1990s it was selling more SUVs in a year than the Cherokee XJ at its peak, and by 1994 it was the ninth-best-selling vehicle in the country. No SUV had come near the top ten. Ford aimed the two-door at younger buyers and the four-door at families, in particular exploring women as a new category, already a third of SUV buyers. Ford set a goal of increasing that percentage to half, with one vehicle. They made changes to the traditional formula that might help accomplish this, moving the spare tire under the frame to free the cargo area, and offering four-wheel anti-lock brakes, still uncommon on passenger cars. The Explorer made the SUV the essential vehicle for the American family.",
+          "citation": "Ford Motor Company. Explorer. Dearborn, MI, 1991.",
+          "credit": "Photograph by LukaCali. CC BY-SA 4.0, via Wikimedia Commons. A 1991–1994 Explorer."
+        },
+        {
+          "id": "gmc-typhoon",
+          "src": "images/cars/gmc-typhoon.jpg",
+          "alt": "A white two-door GMC Typhoon, with a ground-effects body kit and a Typhoon badge.",
+          "title": "1992 · GMC Typhoon",
+          "caption": "The GMC Typhoon, with a 4.3-liter turbocharged V6, arrived in 1992 as an SUV sold for sports-car performance. Its 0–60 time was 5.3 seconds, in the neighborhood of the Chevrolet Corvette of the day. That Corvette, built from the ground up for speed and held to the passenger-car fuel-economy rules, returned about 18 miles per gallon combined and started at $33,635. The Typhoon cost $29,530. Performance had joined the list of things an SUV could be asked to do, and allowed it to take the place of another category of vehicle.",
+          "citation": "GMC. Typhoon. 1992.",
+          "credit": "Photograph by 1994McLarenF1. CC BY-SA 4.0, via Wikimedia Commons."
+        },
+        {
+          "id": "toyota-rav4",
+          "src": "images/cars/toyota-rav4.jpg",
+          "alt": "A black three-door first-generation Toyota RAV4, with a short body and a high stance.",
+          "title": "1996 · Toyota RAV4",
+          "caption": "The RAV4 reached the United States for 1996 and did for the compact crossover what the Explorer had done for the larger SUV. It was an economical way in, about $14,000 to start, against about $20,000 for a comparable Explorer. It kept the raised ride height and the packaging of the Cherokee XJ, and it worked as an everyday vehicle with enough off-road ability for a weekend. Over the four years of the first generation, sales reached about 811,000, far past what Toyota’s executives had expected.",
+          "citation": "Toyota Motor Sales, U.S.A., Inc. RAV4. 1996.",
+          "credit": "Photograph by Alexander-93. CC BY-SA 4.0, via Wikimedia Commons. A first-generation RAV4."
+        },
+        {
+          "id": "lexus-lx450",
+          "src": "images/cars/lexus-lx450.jpg",
+          "alt": "A white Lexus LX 450, a luxury version of the Toyota Land Cruiser, parked in a driveway.",
+          "title": "1996 · Lexus LX 450",
+          "caption": "Lexus entered the SUV market at the end of the 1990s, when the appeal of the Explorer and of SUVs in general was strong almost everywhere except among luxury buyers, who still saw the SUV as a work vehicle for average people. The LX 450 was based on Toyota’s Land Cruiser, another ladder-frame truck that kept development time and cost down. It was built around on-road comfort, with air-ride suspension that could lower the body for getting in and raise it for off-road performance, and an understressed engine tuned for quiet, reliable power, at the expense of fuel efficiency.",
+          "citation": "Lexus. LX 450. 1996.",
+          "credit": "Photograph by IFCAR. Public domain, via Wikimedia Commons."
+        },
+        {
+          "id": "honda-crv",
+          "src": "images/cars/honda-crv.jpg",
+          "alt": "A beige first-generation Honda CR-V, with roof rails and a dark lower body.",
+          "title": "1997 · Honda CR-V",
+          "caption": "The RAV4 had opened a second wave of compact crossovers for the ordinary buyer, and this time other manufacturers wouldn’t lag behind. The Honda CR-V followed for 1997. In the present day, these two similar vehicles have been trading the spot as the #1 most sold SUV in the United States for years.",
+          "citation": "American Honda Motor Co., Inc. CR-V. 1997.",
+          "credit": "Photograph by Bull-Doser. Public domain, via Wikimedia Commons. A first-generation CR-V."
+        },
+        {
+          "id": "lexus-rx300",
+          "src": "images/cars/lexus-rx300.jpg",
+          "alt": "A gold first-generation Lexus RX 300, a car-based luxury crossover.",
+          "title": "1998 · Lexus RX 300",
+          "caption": "The RX 300 was the first crossover SUV marketed as a luxury car. Like the LX, it put on-road handling and comfort first, with air-ride suspension and an understressed engine noted for quietness and smooth power. Luxury buyers, it turned out, wanted one vehicle that could work outside its own segment just as much as everyone else did.",
+          "citation": "Lexus. RX 300. 1998.",
+          "credit": "Photograph by IFCAR. Public domain, via Wikimedia Commons. A first-generation RX 300."
+        },
+        {
+          "id": "lincoln-navigator",
+          "src": "images/cars/lincoln-navigator.jpg",
+          "alt": "A white first-generation Lincoln Navigator, with a bright vertical-bar grille.",
+          "title": "1998 · Lincoln Navigator",
+          "caption": "Lincoln introduced the Navigator for 1998, combining the size and capability of the Ford Expedition with leather, wood trim, and the fittings expected of a luxury sedan. Its success caught General Motors by surprise, but not for long.",
+          "citation": "Lincoln. Navigator. 1998.",
+          "credit": "Photograph by IFCAR. Public domain, via Wikimedia Commons. A first-generation Navigator."
+        },
+        {
+          "id": "cadillac-escalade-1999",
+          "src": "images/cars/cadillac-escalade.jpg",
+          "alt": "A silver first-generation Cadillac Escalade, a full-size luxury SUV.",
+          "title": "1999 · Cadillac Escalade",
+          "caption": "Cadillac answered the Navigator with the Escalade in 1999, based on the GMC Yukon. It brought Cadillac styling and a luxury interior to the full-size SUV. By the end of the 1990s the SUV was a family vehicle and, just as much, a sign of wealth and status.",
+          "citation": "Cadillac. Escalade. 1999.",
+          "credit": "Photograph by IFCAR. Public domain, via Wikimedia Commons. A first-generation Escalade."
+        },
+        {
+          "id": "bmw-x5",
+          "src": "images/cars/bmw-x5.jpg",
+          "alt": "A silver first-generation BMW X5, with the high body of an SUV and the face of a BMW sedan.",
+          "title": "1999 · BMW X5",
+          "caption": "If Lexus had shown that luxury buyers would take an SUV, and the Typhoon had shown that an SUV could run with a sports car, BMW put both ideas in one vehicle. The X5, introduced in 1999, kept the high seat and all-wheel drive and was expected to handle like a BMW. Enthusiasts were skeptical, and magazine reviews were mixed. It proved to be a success in the eyes of consumers, however, as 100,000 were sold in the United States in the first two years, a large number for a vehicle aimed at a niche.",
+          "citation": "BMW. X5. 1999.",
+          "credit": "Photograph by Dinkun Chen. CC BY-SA 4.0, via Wikimedia Commons. A first-generation X5."
+        },
+        {
+          "id": "mercedes-g500",
+          "src": "images/cars/mercedes-g500.jpg",
+          "alt": "A black Mercedes-Benz G-Class with a V8 badge, the boxy civilian Geländewagen.",
+          "title": "2002 · Mercedes-Benz G 500",
+          "caption": "Mercedes-Benz moved the G-Class away from its rugged, military image and toward an upmarket one, leveraging the luxury associated with the Mercedes name to do it. In 2002 the company began selling the G 500 through its American dealer network for the first time. It had a powerful V8, an upscale interior, and a price approaching $75,000.",
+          "citation": "Mercedes-Benz. G 500. 2002.",
+          "credit": "Photograph by IFCAR. Public domain, via Wikimedia Commons. A G-Class V8."
+        },
+        {
+          "id": "porsche-cayenne",
+          "src": "images/cars/porsche-cayenne.jpg",
+          "alt": "A gray first-generation Porsche Cayenne, with round headlights and a wide Porsche nose.",
+          "title": "2003 · Porsche Cayenne",
+          "caption": "Porsche, in trouble in the early 2000s, followed the example set by BMW. The Cayenne doubled Porsche’s U.S. sales and took a low-volume sports-car company that had been struggling to a wider public. From then on, a manufacturer selling too few cars had a way out: sell an SUV. Lamborghini, Aston Martin, Bentley, Rolls-Royce, and eventually Ferrari would do it too, usually receiving complaints from enthusiasts but enough sales to keep the brand healthy.",
+          "citation": "Porsche. Cayenne. 2003.",
+          "credit": "Photograph by Bull-Doser. Public domain, via Wikimedia Commons. A first-generation Cayenne."
+        },
+        {
+          "id": "hummer-h2-exhibit",
+          "src": "images/cars/hummer-h2.jpg",
+          "alt": "A tan Hummer H2, tall and wide, parked at a curb.",
+          "title": "2003 · Hummer H2",
+          "caption": "Through the 2000s many SUVs grew, and the competition became what Michelle J. White called an arms race, as each maker tried to offer the largest vehicle in a segment. She pointed to the Hummer H1 and H2, “tanks for the road,” a phrase taken from General Motors’ own marketing. Buyers believed that a heavier vehicle was safer for the people inside it, and that as long as somebody else was driving something bigger than their car, they were at a disadvantage.",
+          "citation": "General Motors. Hummer H2. 2003.",
+          "credit": "Photograph by Ermell. CC BY-SA 4.0, via Wikimedia Commons."
+        },
+        {
+          "id": "tesla-model-x",
+          "src": "images/cars/tesla-model-x.jpg",
+          "alt": "A white Tesla Model X, a low electric crossover with a blank front where a grille would be.",
+          "title": "2015 · Tesla Model X",
+          "caption": "Since the 2010s the SUV has become more efficient as well as more common. Hybrid and electric powertrains made that possible. The fully electric Tesla Model X, introduced in 2015, opened a set of choices for buyers who wanted the SUV without the fuel use that had defined the class, but the batteries and electric motors make these vehicles larger and heavier than the SUVs before them. There’s also been improvements in safety, as advance driver-assistance systems are meant to keep a crash from happening before a vehicle’s size and weight can become a factor.",
+          "citation": "Tesla. Model X. 2015.",
+          "credit": "Photograph by Alexander Migl. CC BY-SA 4.0, via Wikimedia Commons."
+        }
+      ],
+      "notes": [
+        "Cumberford, Robert. \"Jeep Cherokee: Twenty Greatest Cars.\" <em>Automobile Magazine</em>. March 15, 2006. https://www.motortrend.com/features/jeep-cherokee-2",
+        "White, Michelle J. \"The 'Arms Race' on American Roads: The Effect of Sport Utility Vehicles and Pickup Trucks on Traffic Safety.\" <em>The Journal of Law and Economics</em> 47, no. 2 (2004): 333–355. https://doi.org/10.1086/422979.",
+        "U.S. Environmental Protection Agency. <em>The 2025 EPA Automotive Trends Report: Fuel Economy and Technology since 1975</em>. EPA-420-R-26-001. February 2026. https://www.epa.gov/system/files/documents/2026-02/420r26001.pdf."
+      ]
     },
     "movies": {
       "essay": [
-        "The longer account of this exhibit will go here: the history of the SUV in the United States, told through the movies."
+        "The way SUVs are shown in American media - on film, television, and in music, reflect the ways Americans see SUVs. This is a bit of a chicken-and-egg situation. Sometimes, as with the case of vehicles used in <em>Jurassic Park</em> (1993) and <em>The Lost World: Jurassic Park</em> (1997), manufacturers choose to purposefully put their vehicles in the public eye to create a certain perception of them. In the earlier film, the Ford Explorer and the Jeep Wrangler are shown as two sides of the SUV - the family vehicle, and the work vehicle.<a class=\"note-ref\" href=\"#note-1\"><sup>1</sup></a> Later, Mercedes would take over product placement for vehicles in the <em>Jurassic Park</em> franchise, and would use the opportunity to show one of their vehicles fulfilling both roles, while adding in luxury.<a class=\"note-ref\" href=\"#note-2\"><sup>2</sup></a>",
+        "Other times, real life events that make the news put a vehicle in the spotlight without anyone having planned it. The OJ Simpson chase put a Ford Bronco on the screen of millions of Americans.<a class=\"note-ref\" href=\"#note-3\"><sup>3</sup></a> It’s difficult to predict what effect such an event will have. The low-speed nature of the chase may have made the Ford Bronco look like it lacked performance, or the association with OJ Simpson, as an athlete or as a suspected murderer, could have created a positive or negative image of the vehicle as a whole. In this particular case, the Bronco experienced a slight but noticeable sales bump over the next two months. Ford retired the nameplate only a couple years later, to bring it back in 2021.",
+        "Some films pull from existing perceptions of vehicles to create parody or assign a particular perception to a character or event. The Jeep Wrangler in <em>Clueless</em>, parodies the fact that SUVs, in particular those designed specifically for off-road use, are rarely used for that purpose, instead being valued by teenagers who either value other features of the vehicle or value the off-road features because they make up for their lack of driving skill.<a class=\"note-ref\" href=\"#note-4\"><sup>4</sup></a> <em>Breaking Bad</em> places Walter White in a Pontiac Aztek because it is a car that represents the character the show’s producers want the audience to see. It’s awkward, undecided, plain at best even in its utilitarianism.<a class=\"note-ref\" href=\"#note-5\"><sup>5</sup></a> These ideas can only be communicated effectively to an audience that already has an idea of a vehicle in their heads. In <em>The Sopranos</em>, Tony Soprano drives a Chevrolet Suburban at first, and in later seasons a Cadillac Escalade. The Suburban represents a balance between domestic life and power, represented in the capabilities and size of the vehicle.<a class=\"note-ref\" href=\"#note-6\"><sup>6</sup></a> The Escalade takes this formula and adds in luxury to the mix.",
+        "The Escalade is an excellent example of how a particular subculture in media has gotten attached to SUVs. In the two examples of music videos shown, it’s performing two functions. One is its basic function of vehicular transportation, and the other is a function that the consumers and users of the vehicle have put on it: it’s a statement of luxury and wealth.<a class=\"note-ref\" href=\"#note-7\"><sup>7</sup></a>",
+        "The later music videos, both of which feature the Cullinan, strip back the functions to leave only the latter. Lil Baby mentions two “trucks” in the music video, neither of which is the Rolls Royce, and displays the SUV in the same way as jewelry.<a class=\"note-ref\" href=\"#note-8\"><sup>8</sup></a> Drake, in <em>What’s Next?</em> spends a lot of time in a Rolls-Royce Cullinan that’s been highly modified, similar to the way that the Escalade in 50 Cent’s video was modified, but in Drake’s song there is no direct mention of the car or its modifications, and the video even makes it seem as though the interior of that car is the interior of another car that’s shown driving onscreen.<a class=\"note-ref\" href=\"#note-9\"><sup>9</sup></a>",
+        "The SUV in American media culture has at various times and for various people been an icon of utility, family, power, luxury, wealth, and combinations of all these things. It can be anything, even boring and unappealing, and although it can take on all these qualities in the way it is perceived, it is never limited to any one of them, nor must it necessarily lose others. From its early portrayals as a practical off-road workhorse or suburban family vehicle to its transformation into a high-status symbol of opulence and modern lifestyle, the SUV continues to reflect the evolving values, desires, and cultural aspirations of American society."
       ],
       "video": {
         "src": "",
         "caption": "A short video for this exhibit will go here."
       },
-      "slides": []
+      "slides": [
+        {
+          "id": "ford-explorer-jurassic-park",
+          "src": "images/media/ford-explorer-jurassic-park.jpg",
+          "alt": "A Ford Explorer in Jurassic Park tour livery, number 08, at a Universal park.",
+          "title": "1993 · Ford Explorer in Jurassic Park",
+          "caption": "The visitor cars are 1992 Ford Explorer XLTs, interestingly put in where the Michael Crichton novel the film is based on had used Toyota Land Cruisers. Ford’s product-placement lead, Frank Devaney, placed an Explorer in the film to emphasize the family-adventure aspect of the vehicle. The Explorer used in this film is often considered amongst the most iconic movie vehicles of all time.",
+          "citation": "Steven Spielberg, director. Jurassic Park. Universal City, CA: Universal Pictures, 1993. 2 hr., 7 min.",
+          "credit": "Photograph by tdhedengren. CC BY-SA 2.0, via Wikimedia Commons. A tour Explorer in the park’s livery, not a frame from the film."
+        },
+        {
+          "id": "jeep-wrangler-jurassic-park",
+          "src": "images/media/jeep-wrangler-jurassic-park.jpg",
+          "alt": "A Jeep Wrangler in Jurassic Park staff livery, numbered JP05, on display in 2013.",
+          "title": "1993 · Jeep Wrangler in Jurassic Park",
+          "caption": "The staff trucks are Jeep Wrangler YJs. They carry the scientists out to the animals, Nedry steals one for his escape, and Malcolm is in one when the Tyrannosaurus is behind them. Set beside the Explorer, the Wrangler is the working SUV, the truck the island is run with, rather than a vehicle for family transportation.",
+          "citation": "Steven Spielberg, director. Jurassic Park. Universal City, CA: Universal Pictures, 1993. 2 hr., 7 min.",
+          "credit": "Photograph by Pat Loika, 2013. CC BY 2.0, via Wikimedia Commons. A display Jeep in the film’s staff livery."
+        },
+        {
+          "id": "ford-bronco-simpson",
+          "src": "images/media/ford-bronco-simpson.jpg",
+          "alt": "A white Ford Bronco driving toward the camera on a freeway, surrounded by police cars.",
+          "title": "1994 · Ford Bronco, the Simpson pursuit",
+          "caption": "On the evening of June 17, 1994, Al Cowlings drove a white Ford Bronco, with O. J. Simpson in the back, while police followed for about fifty miles of Southern California freeway and the networks carried it live, and people stood on the overpasses to see it go by. This event put the SUV in the eyes of the nation, and led to a slight sales bump over the next two months.",
+          "citation": "Seth Mydans. “Simpson Is Charged, Chased, Arrested.” New York Times, June 18, 1994.",
+          "credit": "The white Ford Bronco during the June 17, 1994 pursuit."
+        },
+        {
+          "id": "jeep-wrangler-clueless",
+          "src": "images/media/jeep-wrangler-clueless.jpg",
+          "alt": "A white Jeep Wrangler with its front wheel against a large terracotta planter.",
+          "title": "1995 · Jeep Wrangler in Clueless",
+          "caption": "Cher Horowitz drives a white 1994 Jeep Wrangler YJ her father has given her, presenting the features a contemporary teenager would care about: four-wheel drive, dual side airbags, and a large sound system, representing capability, safety, and ability to connect to culture. She doesn’t have a license, and is shown to hit parked cars in the movie. The off-road capabilities of the Jeep are repurposed for a life that stays on paved streets. Additionally, whether this was done intentionally for the film or a mistake, that generation of Wrangler did not have airbags.",
+          "citation": "Amy Heckerling, director. Clueless. Hollywood, CA: Paramount Pictures, 1995. 1 hr., 37 min.",
+          "credit": "Cher Horowitz’s Jeep in Clueless."
+        },
+        {
+          "id": "hummer-h1-the-rock",
+          "src": "images/media/hummer-h1.jpg",
+          "alt": "A white Hummer H1 wagon on display, the civilian form of the Humvee.",
+          "title": "1996 · Hummer H1 in The Rock",
+          "caption": "John Mason takes a Humvee through San Francisco while Stanley Goodspeed follows in a Ferrari. Michael Bay, who filmed the driving himself, called that Humvee a tank on wheels: Every time it hits a car, the car is completely demolished. The Humvee is the military truck the civilian Hummer was later built from. The chase scene in this movie juxtaposes the bulk of the Humvee with the speed and agility of the Ferrari, showing that the SUV was still seen to make up for a lack of the sporty qualities of the Ferrari with sheer unstoppable force.",
+          "citation": "Michael Bay, director. The Rock. Hollywood, CA: Hollywood Pictures, 1996. 2 hr., 16 min.",
+          "credit": "Photograph by Thomas Doerfer. CC BY-SA 3.0, via Wikimedia Commons. A Hummer H1, not the truck from the chase."
+        },
+        {
+          "id": "mercedes-m-class-lost-world",
+          "src": "images/media/mercedes-ml320.jpg",
+          "alt": "A 1998–2001 Mercedes-Benz ML 320 wagon, the first M-Class.",
+          "title": "1997 · Mercedes-Benz M-Class in The Lost World",
+          "caption": "In more blatant product placement, Mercedes Benz was the sole automotive partner of this movie, and used it to reveal the M-Class to a United States audience for the first time, albeit painted in jungle camouflage (as the proof of the vehicle’s rugged performance, even on a dinosaur island). Where the Explorer had been a family tour car that wandered into danger, the M-Class is introduced to the public already cast as expedition gear, and the placement is the launch of a premium SUV that can usurp the position of both the Explorer and the Wrangler from the previous film.",
+          "citation": "Steven Spielberg, director. The Lost World: Jurassic Park. Universal City, CA: Universal Pictures, 1997. 2 hr., 9 min.",
+          "credit": "Photograph by OSX. Public domain, via Wikimedia Commons. A first-generation M-Class, not the camouflage trucks from the film."
+        },
+        {
+          "id": "chevrolet-suburban-sopranos",
+          "src": "images/media/chevrolet-suburban.jpg",
+          "alt": "A 1997–1999 Chevrolet Suburban, the generation Tony Soprano drives in the early seasons.",
+          "title": "1999 · Chevrolet Suburban in The Sopranos",
+          "caption": "For the first four seasons Tony Soprano’s everyday car is a 1999 Chevrolet Suburban, the truck that takes him over the New Jersey Turnpike in the opening title. It reads as a family SUV large enough to look ordinary in a North Jersey driveway, but it is also how a boss travels. It shows domestic life and power sharing one rather large body.",
+          "citation": "David Chase, creator. The Sopranos. Aired January 10, 1999–June 10, 2007, on HBO.",
+          "credit": "Photograph by IFCAR. Public domain, via Wikimedia Commons. A Suburban of that generation, not Tony Soprano’s truck."
+        },
+        {
+          "id": "cadillac-escalade-who-run-it",
+          "src": "images/media/cadillac-escalade-who-run-it.jpg",
+          "alt": "Three 6 Mafia posed in and on a gold Cadillac Escalade stopped on a road, with the rear doors open.",
+          "title": "2000 · Cadillac Escalade in “Who Run It”",
+          "caption": "The video puts the group in and on a Cadillac Escalade, rapping as the truck moves through Memphis and each member is introduced with a verse. Instead of being a prop in the background, the luxury SUV is portrayed as a sort of moving stage from which the artists perform. This shows how the SUV is beginning to be seen as a symbol of status and power.",
+          "citation": "Three 6 Mafia. “Who Run It.” Music video. Loud Records, 2000. Single released January 24, 2000.",
+          "credit": "Three 6 Mafia with the Escalade in “Who Run It.”"
+        },
+        {
+          "id": "cadillac-escalade-sopranos",
+          "src": "images/media/cadillac-escalade-2004.jpg",
+          "alt": "A 2002–2006 Cadillac Escalade, the generation Tony Soprano drives from season 5.",
+          "title": "2004 · Cadillac Escalade in The Sopranos",
+          "caption": "In the fifth season Tony replaces the Suburban with a Cadillac Escalade ESV, first a black one and then, after a rollover, a white one that stays through the end of the series. The “family hauler” Chevy Suburban has been replaced with a nameplate that, in the American consciousness, already represents luxury.",
+          "citation": "David Chase, creator. The Sopranos. Aired January 10, 1999–June 10, 2007, on HBO. (2004).",
+          "credit": "Photograph by IFCAR. Public domain, via Wikimedia Commons. A second-generation Escalade, not the truck from the series."
+        },
+        {
+          "id": "cadillac-escalade-how-we-do",
+          "src": "images/media/cadillac-escalade-how-we-do.jpg",
+          "alt": "A dark red Cadillac Escalade at night with its doors raised open.",
+          "title": "2004 · Cadillac Escalade in “How We Do”",
+          "caption": "Hype Williams’s video puts 50 Cent in a Cadillac Escalade, and boasts of “Lamborghini doors” on that Escalade. The truck is already the expensive full-size SUV, with a luxury nameplate, but the custom doors show that it can and has been pushed further. MotorTrend later pointed to this video, and to those doors, as one of the places the Escalade became hip-hop’s status vehicle.",
+          "citation": "The Game, featuring 50 Cent. “How We Do.” Music video. Directed by Hype Williams. Aftermath Entertainment / Interscope Records, 2004.",
+          "credit": "The Escalade in “How We Do,” with the doors raised."
+        },
+        {
+          "id": "hummer-h2-transformers",
+          "src": "images/media/hummer-h2-ratchet.jpg",
+          "alt": "A search-and-rescue Hummer H2, the kind of truck Ratchet becomes in Transformers.",
+          "title": "2007 · Hummer H2 in Transformers",
+          "caption": "Ratchet, the Autobots’ medic in the film, takes the form of a Hummer H2 modified into an ambulance. The Hummer, in spite of its size and association with military activity, is given a heroic job that goes beyond the obvious, appealing also to the image of family safety associated with the SUV, if not the Hummer individually.",
+          "citation": "Michael Bay, director. Transformers. Hollywood, CA: DreamWorks Pictures and Paramount Pictures, 2007. 2 hr., 24 min.",
+          "credit": "Photograph by Mike Renlund. CC BY 2.0, via Wikimedia Commons. A search-and-rescue H2, not a frame from the film."
+        },
+        {
+          "id": "pontiac-aztek-breaking-bad",
+          "src": "images/media/pontiac-aztek.jpg",
+          "alt": "A pale 2004 Pontiac Aztek exhibited as the car driven in Breaking Bad.",
+          "title": "2008 · Pontiac Aztek in Breaking Bad",
+          "caption": "Walter White’s car, chosen before the pilot was finished, is a Pontiac Aztek. The people who supplied the cars understood the choice as one that made White look pathetic, but belied a deeper conflict: the Aztek is widely recognized to have failed because it was stuck as the worst of both worlds between a wagon and an SUV. On the show it is primarily used as the portrait of an ordinary, unappealing man: practical, slightly ashamed, stuck in a middle-class life. When White leaves that life, he leaves the Aztek, by then faded and beaten up.",
+          "citation": "Vince Gilligan, creator. Breaking Bad. Aired January 20, 2008–September 29, 2013, on AMC.",
+          "credit": "Photograph by zombieite. CC BY 2.0, via Wikimedia Commons. Petersen Automotive Museum."
+        },
+        {
+          "id": "cullinan-all-in",
+          "src": "images/media/rolls-royce-cullinan.jpg",
+          "alt": "A Rolls-Royce Cullinan parked on a city street.",
+          "title": "2020 · Rolls-Royce Cullinan in “All In”",
+          "caption": "The video, unlike previous music videos featuring the Escalade, stays mostly stationary. Lil Baby is shown in and outside of a 2020 Rolls-Royce Cullinan, not driving anywhere. The Cullinan is a piece to display just like the jewelry Lil Baby is shown to be cleaning throughout the video. Interestingly, the song makes mention to a “Lamb truck,” presumably a Lamborghini Urus, and a Maybach “Benz truck” two other very expensive SUV often mentioned in hip-hop, but no actual Urus or Maybach SUV is shown. The misattribution shows how ultra-luxury SUVs are seen as items that are interchangeable rather than enjoyed for their specific merits in this context.",
+          "citation": "Lil Baby. “All In.” Music video. 4PF / Quality Control Music / Motown Records, 2020.",
+          "credit": "Photograph by Mathious Ier. CC0, via Wikimedia Commons. A Cullinan, not the truck from the video."
+        },
+        {
+          "id": "cullinan-whats-next",
+          "src": "images/media/cullinan-chrome-hearts.jpg",
+          "alt": "The black quilted-leather rear seat of a Rolls-Royce, with a fleur-de-lis stitched into the door panel.",
+          "title": "2021 · Rolls-Royce Cullinan in “What’s Next”",
+          "caption": "Drake’s video puts him in the rear seat of a one-off Rolls-Royce Cullinan created in collaboration with Chrome Hearts, It’s full of quilted leather, blacked-out glass, and jewelry. In the video itself, however, the exterior of the truck is never shown, instead the outside driving shots are two very different Mercedes vehicles, one an SUV and the other a low-slung sports car. Again, the SUV is appreciated in this context more as a display of wealth than a vehicle.",
+          "citation": "Drake. “What’s Next.” Music video. OVO Sound / Republic Records, March 2021.",
+          "credit": "The interior of the Chrome Hearts Cullinan."
+        }
+      ],
+      "notes": [
+        "Jeep Canada. “Jeep’s Iconic Roles in Hollywood Films.” Jeep Canada, November 29, 2024. https://www.jeep.ca/en/articles/jeep-wrangle-in-hollywood-movies. Accessed December 6, 2026.",
+        "Mercedes-Benz of North America. “Mercedes-Benz Rolls Out Global Marketing Tie-In with Universal Pictures and Amblin Entertainment’s The Lost World: Jurassic Park.” Press release, Hollywood, CA, May 19, 1997. https://www.theautochannel.com/news/press/date/19970519/press002626.html. Accessed December 6, 2026.",
+        "Benjamin Preston. “O. J. Simpson’s White Bronco Police Chase Happened 19 Years Ago Today.” New York Times, June 17, 2013. https://archive.nytimes.com/wheels.blogs.nytimes.com/2013/06/17/o-j-simpsons-white-bronco-police-chase-happened-19-years-ago-today/.",
+        "Brendan Soriano. “Famous Jeeps: Cher’s 1994 Jeep Wrangler YJ from Clueless.” RealTruck, updated August 28, 2026. https://realtruck.com/blog/famous-jeeps-cher-jeep-wrangler-yj-clueless/. Accessed December 6, 2026.",
+        "Car and Driver. “7 Oddball Cars You Never Thought Would Be TV Stars.” Car and Driver, February 10, 2015. https://www.caranddriver.com/features/g15382782/7-oddball-cars-you-never-thought-would-be-tv-stars/. Accessed December 6, 2026.",
+        "Alex Sommers. “The Cars of The Sopranos.” Hagerty Media, May 15, 2024. https://www.hagerty.com/media/entertainment/the-cars-of-the-sopranos/. Accessed December 6, 2026.",
+        "The Game, featuring 50 Cent. “How We Do.” Music video. Directed by Hype Williams. Aftermath Entertainment / Interscope Records, 2004. https://www.youtube.com/watch?v=PH34kMOjmQk.",
+        "Lil Baby. “All In.” Music video. 4PF / Quality Control Music / Motown Records, 2020.",
+        "Drake. “What’s Next.” Music video. OVO Sound / Republic Records, March 2021."
+      ]
     }
   }
 }

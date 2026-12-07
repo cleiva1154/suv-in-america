@@ -1,7 +1,9 @@
 /* Highway timeline. Lanes come from data/timeline.json.
    Add an event later as:
-   { "id", "year", "layer", "title", "endYear?", "summary?", "href?" }
-   Turning a layer off removes its lane. The pavement still runs 1890–2026. */
+   { "id", "year", "layer", "title", "endYear?", "ongoing?", "summary?", "href?", "image?" }
+   Each event is a dot at its year. A vehicle caption says the years it was
+   on sale: a span, a single year, or through the present when ongoing is set.
+   Hover or focus a dot for its photograph. Turning a layer off removes its lane. */
 (function () {
   "use strict";
 
@@ -42,6 +44,26 @@
     toggles.className = "layer-bar";
     toggles.setAttribute("role", "group");
     toggles.setAttribute("aria-label", "Highway lanes");
+
+    const search = document.createElement("form");
+    search.className = "vehicle-search";
+    search.setAttribute("role", "search");
+    search.addEventListener("submit", (event) => event.preventDefault());
+    const searchLabel = document.createElement("label");
+    searchLabel.textContent = "Search for a vehicle";
+    const searchInput = document.createElement("input");
+    searchInput.type = "search";
+    searchInput.placeholder = "Make or model";
+    searchInput.autocomplete = "off";
+    searchInput.spellcheck = false;
+    searchInput.setAttribute("aria-label", "Search for a vehicle");
+    const searchCount = document.createElement("p");
+    searchCount.className = "search-count";
+    searchCount.setAttribute("aria-live", "polite");
+    searchLabel.append(searchInput);
+    search.append(searchLabel, searchCount);
+    const marks = [];
+    const controls = [];
 
     const legend = document.createElement("ul");
     legend.className = "era-legend";
@@ -156,36 +178,42 @@
         bed.append(seg);
       }
 
-      const events = (data.events || []).filter((event) => event.layer === layer.id);
+      const events = (data.events || []).filter((event) => event.layer === layer.id)
+        .slice()
+        .sort((a, b) => a.year - b.year);
       if (!events.length) {
         const empty = document.createElement("p");
         empty.className = "empty-lane";
         empty.textContent = "Open lane";
         bed.append(empty);
       }
-      for (const event of events) {
-        if (event.endYear && event.endYear > event.year) {
-          const bar = document.createElement("span");
-          bar.className = "span-bar";
-          bar.style.left = ((event.year - start) / span * 100) + "%";
-          bar.style.width = ((Math.min(event.endYear, end) - event.year) / span * 100) + "%";
-          bed.append(bar);
+      events.forEach((event, index) => {
+        let slot = 0;
+        for (let earlier = index - 1; earlier >= 0 && event.year - events[earlier].year <= 2; earlier--) {
+          slot += 1;
         }
         const marker = document.createElement("button");
         marker.type = "button";
         marker.className = "marker";
         marker.style.left = ((event.year - start) / span * 100) + "%";
-        const when = event.endYear ? event.year + "–" + event.endYear : String(event.year);
-        marker.setAttribute("aria-label", event.title + ", " + when);
-        const label = document.createElement("span");
-        label.className = "marker-label";
-        label.textContent = event.year + " · " + event.title;
-        marker.append(label);
+        marker.style.top = "calc(50% + " + ((slot % 3) * 22 - 11) + "px)";
+        const when = whenOf(event);
+        const titledWithYear = String(event.title).startsWith(String(event.year));
+        marker.setAttribute("aria-label", titledWithYear ? event.title : event.title + ", " + when);
+        if (event.image || event.layer === "vehicles") {
+          watch(marker, event);
+        } else {
+          const label = document.createElement("span");
+          label.className = "marker-label";
+          label.textContent = titledWithYear ? event.title : when + " · " + event.title;
+          marker.append(label);
+        }
         if (event.href) {
           marker.addEventListener("click", () => { location.href = event.href; });
         }
+        marks.push({ marker: marker, event: event });
         bed.append(marker);
-      }
+      });
 
       lane.append(sign, bed);
       lanes.append(lane);
@@ -196,20 +224,47 @@
       toggle.textContent = layer.name;
       toggle.setAttribute("aria-pressed", active.has(layer.id) ? "true" : "false");
       toggle.addEventListener("click", () => {
-        const on = toggle.getAttribute("aria-pressed") !== "true";
-        toggle.setAttribute("aria-pressed", on ? "true" : "false");
-        lane.classList.toggle("is-off", !on);
-        if (on) active.add(layer.id);
-        else active.delete(layer.id);
-        writeLayers();
-        updateReadout();
+        setLane(layer.id, toggle.getAttribute("aria-pressed") !== "true");
       });
+      controls.push({ id: layer.id, lane: lane, toggle: toggle });
       toggles.append(toggle);
+    }
+
+    function setLane(id, on) {
+      const control = controls.find((item) => item.id === id);
+      if (!control || active.has(id) === on) return;
+      control.toggle.setAttribute("aria-pressed", on ? "true" : "false");
+      control.lane.classList.toggle("is-off", !on);
+      if (on) active.add(id);
+      else active.delete(id);
+      writeLayers();
+      updateReadout();
     }
 
     highway.append(ruler, eraRow, lanes);
     scroller.append(highway);
-    mount.replaceChildren(toggles, legend, decades, note, scroller);
+    mount.replaceChildren(search, toggles, legend, decades, note, scroller);
+
+    let shownYear = null;
+    let searchTimer = 0;
+    searchInput.addEventListener("input", () => {
+      const result = paintSearch();
+      clearTimeout(searchTimer);
+      if (!result.query) {
+        shownYear = null;
+        return;
+      }
+      searchTimer = setTimeout(() => {
+        if (result.firstYear == null || result.firstYear === shownYear) return;
+        shownYear = result.firstYear;
+        result.layers.forEach((id) => setLane(id, true));
+        const lane = lanes.querySelector('.lane[data-layer="vehicles"]');
+        if (lane && result.layers.has("vehicles")) {
+          lane.scrollIntoView({ block: "nearest", inline: "nearest" });
+        }
+        scrollToYear(result.firstYear);
+      }, 220);
+    });
 
     scroller.addEventListener("keydown", (event) => {
       const step = Math.max(220, scroller.clientWidth * 0.35);
@@ -222,11 +277,153 @@
       }
     });
 
+    const preview = document.createElement("div");
+    preview.className = "marker-preview";
+    preview.hidden = true;
+    const previewImage = document.createElement("img");
+    previewImage.alt = "";
+    const previewText = document.createElement("p");
+    preview.append(previewImage, previewText);
+    document.body.append(preview);
+    let openMarker = null;
+
+    function normName(value) {
+      return String(value)
+        .toLowerCase()
+        .replace(/&/g, " and ")
+        .replace(/[^a-z0-9]+/g, " ")
+        .trim()
+        .replace(/\s+/g, " ");
+    }
+
+    function searchWords(query) {
+      return normName(query)
+        .replace(/\bchevy\b/g, "chevrolet")
+        .replace(/\bvw\b/g, "volkswagen")
+        .split(" ")
+        .filter(Boolean);
+    }
+
+    function titleMatches(title, query) {
+      const words = searchWords(query);
+      if (words.join("").length < 2) return false;
+      const hayWords = normName(title).split(" ").filter(Boolean);
+      return words.every((word) => hayWords.some((hay, index) => {
+        if (hay === word || (word.length >= 2 && hay.startsWith(word))) return true;
+        let joined = "";
+        for (let i = index; i < hayWords.length && joined.length < word.length; i++) {
+          joined += hayWords[i];
+          if (joined === word) return true;
+        }
+        return false;
+      }));
+    }
+
+    function paintSearch() {
+      const query = searchInput.value;
+      const words = searchWords(query);
+      const searching = words.join("").length >= 2;
+      let vehicles = 0;
+      let others = 0;
+      let firstYear = null;
+      const layers = new Set();
+      marks.forEach((item) => {
+        const hit = searching && titleMatches(item.event.title, query);
+        item.marker.classList.toggle("is-hit", hit);
+        item.marker.classList.toggle("is-dim", searching && !hit);
+        if (!hit) return;
+        if (item.event.layer === "vehicles") vehicles += 1;
+        else others += 1;
+        layers.add(item.event.layer);
+        if (firstYear == null || item.event.year < firstYear) firstYear = item.event.year;
+      });
+      if (!searching) searchCount.textContent = "";
+      else if (!vehicles && !others) searchCount.textContent = "No vehicle by that name";
+      else if (!others) searchCount.textContent = vehicles + (vehicles === 1 ? " vehicle" : " vehicles");
+      else searchCount.textContent = vehicles + (vehicles === 1 ? " vehicle" : " vehicles") + ", " + others + (others === 1 ? " other mark" : " other marks");
+      return { query: searching, firstYear: firstYear, layers: layers };
+    }
+
+    function saleYears(event) {
+      if (event.ongoing) return event.year + "–present";
+      if (event.endYear && event.endYear !== event.year) return event.year + "–" + event.endYear;
+      return String(event.year);
+    }
+
+    function whenOf(event) {
+      const years = saleYears(event);
+      return event.layer === "vehicles" ? "on sale " + years : years;
+    }
+
+    function watch(node, event) {
+      node.addEventListener("mouseenter", () => showPreview(node, event));
+      node.addEventListener("mouseleave", () => hidePreview(node));
+      node.addEventListener("focus", () => showPreview(node, event));
+      node.addEventListener("blur", () => hidePreview(node));
+    }
+
+    function showPreview(marker, event) {
+      openMarker = marker;
+      if (event.image) {
+        previewImage.hidden = false;
+        previewImage.src = root + String(event.image).replace(/^\//, "");
+      } else {
+        previewImage.hidden = true;
+        previewImage.removeAttribute("src");
+      }
+      if (event.layer === "vehicles") {
+        previewText.replaceChildren(event.title);
+        previewText.append(document.createElement("br"), "On sale " + saleYears(event));
+      } else {
+        previewText.replaceChildren(event.year + " · " + event.title);
+      }
+      if (event.summary) {
+        previewText.append(document.createElement("br"), event.summary);
+      }
+      preview.hidden = false;
+      placePreview();
+    }
+
+    function hidePreview(marker) {
+      if (openMarker !== marker) return;
+      openMarker = null;
+      preview.hidden = true;
+    }
+
+    function placePreview() {
+      if (!openMarker) return;
+      const mark = openMarker.getBoundingClientRect();
+      const road = scroller.getBoundingClientRect();
+      const sign = lanes.querySelector(".lane:not(.is-off) .lane-sign");
+      const signRight = sign ? sign.getBoundingClientRect().right : road.left;
+      const visibleLeft = Math.max(mark.left, signRight + 4);
+      const visibleRight = Math.min(mark.right, road.right - 4);
+      const visibleTop = Math.max(mark.top, road.top);
+      const visibleBottom = Math.min(mark.bottom, road.bottom);
+      if (visibleRight <= visibleLeft || visibleBottom <= visibleTop) {
+        preview.hidden = true;
+        return;
+      }
+      preview.hidden = false;
+      const card = preview.getBoundingClientRect();
+      let left = (visibleLeft + visibleRight) / 2 - card.width / 2;
+      let top = visibleTop - card.height - 10;
+      if (top < 8) top = visibleBottom + 10;
+      left = Math.max(8, Math.min(left, window.innerWidth - card.width - 8));
+      preview.style.left = left + "px";
+      preview.style.top = top + "px";
+    }
+
     let frame = 0;
     scroller.addEventListener("scroll", () => {
       cancelAnimationFrame(frame);
-      frame = requestAnimationFrame(updateReadout);
+      frame = requestAnimationFrame(() => {
+        updateReadout();
+        placePreview();
+      });
     }, { passive: true });
+    window.addEventListener("scroll", () => placePreview(), { passive: true });
+    window.addEventListener("resize", () => placePreview());
 
     function yearAt(clientX) {
       const trackRect = rulerTrack.getBoundingClientRect();

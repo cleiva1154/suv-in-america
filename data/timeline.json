@@ -1,20 +1,45 @@
 {
-  "_readme": "Events go in the events array. Each one needs id, year, layer, and title. Optional: endYear, summary, href. Layer ids are listed below. Do not add events until the history is ready. Eras paint the road; their ids match classes in css/site.css.",
-  "start": 1890,
+  "_readme": "Vehicle marks come from SUVs sold in the United States.xlsx. Each nameplate is a dot at the year US sales began. The caption gives the years it was on sale. ongoing means sales run through the present. endYear is the last year it was sold. A second dot is a later return after a gap. Performance versions are left off. Advertisement events come from the first sheet of History of the SUV in America.xlsx. On-screen events come from SUVs in American Culture and Media.xlsx, using each row's own citation for the work. Each event needs id, year, layer, and title. Optional: endYear, ongoing, summary, href, image.",
+  "start": 1880,
   "end": 2026,
   "eras": [
-    { "id": "dirt", "name": "Dirt roads", "start": 1890, "end": 1910 },
-    { "id": "gravel", "name": "Gravel", "start": 1910, "end": 1930 },
-    { "id": "blacktop", "name": "Painted centerlines", "start": 1930, "end": 1956 },
-    { "id": "interstate", "name": "The Interstates", "start": 1956, "end": 1990 },
-    { "id": "modern", "name": "The modern freeway", "start": 1990, "end": 2026 }
+    {
+      "id": "dirt",
+      "name": "Dirt roads",
+      "start": 1880,
+      "end": 1910
+    },
+    {
+      "id": "gravel",
+      "name": "Gravel",
+      "start": 1910,
+      "end": 1930
+    },
+    {
+      "id": "blacktop",
+      "name": "Painted centerlines",
+      "start": 1930,
+      "end": 1956
+    },
+    {
+      "id": "interstate",
+      "name": "The Interstates",
+      "start": 1956,
+      "end": 1990
+    },
+    {
+      "id": "modern",
+      "name": "The modern freeway",
+      "start": 1990,
+      "end": 2026
+    }
   ],
   "layers": [
     {
       "id": "vehicles",
-      "name": "Notable Vehicles",
+      "name": "Vehicles",
       "exhibit": "exhibits/cars.html",
-      "blurb": "The cars themselves."
+      "blurb": "Every SUV sold in the United States, for the years it was sold."
     },
     {
       "id": "advertisements",
@@ -29,17 +54,3162 @@
       "blurb": "How they appeared on screen."
     },
     {
-      "id": "regulation",
-      "name": "Regulatory History",
+      "id": "context",
+      "name": "Context",
       "exhibit": null,
-      "blurb": "Rules that shaped the vehicle."
-    },
-    {
-      "id": "industry",
-      "name": "Industry, economics, and politics",
-      "exhibit": null,
-      "blurb": "The business and the politics around it."
+      "blurb": "The world around the vehicle."
     }
   ],
-  "events": []
+  "events": [
+    {
+      "id": "benz",
+      "year": 1888,
+      "layer": "advertisements",
+      "title": "Mercedes Benz Patent-Motorwagen",
+      "href": "exhibits/advertisements.html#benz",
+      "image": "images/advertisements/benz.jpg"
+    },
+    {
+      "id": "spyker",
+      "year": 1903,
+      "layer": "advertisements",
+      "title": "Spyker 60HP",
+      "href": "exhibits/advertisements.html#spyker",
+      "image": "images/advertisements/spyker.jpg"
+    },
+    {
+      "id": "jefferey-quad",
+      "year": 1913,
+      "layer": "advertisements",
+      "title": "Jefferey Quad Truck",
+      "href": "exhibits/advertisements.html#jefferey-quad",
+      "image": "images/advertisements/jefferey-quad.jpg"
+    },
+    {
+      "id": "ford-model-t",
+      "year": 1921,
+      "layer": "advertisements",
+      "title": "Ford Model T",
+      "href": "exhibits/advertisements.html#ford-model-t",
+      "image": "images/advertisements/ford-model-t.jpg"
+    },
+    {
+      "id": "chevrolet-suburban",
+      "year": 1935,
+      "layer": "advertisements",
+      "title": "Chevrolet Suburban",
+      "href": "exhibits/advertisements.html#chevrolet-suburban",
+      "image": "images/advertisements/chevrolet-suburban.jpg"
+    },
+    {
+      "id": "jeep-cj2a",
+      "year": 1945,
+      "layer": "advertisements",
+      "title": "Jeep CJ2a",
+      "href": "exhibits/advertisements.html#jeep-cj2a",
+      "image": "images/advertisements/jeep-cj2a.jpg"
+    },
+    {
+      "id": "jeep-1946",
+      "year": 1946,
+      "layer": "advertisements",
+      "title": "Jeep Ad - 1946",
+      "href": "exhibits/advertisements.html#jeep-1946",
+      "image": "images/advertisements/jeep-1946.jpg"
+    },
+    {
+      "id": "ford-bronco-brochure",
+      "year": 1966,
+      "layer": "advertisements",
+      "title": "Ford Bronco Brochure",
+      "href": "exhibits/advertisements.html#ford-bronco-brochure",
+      "image": "images/advertisements/ford-bronco-brochure.jpg"
+    },
+    {
+      "id": "monte-carlo",
+      "year": 1970,
+      "layer": "advertisements",
+      "title": "Chevrolet Monte Carlo",
+      "href": "exhibits/advertisements.html#monte-carlo",
+      "image": "images/advertisements/monte-carlo.jpg"
+    },
+    {
+      "id": "pinto",
+      "year": 1974,
+      "layer": "advertisements",
+      "title": "Ford Pinto",
+      "href": "exhibits/advertisements.html#pinto",
+      "image": "images/advertisements/pinto.jpg"
+    },
+    {
+      "id": "jeep-cherokee-1975",
+      "year": 1975,
+      "layer": "advertisements",
+      "title": "Jeep Cherokee",
+      "href": "exhibits/advertisements.html#jeep-cherokee-1975",
+      "image": "images/advertisements/jeep-cherokee-1975.jpg"
+    },
+    {
+      "id": "jeep-cherokee-xj",
+      "year": 1984,
+      "layer": "advertisements",
+      "title": "Jeep Cherokee XJ",
+      "href": "exhibits/advertisements.html#jeep-cherokee-xj",
+      "image": "images/advertisements/jeep-cherokee-xj.jpg"
+    },
+    {
+      "id": "ford-explorer",
+      "year": 1990,
+      "layer": "advertisements",
+      "title": "Ford Explorer",
+      "href": "exhibits/advertisements.html#ford-explorer",
+      "image": "images/advertisements/ford-explorer.jpg"
+    },
+    {
+      "id": "toyota-rav4",
+      "year": 1996,
+      "layer": "advertisements",
+      "title": "Toyota RAV4",
+      "href": "exhibits/advertisements.html#toyota-rav4",
+      "image": "images/advertisements/toyota-rav4.jpg"
+    },
+    {
+      "id": "honda-crv",
+      "year": 1997,
+      "layer": "advertisements",
+      "title": "Honda CRV",
+      "href": "exhibits/advertisements.html#honda-crv",
+      "image": "images/advertisements/honda-crv.jpg"
+    },
+    {
+      "id": "lexus",
+      "year": 1998,
+      "layer": "advertisements",
+      "title": "Lexus RX300",
+      "href": "exhibits/advertisements.html#lexus",
+      "image": "images/advertisements/lexus.jpg"
+    },
+    {
+      "id": "cadillac-escalade",
+      "year": 1999,
+      "layer": "advertisements",
+      "title": "Cadillac Escalade",
+      "href": "exhibits/advertisements.html#cadillac-escalade",
+      "image": "images/advertisements/cadillac-escalade.jpg"
+    },
+    {
+      "id": "hummer-h2",
+      "year": 2003,
+      "layer": "advertisements",
+      "title": "Hummer H2",
+      "href": "exhibits/advertisements.html#hummer-h2",
+      "image": "images/advertisements/hummer-h2.jpg"
+    },
+    {
+      "id": "mercedes-benz-m-class",
+      "year": 2015,
+      "layer": "advertisements",
+      "title": "Mercedes Benz M-Class",
+      "href": "exhibits/advertisements.html#mercedes-benz-m-class",
+      "image": "images/advertisements/mercedes-benz-m-class.jpg"
+    },
+    {
+      "id": "ford-explorer-jurassic-park",
+      "year": 1993,
+      "layer": "media",
+      "title": "Ford Explorer in Jurassic Park",
+      "href": "exhibits/movies.html#ford-explorer-jurassic-park",
+      "image": "images/media/ford-explorer-jurassic-park.jpg"
+    },
+    {
+      "id": "jeep-wrangler-jurassic-park",
+      "year": 1993,
+      "layer": "media",
+      "title": "Jeep Wrangler in Jurassic Park",
+      "href": "exhibits/movies.html#jeep-wrangler-jurassic-park",
+      "image": "images/media/jeep-wrangler-jurassic-park.jpg"
+    },
+    {
+      "id": "ford-bronco-simpson",
+      "year": 1994,
+      "layer": "media",
+      "title": "Ford Bronco, the Simpson pursuit",
+      "href": "exhibits/movies.html#ford-bronco-simpson",
+      "image": "images/media/ford-bronco-simpson.jpg"
+    },
+    {
+      "id": "jeep-wrangler-clueless",
+      "year": 1995,
+      "layer": "media",
+      "title": "Jeep Wrangler in Clueless",
+      "href": "exhibits/movies.html#jeep-wrangler-clueless",
+      "image": "images/media/jeep-wrangler-clueless.jpg"
+    },
+    {
+      "id": "hummer-h1-the-rock",
+      "year": 1996,
+      "layer": "media",
+      "title": "Hummer H1 in The Rock",
+      "href": "exhibits/movies.html#hummer-h1-the-rock",
+      "image": "images/media/hummer-h1.jpg"
+    },
+    {
+      "id": "mercedes-m-class-lost-world",
+      "year": 1997,
+      "layer": "media",
+      "title": "Mercedes-Benz M-Class in The Lost World",
+      "href": "exhibits/movies.html#mercedes-m-class-lost-world",
+      "image": "images/media/mercedes-ml320.jpg"
+    },
+    {
+      "id": "chevrolet-suburban-sopranos",
+      "year": 1999,
+      "layer": "media",
+      "title": "Chevrolet Suburban in The Sopranos",
+      "href": "exhibits/movies.html#chevrolet-suburban-sopranos",
+      "image": "images/media/chevrolet-suburban.jpg"
+    },
+    {
+      "id": "cadillac-escalade-who-run-it",
+      "year": 2000,
+      "layer": "media",
+      "title": "Cadillac Escalade in “Who Run It”",
+      "href": "exhibits/movies.html#cadillac-escalade-who-run-it",
+      "image": "images/media/cadillac-escalade-who-run-it.jpg"
+    },
+    {
+      "id": "cadillac-escalade-sopranos",
+      "year": 2004,
+      "layer": "media",
+      "title": "Cadillac Escalade in The Sopranos",
+      "href": "exhibits/movies.html#cadillac-escalade-sopranos",
+      "image": "images/media/cadillac-escalade-2004.jpg"
+    },
+    {
+      "id": "cadillac-escalade-how-we-do",
+      "year": 2004,
+      "layer": "media",
+      "title": "Cadillac Escalade in “How We Do”",
+      "href": "exhibits/movies.html#cadillac-escalade-how-we-do",
+      "image": "images/media/cadillac-escalade-how-we-do.jpg"
+    },
+    {
+      "id": "hummer-h2-transformers",
+      "year": 2007,
+      "layer": "media",
+      "title": "Hummer H2 in Transformers",
+      "href": "exhibits/movies.html#hummer-h2-transformers",
+      "image": "images/media/hummer-h2-ratchet.jpg"
+    },
+    {
+      "id": "pontiac-aztek-breaking-bad",
+      "year": 2008,
+      "layer": "media",
+      "title": "Pontiac Aztek in Breaking Bad",
+      "href": "exhibits/movies.html#pontiac-aztek-breaking-bad",
+      "image": "images/media/pontiac-aztek.jpg"
+    },
+    {
+      "id": "cullinan-all-in",
+      "year": 2020,
+      "layer": "media",
+      "title": "Rolls-Royce Cullinan in “All In”",
+      "href": "exhibits/movies.html#cullinan-all-in",
+      "image": "images/media/rolls-royce-cullinan.jpg"
+    },
+    {
+      "id": "cullinan-whats-next",
+      "year": 2021,
+      "layer": "media",
+      "title": "Rolls-Royce Cullinan in “What’s Next”",
+      "href": "exhibits/movies.html#cullinan-whats-next",
+      "image": "images/media/cullinan-chrome-hearts.jpg"
+    },
+    {
+      "id": "suv-chevrolet-suburban",
+      "year": 1933,
+      "layer": "vehicles",
+      "title": "Chevrolet Suburban",
+      "summary": "Extended length",
+      "image": "images/vehicles/suv-chevrolet-suburban.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-willys-cj",
+      "year": 1944,
+      "layer": "vehicles",
+      "title": "Willys CJ",
+      "summary": "Mini",
+      "image": "images/vehicles/suv-willys-cj.jpg",
+      "endYear": 1964
+    },
+    {
+      "id": "suv-willys-jeep-station-wagon",
+      "year": 1946,
+      "layer": "vehicles",
+      "title": "Willys Jeep Station Wagon",
+      "summary": "Compact",
+      "image": "images/vehicles/suv-willys-jeep-station-wagon.jpg",
+      "endYear": 1965
+    },
+    {
+      "id": "suv-willys-jeepster",
+      "year": 1948,
+      "layer": "vehicles",
+      "title": "Willys Jeepster",
+      "summary": "Mini convertible",
+      "image": "images/vehicles/suv-willys-jeepster.jpg",
+      "endYear": 1950
+    },
+    {
+      "id": "suv-international-harvester-travelall",
+      "year": 1953,
+      "layer": "vehicles",
+      "title": "International Harvester Travelall",
+      "summary": "Full-size",
+      "image": "images/vehicles/suv-international-harvester-travelall.jpg",
+      "endYear": 1975
+    },
+    {
+      "id": "suv-toyota-land-cruiser",
+      "year": 1958,
+      "layer": "vehicles",
+      "title": "Toyota Land Cruiser",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-toyota-land-cruiser.png",
+      "endYear": 2021
+    },
+    {
+      "id": "suv-gmc-yukon-xl",
+      "year": 1960,
+      "layer": "vehicles",
+      "title": "GMC Yukon XL",
+      "summary": "Extended length",
+      "image": "images/vehicles/suv-gmc-yukon-xl.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-international-harvester-scout",
+      "year": 1961,
+      "layer": "vehicles",
+      "title": "International Harvester Scout",
+      "summary": "Full-size",
+      "image": "images/vehicles/suv-international-harvester-scout.jpg",
+      "endYear": 1980
+    },
+    {
+      "id": "suv-jeep-wagoneer-sj",
+      "year": 1963,
+      "layer": "vehicles",
+      "title": "Jeep Wagoneer (SJ)",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-jeep-wagoneer-sj.jpg",
+      "endYear": 1991
+    },
+    {
+      "id": "suv-jeep-cj",
+      "year": 1964,
+      "layer": "vehicles",
+      "title": "Jeep CJ",
+      "summary": "Mini",
+      "image": "images/vehicles/suv-jeep-cj.jpg",
+      "endYear": 1986
+    },
+    {
+      "id": "suv-ford-bronco",
+      "year": 1966,
+      "layer": "vehicles",
+      "title": "Ford Bronco",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-ford-bronco.jpg",
+      "endYear": 1996
+    },
+    {
+      "id": "suv-gmc-jimmy",
+      "year": 1968,
+      "layer": "vehicles",
+      "title": "GMC Jimmy",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-gmc-jimmy.jpg",
+      "endYear": 1991
+    },
+    {
+      "id": "suv-chevrolet-k5-blazer",
+      "year": 1969,
+      "layer": "vehicles",
+      "title": "Chevrolet K5 Blazer",
+      "summary": "Full-size",
+      "image": "images/vehicles/suv-chevrolet-k5-blazer.jpg",
+      "endYear": 2001
+    },
+    {
+      "id": "suv-dodge-ramcharger",
+      "year": 1974,
+      "layer": "vehicles",
+      "title": "Dodge Ramcharger",
+      "summary": "Mid-size (before 1993), full-size (after 1999)",
+      "image": "images/vehicles/suv-dodge-ramcharger.jpg",
+      "endYear": 1993
+    },
+    {
+      "id": "suv-jeep-cherokee-sj",
+      "year": 1974,
+      "layer": "vehicles",
+      "title": "Jeep Cherokee (SJ)",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-jeep-cherokee-sj.jpg",
+      "endYear": 1983
+    },
+    {
+      "id": "suv-plymouth-trail-duster",
+      "year": 1974,
+      "layer": "vehicles",
+      "title": "Plymouth Trail Duster",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-plymouth-trail-duster.jpg",
+      "endYear": 1981
+    },
+    {
+      "id": "suv-amc-eagle",
+      "year": 1979,
+      "layer": "vehicles",
+      "title": "AMC Eagle",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-amc-eagle.jpg",
+      "endYear": 1987
+    },
+    {
+      "id": "suv-chevrolet-s-10-blazer",
+      "year": 1983,
+      "layer": "vehicles",
+      "title": "Chevrolet S-10 Blazer",
+      "summary": "Compact SUV (1983–1994), mid-size SUV (1995–2005)",
+      "image": "images/vehicles/suv-chevrolet-s-10-blazer.jpg",
+      "endYear": 2005
+    },
+    {
+      "id": "suv-gmc-s-15-jimmy",
+      "year": 1983,
+      "layer": "vehicles",
+      "title": "GMC S-15 Jimmy",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-gmc-s-15-jimmy.jpg",
+      "endYear": 1998
+    },
+    {
+      "id": "suv-ford-bronco-ii",
+      "year": 1984,
+      "layer": "vehicles",
+      "title": "Ford Bronco II",
+      "summary": "Mini",
+      "image": "images/vehicles/suv-ford-bronco-ii.jpg",
+      "endYear": 1990
+    },
+    {
+      "id": "suv-isuzu-trooper",
+      "year": 1984,
+      "layer": "vehicles",
+      "title": "Isuzu Trooper",
+      "summary": "Compact",
+      "image": "images/vehicles/suv-isuzu-trooper.jpg",
+      "endYear": 2002
+    },
+    {
+      "id": "suv-jeep-cherokee-xj",
+      "year": 1984,
+      "layer": "vehicles",
+      "title": "Jeep Cherokee (XJ)",
+      "summary": "Compact",
+      "image": "images/vehicles/suv-jeep-cherokee-xj.jpg",
+      "endYear": 2001
+    },
+    {
+      "id": "suv-toyota-4runner",
+      "year": 1984,
+      "layer": "vehicles",
+      "title": "Toyota 4Runner",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-toyota-4runner.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-nissan-pathfinder",
+      "year": 1985,
+      "layer": "vehicles",
+      "title": "Nissan Pathfinder",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-nissan-pathfinder.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-lamborghini-lm002",
+      "year": 1986,
+      "layer": "vehicles",
+      "title": "Lamborghini LM002",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-lamborghini-lm002.jpg",
+      "endYear": 1993
+    },
+    {
+      "id": "suv-dodge-raider",
+      "year": 1987,
+      "layer": "vehicles",
+      "title": "Dodge Raider",
+      "summary": "Mini",
+      "image": "images/vehicles/suv-dodge-raider.jpg",
+      "endYear": 1989
+    },
+    {
+      "id": "suv-jeep-wrangler",
+      "year": 1987,
+      "layer": "vehicles",
+      "title": "Jeep Wrangler",
+      "summary": "Compact",
+      "image": "images/vehicles/suv-jeep-wrangler.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-land-rover-range-rover",
+      "year": 1987,
+      "layer": "vehicles",
+      "title": "Land Rover Range Rover",
+      "summary": "Luxury full-size",
+      "image": "images/vehicles/suv-land-rover-range-rover.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-suzuki-sidekick",
+      "year": 1989,
+      "layer": "vehicles",
+      "title": "Suzuki Sidekick",
+      "summary": "Mini",
+      "image": "images/vehicles/suv-suzuki-sidekick.jpg",
+      "endYear": 1998
+    },
+    {
+      "id": "suv-ford-explorer",
+      "year": 1991,
+      "layer": "vehicles",
+      "title": "Ford Explorer",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-ford-explorer.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-isuzu-rodeo",
+      "year": 1991,
+      "layer": "vehicles",
+      "title": "Isuzu Rodeo",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-isuzu-rodeo.jpg",
+      "endYear": 2004
+    },
+    {
+      "id": "suv-mazda-navajo",
+      "year": 1991,
+      "layer": "vehicles",
+      "title": "Mazda Navajo",
+      "summary": "Compact",
+      "image": "images/vehicles/suv-mazda-navajo.jpg",
+      "endYear": 1994
+    },
+    {
+      "id": "suv-oldsmobile-bravada",
+      "year": 1991,
+      "layer": "vehicles",
+      "title": "Oldsmobile Bravada",
+      "summary": "Mid-size luxury",
+      "image": "images/vehicles/suv-oldsmobile-bravada.jpg",
+      "endYear": 1994
+    },
+    {
+      "id": "suv-gmc-typhoon",
+      "year": 1992,
+      "layer": "vehicles",
+      "title": "GMC Typhoon",
+      "summary": "Compact high-performance",
+      "image": "images/vehicles/suv-gmc-typhoon.jpg",
+      "endYear": 1993
+    },
+    {
+      "id": "suv-gmc-yukon",
+      "year": 1992,
+      "layer": "vehicles",
+      "title": "GMC Yukon",
+      "summary": "Full-size",
+      "image": "images/vehicles/suv-gmc-yukon.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-hummer-h1",
+      "year": 1992,
+      "layer": "vehicles",
+      "title": "Hummer H1",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-hummer-h1.jpg",
+      "endYear": 2006
+    },
+    {
+      "id": "suv-jeep-grand-cherokee",
+      "year": 1992,
+      "layer": "vehicles",
+      "title": "Jeep Grand Cherokee",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-jeep-grand-cherokee.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-honda-passport-1994",
+      "year": 1994,
+      "layer": "vehicles",
+      "title": "Honda Passport (1994)",
+      "summary": "Compact",
+      "image": "images/vehicles/suv-honda-passport-1994.jpg",
+      "endYear": 2002
+    },
+    {
+      "id": "suv-land-rover-discovery",
+      "year": 1994,
+      "layer": "vehicles",
+      "title": "Land Rover Discovery",
+      "summary": "Luxury mid-size",
+      "image": "images/vehicles/suv-land-rover-discovery.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-subaru-outback",
+      "year": 1994,
+      "layer": "vehicles",
+      "title": "Subaru Outback",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-subaru-outback.png",
+      "ongoing": true
+    },
+    {
+      "id": "suv-acura-slx",
+      "year": 1995,
+      "layer": "vehicles",
+      "title": "Acura SLX",
+      "summary": "Luxury mid-size",
+      "image": "images/vehicles/suv-acura-slx.jpg",
+      "endYear": 1999
+    },
+    {
+      "id": "suv-chevrolet-tahoe",
+      "year": 1995,
+      "layer": "vehicles",
+      "title": "Chevrolet Tahoe",
+      "summary": "Full-size",
+      "image": "images/vehicles/suv-chevrolet-tahoe.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-kia-sportage",
+      "year": 1995,
+      "layer": "vehicles",
+      "title": "Kia Sportage",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-kia-sportage.jpg",
+      "endYear": 2002
+    },
+    {
+      "id": "suv-lexus-lx",
+      "year": 1995,
+      "layer": "vehicles",
+      "title": "Lexus LX",
+      "summary": "Luxury full-size",
+      "image": "images/vehicles/suv-lexus-lx.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-infiniti-qx4",
+      "year": 1996,
+      "layer": "vehicles",
+      "title": "Infiniti QX4",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-infiniti-qx4.jpg",
+      "endYear": 2003
+    },
+    {
+      "id": "suv-oldsmobile-bravada-2",
+      "year": 1996,
+      "layer": "vehicles",
+      "title": "Oldsmobile Bravada",
+      "summary": "Mid-size luxury",
+      "image": "images/vehicles/suv-oldsmobile-bravada.jpg",
+      "endYear": 2004
+    },
+    {
+      "id": "suv-suzuki-x-90",
+      "year": 1996,
+      "layer": "vehicles",
+      "title": "Suzuki X-90",
+      "summary": "Mini coupe",
+      "image": "images/vehicles/suv-suzuki-x-90.jpg",
+      "endYear": 1997
+    },
+    {
+      "id": "suv-toyota-rav4",
+      "year": 1996,
+      "layer": "vehicles",
+      "title": "Toyota RAV4",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-toyota-rav4.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-ford-expedition",
+      "year": 1997,
+      "layer": "vehicles",
+      "title": "Ford Expedition",
+      "summary": "Full-size",
+      "image": "images/vehicles/suv-ford-expedition.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-honda-cr-v",
+      "year": 1997,
+      "layer": "vehicles",
+      "title": "Honda CR-V",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-honda-cr-v.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-lincoln-navigator",
+      "year": 1997,
+      "layer": "vehicles",
+      "title": "Lincoln Navigator",
+      "summary": "Luxury full-size",
+      "image": "images/vehicles/suv-lincoln-navigator.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mercury-mountaineer",
+      "year": 1997,
+      "layer": "vehicles",
+      "title": "Mercury Mountaineer",
+      "summary": "Luxury mid-size",
+      "image": "images/vehicles/suv-mercury-mountaineer.jpg",
+      "endYear": 2010
+    },
+    {
+      "id": "suv-subaru-forester",
+      "year": 1997,
+      "layer": "vehicles",
+      "title": "Subaru Forester",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-subaru-forester.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-toyota-rav4-ev",
+      "year": 1997,
+      "layer": "vehicles",
+      "title": "Toyota RAV4 EV",
+      "summary": "Electric compact crossover",
+      "image": "images/vehicles/suv-toyota-rav4-ev.jpg",
+      "endYear": 2003
+    },
+    {
+      "id": "suv-dodge-durango",
+      "year": 1998,
+      "layer": "vehicles",
+      "title": "Dodge Durango",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-dodge-durango.jpg",
+      "endYear": 2009
+    },
+    {
+      "id": "suv-gmc-envoy",
+      "year": 1998,
+      "layer": "vehicles",
+      "title": "GMC Envoy",
+      "summary": "Full-size",
+      "image": "images/vehicles/suv-gmc-envoy.jpg",
+      "endYear": 2009
+    },
+    {
+      "id": "suv-lexus-rx",
+      "year": 1998,
+      "layer": "vehicles",
+      "title": "Lexus RX",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-lexus-rx.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mercedes-benz-m-class",
+      "year": 1998,
+      "layer": "vehicles",
+      "title": "Mercedes-Benz M-Class",
+      "summary": "Luxury executive crossover",
+      "image": "images/vehicles/suv-mercedes-benz-m-class.jpg",
+      "endYear": 2015
+    },
+    {
+      "id": "suv-suzuki-xl7",
+      "year": 1998,
+      "layer": "vehicles",
+      "title": "Suzuki XL7",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-suzuki-xl7.jpg",
+      "endYear": 2009
+    },
+    {
+      "id": "suv-volvo-xc70",
+      "year": 1998,
+      "layer": "vehicles",
+      "title": "Volvo XC70",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-volvo-xc70.jpg",
+      "endYear": 2016
+    },
+    {
+      "id": "suv-bmw-x5",
+      "year": 1999,
+      "layer": "vehicles",
+      "title": "BMW X5",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-bmw-x5.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-cadillac-escalade",
+      "year": 1999,
+      "layer": "vehicles",
+      "title": "Cadillac Escalade",
+      "summary": "Luxury full-size",
+      "image": "images/vehicles/suv-cadillac-escalade.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-ford-excursion",
+      "year": 1999,
+      "layer": "vehicles",
+      "title": "Ford Excursion",
+      "summary": "Full-size",
+      "image": "images/vehicles/suv-ford-excursion.jpg",
+      "endYear": 2005
+    },
+    {
+      "id": "suv-isuzu-vehicross",
+      "year": 1999,
+      "layer": "vehicles",
+      "title": "Isuzu VehiCROSS",
+      "summary": "Compact",
+      "image": "images/vehicles/suv-isuzu-vehicross.jpg",
+      "endYear": 2001
+    },
+    {
+      "id": "suv-ford-escape",
+      "year": 2000,
+      "layer": "vehicles",
+      "title": "Ford Escape",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-ford-escape.jpg",
+      "endYear": 2025
+    },
+    {
+      "id": "suv-hyundai-santa-fe",
+      "year": 2000,
+      "layer": "vehicles",
+      "title": "Hyundai Santa Fe",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-hyundai-santa-fe.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-nissan-xterra",
+      "year": 2000,
+      "layer": "vehicles",
+      "title": "Nissan Xterra",
+      "summary": "Compact",
+      "image": "images/vehicles/suv-nissan-xterra.jpg",
+      "endYear": 2015
+    },
+    {
+      "id": "suv-toyota-highlander",
+      "year": 2000,
+      "layer": "vehicles",
+      "title": "Toyota Highlander",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-toyota-highlander.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-toyota-sequoia",
+      "year": 2000,
+      "layer": "vehicles",
+      "title": "Toyota Sequoia",
+      "summary": "Full-size",
+      "image": "images/vehicles/suv-toyota-sequoia.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-acura-mdx",
+      "year": 2001,
+      "layer": "vehicles",
+      "title": "Acura MDX",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-acura-mdx.png",
+      "ongoing": true
+    },
+    {
+      "id": "suv-buick-rendezvous",
+      "year": 2001,
+      "layer": "vehicles",
+      "title": "Buick Rendezvous",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-buick-rendezvous.jpg",
+      "endYear": 2007
+    },
+    {
+      "id": "suv-cadillac-escalade-esv",
+      "year": 2001,
+      "layer": "vehicles",
+      "title": "Cadillac Escalade ESV",
+      "summary": "Luxury extended length",
+      "image": "images/vehicles/suv-cadillac-escalade-esv.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-isuzu-axiom",
+      "year": 2001,
+      "layer": "vehicles",
+      "title": "Isuzu Axiom",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-isuzu-axiom.jpg",
+      "endYear": 2004
+    },
+    {
+      "id": "suv-mazda-tribute",
+      "year": 2001,
+      "layer": "vehicles",
+      "title": "Mazda Tribute",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-mazda-tribute.jpg",
+      "endYear": 2011
+    },
+    {
+      "id": "suv-mitsubishi-outlander",
+      "year": 2001,
+      "layer": "vehicles",
+      "title": "Mitsubishi Outlander",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-mitsubishi-outlander.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-pontiac-aztek",
+      "year": 2001,
+      "layer": "vehicles",
+      "title": "Pontiac Aztek",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-pontiac-aztek.jpg",
+      "endYear": 2005
+    },
+    {
+      "id": "suv-honda-pilot",
+      "year": 2002,
+      "layer": "vehicles",
+      "title": "Honda Pilot",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-honda-pilot.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-jeep-liberty",
+      "year": 2002,
+      "layer": "vehicles",
+      "title": "Jeep Liberty",
+      "summary": "Compact",
+      "image": "images/vehicles/suv-jeep-liberty.jpg",
+      "endYear": 2012
+    },
+    {
+      "id": "suv-kia-sorento",
+      "year": 2002,
+      "layer": "vehicles",
+      "title": "Kia Sorento",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-kia-sorento.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-lexus-gx",
+      "year": 2002,
+      "layer": "vehicles",
+      "title": "Lexus GX",
+      "summary": "Luxury mid-size",
+      "image": "images/vehicles/suv-lexus-gx.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-lincoln-aviator",
+      "year": 2002,
+      "layer": "vehicles",
+      "title": "Lincoln Aviator",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-lincoln-aviator.jpg",
+      "endYear": 2005
+    },
+    {
+      "id": "suv-mercedes-benz-g-class",
+      "year": 2002,
+      "layer": "vehicles",
+      "title": "Mercedes-Benz G-Class",
+      "summary": "Luxury full-size",
+      "image": "images/vehicles/suv-mercedes-benz-g-class.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-nissan-murano",
+      "year": 2002,
+      "layer": "vehicles",
+      "title": "Nissan Murano",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-nissan-murano.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-saturn-vue",
+      "year": 2002,
+      "layer": "vehicles",
+      "title": "Saturn Vue",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-saturn-vue.jpg",
+      "endYear": 2010
+    },
+    {
+      "id": "suv-bmw-x3",
+      "year": 2003,
+      "layer": "vehicles",
+      "title": "BMW X3",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-bmw-x3.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-buick-rainier",
+      "year": 2003,
+      "layer": "vehicles",
+      "title": "Buick Rainier",
+      "summary": "Luxury mid-size",
+      "image": "images/vehicles/suv-buick-rainier.jpg",
+      "endYear": 2007
+    },
+    {
+      "id": "suv-cadillac-srx",
+      "year": 2003,
+      "layer": "vehicles",
+      "title": "Cadillac SRX",
+      "summary": "Luxury mid-size (2003–2010) luxury compact crossover (2010–2016)",
+      "image": "images/vehicles/suv-cadillac-srx.jpg",
+      "endYear": 2016
+    },
+    {
+      "id": "suv-chrysler-pacifica",
+      "year": 2003,
+      "layer": "vehicles",
+      "title": "Chrysler Pacifica",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-chrysler-pacifica.jpg",
+      "endYear": 2007
+    },
+    {
+      "id": "suv-honda-element",
+      "year": 2003,
+      "layer": "vehicles",
+      "title": "Honda Element",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-honda-element.jpg",
+      "endYear": 2011
+    },
+    {
+      "id": "suv-hummer-h2",
+      "year": 2003,
+      "layer": "vehicles",
+      "title": "Hummer H2",
+      "summary": "Full-size",
+      "image": "images/vehicles/suv-hummer-h2.jpg",
+      "endYear": 2009
+    },
+    {
+      "id": "suv-infiniti-fx",
+      "year": 2003,
+      "layer": "vehicles",
+      "title": "Infiniti FX",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-infiniti-fx.jpg",
+      "endYear": 2013
+    },
+    {
+      "id": "suv-isuzu-ascender",
+      "year": 2003,
+      "layer": "vehicles",
+      "title": "Isuzu Ascender",
+      "summary": "Mid-size/full-size",
+      "image": "images/vehicles/suv-isuzu-ascender.jpg",
+      "endYear": 2008
+    },
+    {
+      "id": "suv-pontiac-vibe",
+      "year": 2003,
+      "layer": "vehicles",
+      "title": "Pontiac Vibe",
+      "summary": "Sport compact crossover",
+      "image": "images/vehicles/suv-pontiac-vibe.jpg",
+      "endYear": 2010
+    },
+    {
+      "id": "suv-porsche-cayenne",
+      "year": 2003,
+      "layer": "vehicles",
+      "title": "Porsche Cayenne",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-porsche-cayenne.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-volvo-xc90",
+      "year": 2003,
+      "layer": "vehicles",
+      "title": "Volvo XC90",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-volvo-xc90.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-chevrolet-equinox",
+      "year": 2004,
+      "layer": "vehicles",
+      "title": "Chevrolet Equinox",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-chevrolet-equinox.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-hyundai-tucson",
+      "year": 2004,
+      "layer": "vehicles",
+      "title": "Hyundai Tucson",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-hyundai-tucson.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-infiniti-qx56",
+      "year": 2004,
+      "layer": "vehicles",
+      "title": "Infiniti QX56",
+      "summary": "Luxury full-size",
+      "image": "images/vehicles/suv-infiniti-qx56.jpg",
+      "endYear": 2013
+    },
+    {
+      "id": "suv-mitsubishi-endeavor",
+      "year": 2004,
+      "layer": "vehicles",
+      "title": "Mitsubishi Endeavor",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-mitsubishi-endeavor.jpg",
+      "endYear": 2011
+    },
+    {
+      "id": "suv-nissan-armada",
+      "year": 2004,
+      "layer": "vehicles",
+      "title": "Nissan Armada",
+      "summary": "Full-size",
+      "image": "images/vehicles/suv-nissan-armada.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-volkswagen-touareg",
+      "year": 2004,
+      "layer": "vehicles",
+      "title": "Volkswagen Touareg",
+      "summary": "Luxury executive crossover",
+      "image": "images/vehicles/suv-volkswagen-touareg.jpg",
+      "endYear": 2017
+    },
+    {
+      "id": "suv-ford-freestyle",
+      "year": 2005,
+      "layer": "vehicles",
+      "title": "Ford Freestyle",
+      "summary": "Full-size crossover",
+      "image": "images/vehicles/suv-ford-freestyle.jpg",
+      "endYear": 2009
+    },
+    {
+      "id": "suv-hummer-h3",
+      "year": 2005,
+      "layer": "vehicles",
+      "title": "Hummer H3",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-hummer-h3.jpg",
+      "endYear": 2010
+    },
+    {
+      "id": "suv-kia-sportage-2",
+      "year": 2005,
+      "layer": "vehicles",
+      "title": "Kia Sportage",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-kia-sportage.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-land-rover-range-rover-sport",
+      "year": 2005,
+      "layer": "vehicles",
+      "title": "Land Rover Range Rover Sport",
+      "summary": "Luxury mid-size",
+      "image": "images/vehicles/suv-land-rover-range-rover-sport.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mercury-mariner",
+      "year": 2005,
+      "layer": "vehicles",
+      "title": "Mercury Mariner",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-mercury-mariner.jpg",
+      "endYear": 2011
+    },
+    {
+      "id": "suv-saab-9-7x",
+      "year": 2005,
+      "layer": "vehicles",
+      "title": "Saab 9-7X",
+      "summary": "Luxury mid-size",
+      "image": "images/vehicles/suv-saab-9-7x.jpg",
+      "endYear": 2009
+    },
+    {
+      "id": "suv-subaru-tribeca",
+      "year": 2005,
+      "layer": "vehicles",
+      "title": "Subaru Tribeca",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-subaru-tribeca.jpg",
+      "endYear": 2014
+    },
+    {
+      "id": "suv-acura-rdx",
+      "year": 2006,
+      "layer": "vehicles",
+      "title": "Acura RDX",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-acura-rdx.jpg",
+      "endYear": 2026
+    },
+    {
+      "id": "suv-audi-q7",
+      "year": 2006,
+      "layer": "vehicles",
+      "title": "Audi Q7",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-audi-q7.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-gmc-acadia",
+      "year": 2006,
+      "layer": "vehicles",
+      "title": "GMC Acadia",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-gmc-acadia.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-jeep-commander",
+      "year": 2006,
+      "layer": "vehicles",
+      "title": "Jeep Commander",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-jeep-commander.jpg",
+      "endYear": 2010
+    },
+    {
+      "id": "suv-jeep-compass",
+      "year": 2006,
+      "layer": "vehicles",
+      "title": "Jeep Compass",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-jeep-compass.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mazda-cx-7",
+      "year": 2006,
+      "layer": "vehicles",
+      "title": "Mazda CX-7",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-mazda-cx-7.jpg",
+      "endYear": 2012
+    },
+    {
+      "id": "suv-mazda-cx-9",
+      "year": 2006,
+      "layer": "vehicles",
+      "title": "Mazda CX-9",
+      "summary": "Full-size crossover",
+      "image": "images/vehicles/suv-mazda-cx-9.jpg",
+      "endYear": 2024
+    },
+    {
+      "id": "suv-mercedes-benz-gl-class",
+      "year": 2006,
+      "layer": "vehicles",
+      "title": "Mercedes-Benz GL-Class",
+      "summary": "Luxury full-size crossover",
+      "image": "images/vehicles/suv-mercedes-benz-gl-class.jpg",
+      "endYear": 2015
+    },
+    {
+      "id": "suv-pontiac-torrent",
+      "year": 2006,
+      "layer": "vehicles",
+      "title": "Pontiac Torrent",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-pontiac-torrent.jpg",
+      "endYear": 2009
+    },
+    {
+      "id": "suv-toyota-fj-cruiser",
+      "year": 2006,
+      "layer": "vehicles",
+      "title": "Toyota FJ Cruiser",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-toyota-fj-cruiser.jpg",
+      "endYear": 2014
+    },
+    {
+      "id": "suv-buick-enclave",
+      "year": 2007,
+      "layer": "vehicles",
+      "title": "Buick Enclave",
+      "summary": "Full-size crossover",
+      "image": "images/vehicles/suv-buick-enclave.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-chrysler-aspen",
+      "year": 2007,
+      "layer": "vehicles",
+      "title": "Chrysler Aspen",
+      "summary": "Luxury full-size",
+      "image": "images/vehicles/suv-chrysler-aspen.jpg",
+      "endYear": 2009
+    },
+    {
+      "id": "suv-dodge-nitro",
+      "year": 2007,
+      "layer": "vehicles",
+      "title": "Dodge Nitro",
+      "summary": "Compact",
+      "image": "images/vehicles/suv-dodge-nitro.jpg",
+      "endYear": 2012
+    },
+    {
+      "id": "suv-ford-expedition-el",
+      "year": 2007,
+      "layer": "vehicles",
+      "title": "Ford Expedition EL",
+      "summary": "Extended length/luxury extended length",
+      "image": "images/vehicles/suv-ford-expedition-el.jpg",
+      "endYear": 2017
+    },
+    {
+      "id": "suv-hyundai-veracruz",
+      "year": 2007,
+      "layer": "vehicles",
+      "title": "Hyundai Veracruz",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-hyundai-veracruz.jpg",
+      "endYear": 2012
+    },
+    {
+      "id": "suv-jeep-patriot",
+      "year": 2007,
+      "layer": "vehicles",
+      "title": "Jeep Patriot",
+      "summary": "Compact",
+      "image": "images/vehicles/suv-jeep-patriot.jpg",
+      "endYear": 2017
+    },
+    {
+      "id": "suv-jeep-wrangler-unlimited",
+      "year": 2007,
+      "layer": "vehicles",
+      "title": "Jeep Wrangler Unlimited",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-jeep-wrangler-unlimited.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-land-rover-lr2",
+      "year": 2007,
+      "layer": "vehicles",
+      "title": "Land Rover LR2",
+      "summary": "Luxury compact",
+      "image": "images/vehicles/suv-land-rover-lr2.jpg",
+      "endYear": 2015
+    },
+    {
+      "id": "suv-lincoln-mkx",
+      "year": 2007,
+      "layer": "vehicles",
+      "title": "Lincoln MKX",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-lincoln-mkx.jpg",
+      "endYear": 2018
+    },
+    {
+      "id": "suv-lincoln-navigator-l",
+      "year": 2007,
+      "layer": "vehicles",
+      "title": "Lincoln Navigator L",
+      "summary": "Luxury extended length",
+      "image": "images/vehicles/suv-lincoln-navigator-l.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-nissan-rogue",
+      "year": 2007,
+      "layer": "vehicles",
+      "title": "Nissan Rogue",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-nissan-rogue.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-saturn-outlook",
+      "year": 2007,
+      "layer": "vehicles",
+      "title": "Saturn Outlook",
+      "summary": "Full-size crossover",
+      "image": "images/vehicles/suv-saturn-outlook.jpg",
+      "endYear": 2010
+    },
+    {
+      "id": "suv-audi-q5",
+      "year": 2008,
+      "layer": "vehicles",
+      "title": "Audi Q5",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-audi-q5.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-bmw-x6",
+      "year": 2008,
+      "layer": "vehicles",
+      "title": "BMW X6",
+      "summary": "Luxury mid-size crossover coupe",
+      "image": "images/vehicles/suv-bmw-x6.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-dodge-journey",
+      "year": 2008,
+      "layer": "vehicles",
+      "title": "Dodge Journey",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-dodge-journey.jpg",
+      "endYear": 2020
+    },
+    {
+      "id": "suv-ford-flex",
+      "year": 2008,
+      "layer": "vehicles",
+      "title": "Ford Flex",
+      "summary": "Full-size crossover",
+      "image": "images/vehicles/suv-ford-flex.jpg",
+      "endYear": 2019
+    },
+    {
+      "id": "suv-infiniti-ex",
+      "year": 2008,
+      "layer": "vehicles",
+      "title": "Infiniti EX",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-infiniti-ex.jpg",
+      "endYear": 2013
+    },
+    {
+      "id": "suv-volkswagen-tiguan",
+      "year": 2008,
+      "layer": "vehicles",
+      "title": "Volkswagen Tiguan",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-volkswagen-tiguan.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-volvo-xc60",
+      "year": 2008,
+      "layer": "vehicles",
+      "title": "Volvo XC60",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-volvo-xc60.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-acura-zdx",
+      "year": 2009,
+      "layer": "vehicles",
+      "title": "Acura ZDX",
+      "summary": "Mid-size luxury crossover (1st) battery electric mid-size luxury crossover (2nd)",
+      "image": "images/vehicles/suv-acura-zdx.jpg",
+      "endYear": 2013
+    },
+    {
+      "id": "suv-chevrolet-traverse",
+      "year": 2009,
+      "layer": "vehicles",
+      "title": "Chevrolet Traverse",
+      "summary": "Full-size crossover",
+      "image": "images/vehicles/suv-chevrolet-traverse.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-honda-crosstour",
+      "year": 2009,
+      "layer": "vehicles",
+      "title": "Honda Crosstour",
+      "summary": "Mid-size crossover/luxury mid-size crossover",
+      "image": "images/vehicles/suv-honda-crosstour.jpg",
+      "endYear": 2015
+    },
+    {
+      "id": "suv-kia-borrego",
+      "year": 2009,
+      "layer": "vehicles",
+      "title": "Kia Borrego",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-kia-borrego.jpg"
+    },
+    {
+      "id": "suv-kia-soul",
+      "year": 2009,
+      "layer": "vehicles",
+      "title": "Kia Soul",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-kia-soul.jpg",
+      "endYear": 2025
+    },
+    {
+      "id": "suv-lincoln-mkt",
+      "year": 2009,
+      "layer": "vehicles",
+      "title": "Lincoln MKT",
+      "summary": "Luxury full-size crossover",
+      "image": "images/vehicles/suv-lincoln-mkt.jpg",
+      "endYear": 2019
+    },
+    {
+      "id": "suv-gmc-terrain",
+      "year": 2010,
+      "layer": "vehicles",
+      "title": "GMC Terrain",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-gmc-terrain.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mercedes-benz-glk-class",
+      "year": 2010,
+      "layer": "vehicles",
+      "title": "Mercedes-Benz GLK-Class",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-mercedes-benz-glk-class.jpg",
+      "endYear": 2015
+    },
+    {
+      "id": "suv-mini-countryman",
+      "year": 2010,
+      "layer": "vehicles",
+      "title": "Mini Countryman",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-mini-countryman.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mitsubishi-outlander-sport",
+      "year": 2010,
+      "layer": "vehicles",
+      "title": "Mitsubishi Outlander Sport",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-mitsubishi-outlander-sport.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-dodge-durango-2",
+      "year": 2011,
+      "layer": "vehicles",
+      "title": "Dodge Durango",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-dodge-durango.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-land-rover-range-rover-evoque",
+      "year": 2011,
+      "layer": "vehicles",
+      "title": "Land Rover Range Rover Evoque",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-land-rover-range-rover-evoque.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-nissan-juke",
+      "year": 2011,
+      "layer": "vehicles",
+      "title": "Nissan Juke",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-nissan-juke.jpg",
+      "endYear": 2017
+    },
+    {
+      "id": "suv-saab-9-4x",
+      "year": 2011,
+      "layer": "vehicles",
+      "title": "Saab 9-4X",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-saab-9-4x.jpg"
+    },
+    {
+      "id": "suv-bmw-x1",
+      "year": 2012,
+      "layer": "vehicles",
+      "title": "BMW X1",
+      "summary": "Luxury subcompact crossover",
+      "image": "images/vehicles/suv-bmw-x1.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-chevrolet-captiva-sport",
+      "year": 2012,
+      "layer": "vehicles",
+      "title": "Chevrolet Captiva Sport",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-chevrolet-captiva-sport.jpg",
+      "endYear": 2015
+    },
+    {
+      "id": "suv-mazda-cx-5",
+      "year": 2012,
+      "layer": "vehicles",
+      "title": "Mazda CX-5",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-mazda-cx-5.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-subaru-crosstrek",
+      "year": 2012,
+      "layer": "vehicles",
+      "title": "Subaru Crosstrek",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-subaru-crosstrek.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-toyota-rav4-ev-2",
+      "year": 2012,
+      "layer": "vehicles",
+      "title": "Toyota RAV4 EV",
+      "summary": "Electric compact crossover",
+      "image": "images/vehicles/suv-toyota-rav4-ev.jpg",
+      "endYear": 2014
+    },
+    {
+      "id": "suv-buick-encore",
+      "year": 2013,
+      "layer": "vehicles",
+      "title": "Buick Encore",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-buick-encore.jpg",
+      "endYear": 2022
+    },
+    {
+      "id": "suv-hyundai-santa-fe-xl",
+      "year": 2013,
+      "layer": "vehicles",
+      "title": "Hyundai Santa Fe XL",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-hyundai-santa-fe-xl.jpg",
+      "endYear": 2018
+    },
+    {
+      "id": "suv-infiniti-qx60",
+      "year": 2013,
+      "layer": "vehicles",
+      "title": "Infiniti QX60",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-infiniti-qx60.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-infiniti-qx80",
+      "year": 2013,
+      "layer": "vehicles",
+      "title": "Infiniti QX80",
+      "summary": "Luxury full-size",
+      "image": "images/vehicles/suv-infiniti-qx80.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mini-paceman",
+      "year": 2013,
+      "layer": "vehicles",
+      "title": "Mini Paceman",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-mini-paceman.jpg",
+      "endYear": 2016
+    },
+    {
+      "id": "suv-audi-q3",
+      "year": 2014,
+      "layer": "vehicles",
+      "title": "Audi Q3",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-audi-q3.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-infiniti-qx50",
+      "year": 2014,
+      "layer": "vehicles",
+      "title": "Infiniti QX50",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-infiniti-qx50.jpg",
+      "endYear": 2025
+    },
+    {
+      "id": "suv-infiniti-qx70",
+      "year": 2014,
+      "layer": "vehicles",
+      "title": "Infiniti QX70",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-infiniti-qx70.jpg",
+      "endYear": 2017
+    },
+    {
+      "id": "suv-jeep-cherokee-kl",
+      "year": 2014,
+      "layer": "vehicles",
+      "title": "Jeep Cherokee (KL)",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-jeep-cherokee-kl.jpg",
+      "endYear": 2023
+    },
+    {
+      "id": "suv-jeep-renegade",
+      "year": 2014,
+      "layer": "vehicles",
+      "title": "Jeep Renegade",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-jeep-renegade.jpg",
+      "endYear": 2023
+    },
+    {
+      "id": "suv-lexus-nx",
+      "year": 2014,
+      "layer": "vehicles",
+      "title": "Lexus NX",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-lexus-nx.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-lincoln-mkc",
+      "year": 2014,
+      "layer": "vehicles",
+      "title": "Lincoln MKC",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-lincoln-mkc.jpg",
+      "endYear": 2019
+    },
+    {
+      "id": "suv-mercedes-benz-gla",
+      "year": 2014,
+      "layer": "vehicles",
+      "title": "Mercedes-Benz GLA",
+      "summary": "Luxury subcompact crossover",
+      "image": "images/vehicles/suv-mercedes-benz-gla.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-porsche-macan",
+      "year": 2014,
+      "layer": "vehicles",
+      "title": "Porsche Macan",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-porsche-macan.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-bmw-x4",
+      "year": 2015,
+      "layer": "vehicles",
+      "title": "BMW X4",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-bmw-x4.jpg",
+      "endYear": 2025
+    },
+    {
+      "id": "suv-bentley-bentayga",
+      "year": 2015,
+      "layer": "vehicles",
+      "title": "Bentley Bentayga",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-bentley-bentayga.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-chevrolet-trax",
+      "year": 2015,
+      "layer": "vehicles",
+      "title": "Chevrolet Trax",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-chevrolet-trax.jpg",
+      "endYear": 2022
+    },
+    {
+      "id": "suv-honda-hr-v",
+      "year": 2015,
+      "layer": "vehicles",
+      "title": "Honda HR-V",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-honda-hr-v.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-land-rover-discovery-sport",
+      "year": 2015,
+      "layer": "vehicles",
+      "title": "Land Rover Discovery Sport",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-land-rover-discovery-sport.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mercedes-benz-glc",
+      "year": 2015,
+      "layer": "vehicles",
+      "title": "Mercedes-Benz GLC",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-mercedes-benz-glc.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mercedes-benz-gle",
+      "year": 2015,
+      "layer": "vehicles",
+      "title": "Mercedes-Benz GLE",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-mercedes-benz-gle.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mercedes-benz-gls",
+      "year": 2015,
+      "layer": "vehicles",
+      "title": "Mercedes-Benz GLS",
+      "summary": "Luxury full-size crossover",
+      "image": "images/vehicles/suv-mercedes-benz-gls.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-buick-envision",
+      "year": 2016,
+      "layer": "vehicles",
+      "title": "Buick Envision",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-buick-envision.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-fiat-500x",
+      "year": 2016,
+      "layer": "vehicles",
+      "title": "Fiat 500X",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-fiat-500x.jpg",
+      "endYear": 2023
+    },
+    {
+      "id": "suv-jaguar-f-pace",
+      "year": 2016,
+      "layer": "vehicles",
+      "title": "Jaguar F-Pace",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-jaguar-f-pace.jpg",
+      "endYear": 2025
+    },
+    {
+      "id": "suv-kia-niro",
+      "year": 2016,
+      "layer": "vehicles",
+      "title": "Kia Niro",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-kia-niro.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mazda-cx-3",
+      "year": 2016,
+      "layer": "vehicles",
+      "title": "Mazda CX-3",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-mazda-cx-3.jpg",
+      "endYear": 2021
+    },
+    {
+      "id": "suv-mercedes-benz-glc-coupe",
+      "year": 2016,
+      "layer": "vehicles",
+      "title": "Mercedes-Benz GLC Coupe",
+      "summary": "Luxury compact crossover coupe",
+      "image": "images/vehicles/suv-mercedes-benz-glc-coupe.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mercedes-benz-gle-coupe",
+      "year": 2016,
+      "layer": "vehicles",
+      "title": "Mercedes-Benz GLE Coupe",
+      "summary": "Luxury mid-size crossover coupe",
+      "image": "images/vehicles/suv-mercedes-benz-gle-coupe.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-tesla-model-x",
+      "year": 2016,
+      "layer": "vehicles",
+      "title": "Tesla Model X",
+      "summary": "Electric luxury mid-size crossover",
+      "image": "images/vehicles/suv-tesla-model-x.jpg",
+      "endYear": 2026
+    },
+    {
+      "id": "suv-alfa-romeo-stelvio",
+      "year": 2017,
+      "layer": "vehicles",
+      "title": "Alfa Romeo Stelvio",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-alfa-romeo-stelvio.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-cadillac-xt5",
+      "year": 2017,
+      "layer": "vehicles",
+      "title": "Cadillac XT5",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-cadillac-xt5.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-ford-expedition-max",
+      "year": 2017,
+      "layer": "vehicles",
+      "title": "Ford Expedition Max",
+      "summary": "Extended length",
+      "image": "images/vehicles/suv-ford-expedition-max.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-hyundai-kona",
+      "year": 2017,
+      "layer": "vehicles",
+      "title": "Hyundai Kona",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-hyundai-kona.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-infiniti-qx30",
+      "year": 2017,
+      "layer": "vehicles",
+      "title": "Infiniti QX30",
+      "summary": "Subcompact",
+      "image": "images/vehicles/suv-infiniti-qx30.jpg",
+      "endYear": 2019
+    },
+    {
+      "id": "suv-land-rover-range-rover-velar",
+      "year": 2017,
+      "layer": "vehicles",
+      "title": "Land Rover Range Rover Velar",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-land-rover-range-rover-velar.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-maserati-levante",
+      "year": 2017,
+      "layer": "vehicles",
+      "title": "Maserati Levante",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-maserati-levante.jpg",
+      "endYear": 2024
+    },
+    {
+      "id": "suv-mitsubishi-eclipse-cross",
+      "year": 2017,
+      "layer": "vehicles",
+      "title": "Mitsubishi Eclipse Cross",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-mitsubishi-eclipse-cross.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-nissan-rogue-sport",
+      "year": 2017,
+      "layer": "vehicles",
+      "title": "Nissan Rogue Sport",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-nissan-rogue-sport.jpg",
+      "endYear": 2022
+    },
+    {
+      "id": "suv-volkswagen-atlas",
+      "year": 2017,
+      "layer": "vehicles",
+      "title": "Volkswagen Atlas",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-volkswagen-atlas.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-audi-q8",
+      "year": 2018,
+      "layer": "vehicles",
+      "title": "Audi Q8",
+      "summary": "Luxury mid-size",
+      "image": "images/vehicles/suv-audi-q8.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-bmw-x2",
+      "year": 2018,
+      "layer": "vehicles",
+      "title": "BMW X2",
+      "summary": "Luxury subcompact crossover",
+      "image": "images/vehicles/suv-bmw-x2.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-bmw-x7",
+      "year": 2018,
+      "layer": "vehicles",
+      "title": "BMW X7",
+      "summary": "Luxury full-size crossover",
+      "image": "images/vehicles/suv-bmw-x7.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-cadillac-xt4",
+      "year": 2018,
+      "layer": "vehicles",
+      "title": "Cadillac XT4",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-cadillac-xt4.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-ford-ecosport",
+      "year": 2018,
+      "layer": "vehicles",
+      "title": "Ford EcoSport",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-ford-ecosport.jpg",
+      "endYear": 2022
+    },
+    {
+      "id": "suv-honda-passport",
+      "year": 2018,
+      "layer": "vehicles",
+      "title": "Honda Passport",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-honda-passport.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-hyundai-kona-electric",
+      "year": 2018,
+      "layer": "vehicles",
+      "title": "Hyundai Kona Electric",
+      "summary": "Electric subcompact crossover",
+      "image": "images/vehicles/suv-hyundai-kona-electric.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-jaguar-e-pace",
+      "year": 2018,
+      "layer": "vehicles",
+      "title": "Jaguar E-Pace",
+      "summary": "Subcompact luxury crossover",
+      "image": "images/vehicles/suv-jaguar-e-pace.jpg",
+      "endYear": 2024
+    },
+    {
+      "id": "suv-jaguar-i-pace",
+      "year": 2018,
+      "layer": "vehicles",
+      "title": "Jaguar I-Pace",
+      "summary": "Electric luxury compact crossover",
+      "image": "images/vehicles/suv-jaguar-i-pace.jpg",
+      "endYear": 2024
+    },
+    {
+      "id": "suv-lamborghini-urus",
+      "year": 2018,
+      "layer": "vehicles",
+      "title": "Lamborghini Urus",
+      "summary": "Luxury full-size",
+      "image": "images/vehicles/suv-lamborghini-urus.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-lexus-ux",
+      "year": 2018,
+      "layer": "vehicles",
+      "title": "Lexus UX",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-lexus-ux.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mitsubishi-outlander-phev",
+      "year": 2018,
+      "layer": "vehicles",
+      "title": "Mitsubishi Outlander PHEV",
+      "summary": "Plug-in hybrid mid-size crossover",
+      "image": "images/vehicles/suv-mitsubishi-outlander-phev.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-nissan-kicks",
+      "year": 2018,
+      "layer": "vehicles",
+      "title": "Nissan Kicks",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-nissan-kicks.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-rolls-royce-cullinan",
+      "year": 2018,
+      "layer": "vehicles",
+      "title": "Rolls-Royce Cullinan",
+      "summary": "Luxury crossover",
+      "image": "images/vehicles/suv-rolls-royce-cullinan.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-subaru-ascent",
+      "year": 2018,
+      "layer": "vehicles",
+      "title": "Subaru Ascent",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-subaru-ascent.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-volvo-xc40",
+      "year": 2018,
+      "layer": "vehicles",
+      "title": "Volvo XC40",
+      "summary": "Luxury subcompact crossover",
+      "image": "images/vehicles/suv-volvo-xc40.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-audi-q8-e-tron",
+      "year": 2019,
+      "layer": "vehicles",
+      "title": "Audi Q8 e-tron",
+      "summary": "Electric luxury mid-size crossover",
+      "image": "images/vehicles/suv-audi-q8-e-tron.jpg",
+      "endYear": 2025
+    },
+    {
+      "id": "suv-cadillac-xt6",
+      "year": 2019,
+      "layer": "vehicles",
+      "title": "Cadillac XT6",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-cadillac-xt6.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-chevrolet-blazer",
+      "year": 2019,
+      "layer": "vehicles",
+      "title": "Chevrolet Blazer",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-chevrolet-blazer.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-hyundai-nexo",
+      "year": 2019,
+      "layer": "vehicles",
+      "title": "Hyundai Nexo",
+      "summary": "Fuel-cell crossover",
+      "image": "images/vehicles/suv-hyundai-nexo.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-hyundai-palisade",
+      "year": 2019,
+      "layer": "vehicles",
+      "title": "Hyundai Palisade",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-hyundai-palisade.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-hyundai-venue",
+      "year": 2019,
+      "layer": "vehicles",
+      "title": "Hyundai Venue",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-hyundai-venue.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-kia-telluride",
+      "year": 2019,
+      "layer": "vehicles",
+      "title": "Kia Telluride",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-kia-telluride.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-lincoln-aviator-2",
+      "year": 2019,
+      "layer": "vehicles",
+      "title": "Lincoln Aviator",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-lincoln-aviator.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-lincoln-nautilus",
+      "year": 2019,
+      "layer": "vehicles",
+      "title": "Lincoln Nautilus",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-lincoln-nautilus.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mazda-cx-30",
+      "year": 2019,
+      "layer": "vehicles",
+      "title": "Mazda CX-30",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-mazda-cx-30.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-volkswagen-atlas-cross-sport",
+      "year": 2019,
+      "layer": "vehicles",
+      "title": "Volkswagen Atlas Cross Sport",
+      "summary": "Mid-size crossover coupe",
+      "image": "images/vehicles/suv-volkswagen-atlas-cross-sport.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-audi-q8-e-tron-sportback",
+      "year": 2020,
+      "layer": "vehicles",
+      "title": "Audi Q8 e-tron Sportback",
+      "summary": "Electric luxury mid-size crossover coupe",
+      "image": "images/vehicles/suv-audi-q8-e-tron-sportback.jpg",
+      "endYear": 2025
+    },
+    {
+      "id": "suv-buick-encore-gx",
+      "year": 2020,
+      "layer": "vehicles",
+      "title": "Buick Encore GX",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-buick-encore-gx.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-chevrolet-trailblazer",
+      "year": 2020,
+      "layer": "vehicles",
+      "title": "Chevrolet Trailblazer",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-chevrolet-trailblazer.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-ford-bronco-sport",
+      "year": 2020,
+      "layer": "vehicles",
+      "title": "Ford Bronco Sport",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-ford-bronco-sport.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-ford-mustang-mach-e",
+      "year": 2020,
+      "layer": "vehicles",
+      "title": "Ford Mustang Mach-E",
+      "summary": "Electric compact crossover",
+      "image": "images/vehicles/suv-ford-mustang-mach-e.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-genesis-gv80",
+      "year": 2020,
+      "layer": "vehicles",
+      "title": "Genesis GV80",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-genesis-gv80.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-kia-seltos",
+      "year": 2020,
+      "layer": "vehicles",
+      "title": "Kia Seltos",
+      "summary": "Subcompact crossover",
+      "image": "images/vehicles/suv-kia-seltos.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-land-rover-defender",
+      "year": 2020,
+      "layer": "vehicles",
+      "title": "Land Rover Defender",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-land-rover-defender.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-lincoln-corsair",
+      "year": 2020,
+      "layer": "vehicles",
+      "title": "Lincoln Corsair",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-lincoln-corsair.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mercedes-benz-glb",
+      "year": 2020,
+      "layer": "vehicles",
+      "title": "Mercedes-Benz GLB",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-mercedes-benz-glb.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-polestar-2",
+      "year": 2020,
+      "layer": "vehicles",
+      "title": "Polestar 2",
+      "summary": "Fastback, filed as a crossover",
+      "image": "images/vehicles/suv-polestar-2.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-tesla-model-y",
+      "year": 2020,
+      "layer": "vehicles",
+      "title": "Tesla Model Y",
+      "summary": "Electric compact crossover",
+      "image": "images/vehicles/suv-tesla-model-y.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-audi-q5-sportback",
+      "year": 2021,
+      "layer": "vehicles",
+      "title": "Audi Q5 Sportback",
+      "summary": "Luxury compact crossover coupe",
+      "image": "images/vehicles/suv-audi-q5-sportback.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-chevrolet-bolt-euv",
+      "year": 2021,
+      "layer": "vehicles",
+      "title": "Chevrolet Bolt EUV",
+      "summary": "Electric subcompact crossover SUV",
+      "image": "images/vehicles/suv-chevrolet-bolt-euv.jpg",
+      "endYear": 2023
+    },
+    {
+      "id": "suv-ford-bronco-2",
+      "year": 2021,
+      "layer": "vehicles",
+      "title": "Ford Bronco",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-ford-bronco.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-hyundai-ioniq-5",
+      "year": 2021,
+      "layer": "vehicles",
+      "title": "Hyundai Ioniq 5",
+      "summary": "Electric compact crossover",
+      "image": "images/vehicles/suv-hyundai-ioniq-5.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-infiniti-qx55",
+      "year": 2021,
+      "layer": "vehicles",
+      "title": "Infiniti QX55",
+      "summary": "Luxury compact crossover coupe",
+      "image": "images/vehicles/suv-infiniti-qx55.jpg",
+      "endYear": 2025
+    },
+    {
+      "id": "suv-jeep-wagoneer",
+      "year": 2021,
+      "layer": "vehicles",
+      "title": "Jeep Wagoneer",
+      "summary": "Full-size crossover",
+      "image": "images/vehicles/suv-jeep-wagoneer.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-toyota-corolla-cross",
+      "year": 2021,
+      "layer": "vehicles",
+      "title": "Toyota Corolla Cross",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-toyota-corolla-cross.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-volkswagen-id-4",
+      "year": 2021,
+      "layer": "vehicles",
+      "title": "Volkswagen ID.4",
+      "summary": "Electric compact crossover",
+      "image": "images/vehicles/suv-volkswagen-id-4.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-volkswagen-taos",
+      "year": 2021,
+      "layer": "vehicles",
+      "title": "Volkswagen Taos",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-volkswagen-taos.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-volvo-ex40",
+      "year": 2021,
+      "layer": "vehicles",
+      "title": "Volvo EX40",
+      "summary": "Electric luxury compact crossover",
+      "image": "images/vehicles/suv-volvo-ex40.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-aston-martin-dbx707",
+      "year": 2022,
+      "layer": "vehicles",
+      "title": "Aston Martin DBX707",
+      "summary": "Full-size crossover",
+      "image": "images/vehicles/suv-aston-martin-dbx707.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-audi-q4-e-tron",
+      "year": 2022,
+      "layer": "vehicles",
+      "title": "Audi Q4 e-tron",
+      "summary": "Electric luxury compact crossover",
+      "image": "images/vehicles/suv-audi-q4-e-tron.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-audi-q4-e-tron-sportback",
+      "year": 2022,
+      "layer": "vehicles",
+      "title": "Audi Q4 e-tron Sportback",
+      "summary": "Electric luxury compact crossover coupe",
+      "image": "images/vehicles/suv-audi-q4-e-tron-sportback.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-bmw-ix",
+      "year": 2022,
+      "layer": "vehicles",
+      "title": "BMW iX",
+      "summary": "Electric luxury mid-size crossover",
+      "image": "images/vehicles/suv-bmw-ix.jpg",
+      "endYear": 2026
+    },
+    {
+      "id": "suv-buick-envista",
+      "year": 2022,
+      "layer": "vehicles",
+      "title": "Buick Envista",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-buick-envista.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-cadillac-lyriq",
+      "year": 2022,
+      "layer": "vehicles",
+      "title": "Cadillac Lyriq",
+      "summary": "Electric luxury mid-size crossover",
+      "image": "images/vehicles/suv-cadillac-lyriq.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-genesis-gv60",
+      "year": 2022,
+      "layer": "vehicles",
+      "title": "Genesis GV60",
+      "summary": "Electric luxury compact crossover",
+      "image": "images/vehicles/suv-genesis-gv60.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-genesis-gv70",
+      "year": 2022,
+      "layer": "vehicles",
+      "title": "Genesis GV70",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-genesis-gv70.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-kia-ev6",
+      "year": 2022,
+      "layer": "vehicles",
+      "title": "Kia EV6",
+      "summary": "Electric compact crossover",
+      "image": "images/vehicles/suv-kia-ev6.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-maserati-grecale",
+      "year": 2022,
+      "layer": "vehicles",
+      "title": "Maserati Grecale",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-maserati-grecale.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mazda-cx-50",
+      "year": 2022,
+      "layer": "vehicles",
+      "title": "Mazda CX-50",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-mazda-cx-50.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mercedes-benz-eqb",
+      "year": 2022,
+      "layer": "vehicles",
+      "title": "Mercedes-Benz EQB",
+      "summary": "Electric luxury subcompact crossover",
+      "image": "images/vehicles/suv-mercedes-benz-eqb.jpg",
+      "endYear": 2025
+    },
+    {
+      "id": "suv-rivian-r1s",
+      "year": 2022,
+      "layer": "vehicles",
+      "title": "Rivian R1S",
+      "summary": "Luxury mid-size crossover",
+      "image": "images/vehicles/suv-rivian-r1s.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-subaru-solterra",
+      "year": 2022,
+      "layer": "vehicles",
+      "title": "Subaru Solterra",
+      "summary": "Electric compact crossover",
+      "image": "images/vehicles/suv-subaru-solterra.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-toyota-bz",
+      "year": 2022,
+      "layer": "vehicles",
+      "title": "Toyota bZ",
+      "summary": "Electric compact crossover",
+      "image": "images/vehicles/suv-toyota-bz.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-volvo-ec40",
+      "year": 2022,
+      "layer": "vehicles",
+      "title": "Volvo EC40",
+      "summary": "Electric luxury subcompact crossover",
+      "image": "images/vehicles/suv-volvo-ec40.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-alfa-romeo-tonale",
+      "year": 2023,
+      "layer": "vehicles",
+      "title": "Alfa Romeo Tonale",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-alfa-romeo-tonale.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-bmw-xm",
+      "year": 2023,
+      "layer": "vehicles",
+      "title": "BMW XM",
+      "summary": "Luxury full-size crossover",
+      "image": "images/vehicles/suv-bmw-xm.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-chevrolet-blazer-ev",
+      "year": 2023,
+      "layer": "vehicles",
+      "title": "Chevrolet Blazer EV",
+      "summary": "Electric mid-size crossover",
+      "image": "images/vehicles/suv-chevrolet-blazer-ev.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-dodge-hornet",
+      "year": 2023,
+      "layer": "vehicles",
+      "title": "Dodge Hornet",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-dodge-hornet.jpg",
+      "endYear": 2026
+    },
+    {
+      "id": "suv-ferrari-purosangue",
+      "year": 2023,
+      "layer": "vehicles",
+      "title": "Ferrari Purosangue",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-ferrari-purosangue.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-fisker-ocean",
+      "year": 2023,
+      "layer": "vehicles",
+      "title": "Fisker Ocean",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-fisker-ocean.jpg",
+      "endYear": 2024
+    },
+    {
+      "id": "suv-gmc-hummer-ev-suv",
+      "year": 2023,
+      "layer": "vehicles",
+      "title": "GMC Hummer EV SUV",
+      "summary": "Electric full-size",
+      "image": "images/vehicles/suv-gmc-hummer-ev-suv.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-genesis-electrified-gv70",
+      "year": 2023,
+      "layer": "vehicles",
+      "title": "Genesis Electrified GV70",
+      "summary": "Electric luxury compact crossover",
+      "image": "images/vehicles/suv-genesis-electrified-gv70.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-ineos-grenadier",
+      "year": 2023,
+      "layer": "vehicles",
+      "title": "Ineos Grenadier",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-ineos-grenadier.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-kia-ev9",
+      "year": 2023,
+      "layer": "vehicles",
+      "title": "Kia EV9",
+      "summary": "Electric mid-size crossover",
+      "image": "images/vehicles/suv-kia-ev9.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-lexus-rz",
+      "year": 2023,
+      "layer": "vehicles",
+      "title": "Lexus RZ",
+      "summary": "Electric luxury mid-size crossover",
+      "image": "images/vehicles/suv-lexus-rz.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-lexus-tx",
+      "year": 2023,
+      "layer": "vehicles",
+      "title": "Lexus TX",
+      "summary": "Luxury full-size crossover",
+      "image": "images/vehicles/suv-lexus-tx.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mazda-cx-90",
+      "year": 2023,
+      "layer": "vehicles",
+      "title": "Mazda CX-90",
+      "summary": "Full-size crossover",
+      "image": "images/vehicles/suv-mazda-cx-90.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mercedes-benz-eqe-suv",
+      "year": 2023,
+      "layer": "vehicles",
+      "title": "Mercedes-Benz EQE SUV",
+      "summary": "Electric luxury mid-size crossover",
+      "image": "images/vehicles/suv-mercedes-benz-eqe-suv.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mercedes-benz-eqs-suv",
+      "year": 2023,
+      "layer": "vehicles",
+      "title": "Mercedes-Benz EQS SUV",
+      "summary": "Electric luxury full-size crossover",
+      "image": "images/vehicles/suv-mercedes-benz-eqs-suv.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-nissan-ariya",
+      "year": 2023,
+      "layer": "vehicles",
+      "title": "Nissan Ariya",
+      "summary": "Electric compact crossover",
+      "image": "images/vehicles/suv-nissan-ariya.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-toyota-grand-highlander",
+      "year": 2023,
+      "layer": "vehicles",
+      "title": "Toyota Grand Highlander",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-toyota-grand-highlander.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-acura-zdx-2",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Acura ZDX",
+      "summary": "Mid-size luxury crossover (1st) battery electric mid-size luxury crossover (2nd)",
+      "image": "images/vehicles/suv-acura-zdx.jpg",
+      "endYear": 2025
+    },
+    {
+      "id": "suv-audi-q6-e-tron",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Audi Q6 e-tron",
+      "summary": "Electric luxury compact crossover",
+      "image": "images/vehicles/suv-audi-q6-e-tron.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-audi-q6-e-tron-sportback",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Audi Q6 e-tron Sportback",
+      "summary": "Electric luxury compact crossover coupe",
+      "image": "images/vehicles/suv-audi-q6-e-tron-sportback.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-cadillac-escalade-iq",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Cadillac Escalade IQ",
+      "summary": "Electric luxury full-size",
+      "image": "images/vehicles/suv-cadillac-escalade-iq.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-cadillac-optiq",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Cadillac Optiq",
+      "summary": "Electric luxury compact crossover",
+      "image": "images/vehicles/suv-cadillac-optiq.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-chevrolet-equinox-ev",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Chevrolet Equinox EV",
+      "summary": "Electric compact crossover",
+      "image": "images/vehicles/suv-chevrolet-equinox-ev.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-chevrolet-trax-2",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Chevrolet Trax",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-chevrolet-trax.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-genesis-gv80-coupe",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Genesis GV80 Coupe",
+      "summary": "Luxury mid-size crossover coupe",
+      "image": "images/vehicles/suv-genesis-gv80-coupe.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-honda-cr-v-e-fcev",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Honda CR-V e:FCEV",
+      "summary": "Fuel-cell crossover",
+      "image": "images/vehicles/suv-honda-cr-v-e-fcev.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-honda-prologue",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Honda Prologue",
+      "summary": "Electric mid-size crossover",
+      "image": "images/vehicles/suv-honda-prologue.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-jeep-wagoneer-s",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Jeep Wagoneer S",
+      "summary": "Electric mid-size crossover",
+      "image": "images/vehicles/suv-jeep-wagoneer-s.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-lotus-eletre",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Lotus Eletre",
+      "summary": "Electric luxury mid-size crossover",
+      "image": "images/vehicles/suv-lotus-eletre.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-lucid-gravity",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Lucid Gravity",
+      "summary": "Electric luxury mid-size crossover",
+      "image": "images/vehicles/suv-lucid-gravity.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mazda-cx-70",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Mazda CX-70",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-mazda-cx-70.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-polestar-3",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Polestar 3",
+      "summary": "Electric luxury mid-size crossover",
+      "image": "images/vehicles/suv-polestar-3.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-toyota-crown-signia",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Toyota Crown Signia",
+      "summary": "Mid-size crossover",
+      "image": "images/vehicles/suv-toyota-crown-signia.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-toyota-land-cruiser-2",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Toyota Land Cruiser",
+      "summary": "Mid-size",
+      "image": "images/vehicles/suv-toyota-land-cruiser.png",
+      "ongoing": true
+    },
+    {
+      "id": "suv-volvo-ex90",
+      "year": 2024,
+      "layer": "vehicles",
+      "title": "Volvo EX90",
+      "summary": "Electric luxury full-size crossover",
+      "image": "images/vehicles/suv-volvo-ex90.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-acura-adx",
+      "year": 2025,
+      "layer": "vehicles",
+      "title": "Acura ADX",
+      "summary": "Luxury compact crossover",
+      "image": "images/vehicles/suv-acura-adx.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-cadillac-vistiq",
+      "year": 2025,
+      "layer": "vehicles",
+      "title": "Cadillac Vistiq",
+      "summary": "Electric luxury mid-size crossover",
+      "image": "images/vehicles/suv-cadillac-vistiq.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-hyundai-ioniq-9",
+      "year": 2025,
+      "layer": "vehicles",
+      "title": "Hyundai Ioniq 9",
+      "summary": "Electric mid-size crossover",
+      "image": "images/vehicles/suv-hyundai-ioniq-9.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-jeep-cherokee",
+      "year": 2025,
+      "layer": "vehicles",
+      "title": "Jeep Cherokee",
+      "summary": "Compact crossover",
+      "image": "images/vehicles/suv-jeep-cherokee.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-nissan-leaf",
+      "year": 2025,
+      "layer": "vehicles",
+      "title": "Nissan Leaf",
+      "summary": "Electric subcompact crossover",
+      "image": "images/vehicles/suv-nissan-leaf.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-polestar-4",
+      "year": 2025,
+      "layer": "vehicles",
+      "title": "Polestar 4",
+      "summary": "Electric luxury compact crossover",
+      "image": "images/vehicles/suv-polestar-4.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-volvo-ex30",
+      "year": 2025,
+      "layer": "vehicles",
+      "title": "Volvo EX30",
+      "summary": "Electric luxury subcompact crossover",
+      "image": "images/vehicles/suv-volvo-ex30.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-bmw-ix3",
+      "year": 2026,
+      "layer": "vehicles",
+      "title": "BMW iX3",
+      "summary": "Electric luxury compact crossover",
+      "image": "images/vehicles/suv-bmw-ix3.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-chevrolet-bolt",
+      "year": 2026,
+      "layer": "vehicles",
+      "title": "Chevrolet Bolt",
+      "summary": "Electric subcompact crossover",
+      "image": "images/vehicles/suv-chevrolet-bolt.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-infiniti-qx65",
+      "year": 2026,
+      "layer": "vehicles",
+      "title": "Infiniti QX65",
+      "summary": "Luxury mid-size crossover coupe",
+      "image": "images/vehicles/suv-infiniti-qx65.png",
+      "ongoing": true
+    },
+    {
+      "id": "suv-jeep-recon",
+      "year": 2026,
+      "layer": "vehicles",
+      "title": "Jeep Recon",
+      "summary": "Electric mid-size crossover",
+      "image": "images/vehicles/suv-jeep-recon.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-kia-ev3",
+      "year": 2026,
+      "layer": "vehicles",
+      "title": "Kia EV3",
+      "summary": "Electric subcompact crossover",
+      "image": "images/vehicles/suv-kia-ev3.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-mercedes-benz-glc-electric",
+      "year": 2026,
+      "layer": "vehicles",
+      "title": "Mercedes-Benz GLC Electric",
+      "summary": "Electric luxury compact crossover",
+      "image": "images/vehicles/suv-mercedes-benz-glc-electric.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-nissan-rogue-plug-in-hybrid",
+      "year": 2026,
+      "layer": "vehicles",
+      "title": "Nissan Rogue Plug-in Hybrid",
+      "summary": "Plug-in hybrid compact crossover",
+      "image": "images/vehicles/suv-nissan-rogue-plug-in-hybrid.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-rivian-r2",
+      "year": 2026,
+      "layer": "vehicles",
+      "title": "Rivian R2",
+      "summary": "Electric mid-size",
+      "image": "images/vehicles/suv-rivian-r2.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-subaru-trailseeker",
+      "year": 2026,
+      "layer": "vehicles",
+      "title": "Subaru Trailseeker",
+      "summary": "Electric mid-size crossover",
+      "image": "images/vehicles/suv-subaru-trailseeker.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-subaru-uncharted",
+      "year": 2026,
+      "layer": "vehicles",
+      "title": "Subaru Uncharted",
+      "summary": "Electric compact crossover",
+      "image": "images/vehicles/suv-subaru-uncharted.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-toyota-c-hr",
+      "year": 2026,
+      "layer": "vehicles",
+      "title": "Toyota C-HR",
+      "summary": "Electric compact crossover",
+      "image": "images/vehicles/suv-toyota-c-hr.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-toyota-bz-woodland",
+      "year": 2026,
+      "layer": "vehicles",
+      "title": "Toyota bZ Woodland",
+      "summary": "Electric mid-size crossover",
+      "image": "images/vehicles/suv-toyota-bz-woodland.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "suv-volvo-ex60",
+      "year": 2026,
+      "layer": "vehicles",
+      "title": "Volvo EX60",
+      "summary": "Electric luxury compact crossover",
+      "image": "images/vehicles/suv-volvo-ex60.jpg",
+      "ongoing": true
+    },
+    {
+      "id": "context-first-automobile",
+      "year": 1885,
+      "layer": "context",
+      "title": "First Automobile"
+    },
+    {
+      "id": "context-world-war-1",
+      "year": 1914,
+      "endYear": 1918,
+      "layer": "context",
+      "title": "World War 1"
+    },
+    {
+      "id": "context-world-war-2",
+      "year": 1939,
+      "endYear": 1945,
+      "layer": "context",
+      "title": "World War 2"
+    },
+    {
+      "id": "context-fuel-crisis",
+      "year": 1973,
+      "layer": "context",
+      "title": "1973 Fuel Crisis"
+    },
+    {
+      "id": "context-cafe",
+      "year": 1975,
+      "layer": "context",
+      "title": "1975 CAFE regulations"
+    },
+    {
+      "id": "context-senate-hearings",
+      "year": 2003,
+      "layer": "context",
+      "title": "Senate Hearings on SUV safety led by John McCain"
+    },
+    {
+      "id": "context-abs-stability",
+      "year": 2006,
+      "layer": "context",
+      "title": "All vehicles required to equip ABS and stability control systems"
+    }
+  ]
 }
